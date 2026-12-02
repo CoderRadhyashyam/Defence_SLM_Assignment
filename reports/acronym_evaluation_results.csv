@@ -1,0 +1,1672 @@
+id,acronym,category,domain,expected_expansion,acceptable_answers,extracted_direct_answer,extracted_phrase,raw_exact_match,direct_answer_exact_match,phrase_exact_match,contains_expected_expansion,model_stated_missing,error_or_empty,outcome,latency_seconds,retrieved_summary,raw_answer
+ACR001,MoD,unambiguous,Indian Ministry of Defence,Ministry of Defence,Ministry of Defence,"The Defence Acquisition Procedure (DAP) 2020, as outlined in the provided context, is a framework for the acquisition of defence-related goods and services by the Indian Armed Forces. The MoD (Ministry of Defence) plays a crucial role in this process, overseeing and approving capital acquisition proposals across the Indian Armed Forces","The Defence Acquisition Procedure (DAP) 2020, as outlined in the provided context, is a framework for the acquisition of defence-related goods and services by the Indian Armed Forces. The MoD (Ministry of Defence) plays a crucial role in this process, overseeing and approving capital acquisition proposals across the Indian Armed Forces",False,False,False,True,False,False,incorrect,12.102,"DAP_2020_cleaned.txt (p.12, sim=0.6485) | DAP_2020.pdf.pdf (p.12, sim=0.6485) | DAP_2020.pdf.pdf (p.2, sim=0.6329)","**1. Direct Answer**
+
+The Defence Acquisition Procedure (DAP) 2020, as outlined in the provided context, is a framework for the acquisition of defence-related goods and services by the Indian Armed Forces. The MoD (Ministry of Defence) plays a crucial role in this process, overseeing and approving capital acquisition proposals across the Indian Armed Forces.
+
+**2. Detailed Explanation**
+
+The DAP 2020 is a comprehensive document that outlines the procedures and guidelines for the acquisition of defence-related goods and services. The MoD is responsible for vetting and approving capital acquisition proposals, which are then processed through a multi-staged procurement process. The MoD's role in the DAP 2020 includes:
+
+* Reviewing and approving capital acquisition proposals from MoD Service Headquarters (SHQ) and Defence Research and Development Organisation (DRDO)
+* Ensuring compliance with MoD policies and guidelines
+* Coordinating with other government departments and agencies, such as the Ministry of Finance and the Ministry of Defence (MoD)
+* Providing guidance and support to MoD Service Headquarters and DRDO on procurement procedures and best practices
+
+The DAP 2020 also outlines the Defence Acquisition Procedure (DAP) 2020, which provides detailed guidelines for the acquisition of defence-related goods and services. The MoD is responsible for implementing and enforcing the DAP 2020, ensuring that all defence acquisitions are carried out in accordance with the approved procedures and guidelines.
+
+**3. Important Points**
+
+* The MoD plays a crucial role in the DAP 2020, overseeing and approving capital acquisition proposals across the Indian Armed Forces.
+* The MoD reviews and approves capital acquisition proposals from MoD Service Headquarters (SHQ) and DRDO.
+* The MoD ensures compliance with MoD policies and guidelines during the procurement process.
+* The MoD coordinates with other government departments and agencies, such as the Ministry of Finance and the Ministry of Defence (MoD).
+* The MoD provides guidance and support to MoD Service Headquarters and DRDO on procurement procedures and best practices.
+
+**4. Sources**
+
+* DAP_2020_cleaned.txt (Page 12)
+* DAP_2020.pdf.pdf (Page 12)
+* DAP_2020.pdf.pdf (Page 2)"
+ACR002,DoD,unambiguous,Indian Ministry of Defence,Department of Defence,Department of Defence,,,False,False,False,False,False,True,error_or_empty,302.194,"MoD_Annual_Report_2024_25.pdf (p.6, sim=0.4964) | MoD_Annual_Report_2024_25.pdf (p.125, sim=0.4933) | MoD_Annual_Report_2024_25_cleaned.txt (p.6, sim=0.4929)",Generation error: timed out
+ACR003,DDP,unambiguous,Defence Production,Department of Defence Production,Department of Defence Production,"Based on the provided context, the Defence Document Research Assistant will expand the defence acronym DDP as follows:","Based on the provided context, the Defence Document Research Assistant will expand the defence acronym DDP as follows:",False,False,False,False,False,False,incorrect,5.53,"MoD_Annual_Report_2024_25.pdf (p.126, sim=0.5991) | MoD_Annual_Report_2024_25_cleaned.txt (p.7, sim=0.5957) | MoD_Annual_Report_2024_25_cleaned.txt (p.126, sim=0.5951)","Based on the provided context, the Defence Document Research Assistant will expand the defence acronym DDP as follows:
+
+D - Domestic Manufacturing
+D - Domestic Production
+P - Production
+D - Drives
+
+Therefore, the expanded defence acronym DDP is: Domestic Manufacturing, Domestic Production, Production, and Drives."
+ACR004,DMA,unambiguous,Indian Ministry of Defence,Department of Military Affairs,Department of Military Affairs,Expanded Defence Acronym DMA:,Expanded Defence Acronym DMA:,False,False,False,True,False,False,incorrect,7.033,"MoD_Annual_Report_2024_25.pdf (p.132, sim=0.6376) | MoD_Annual_Report_2024_25_cleaned.txt (p.131, sim=0.6308) | MoD_Annual_Report_2024_25.pdf (p.131, sim=0.6247)","**Expanded Defence Acronym DMA:**
+
+The Defence Acronym DMA is created to foster jointness in training, staffing, and postings among the three Services, the Department of Military Affairs (DMA). The DMA is headed by the Chief of Defence Staff (CDS), who is also the Secretary of the Department of Military Affairs.
+
+**Key Points:**
+
+1. The DMA was created to promote jointness among the three Armed Forces of the country.
+2. The DMA is headed by the Chief of Defence Staff (CDS), who is also the Secretary of the Department of Military Affairs.
+3. The DMA's primary objective is to bring about jointness in training, staffing, and postings among the three Services.
+4. The DMA is responsible for coordinating the activities of the three Services, including training, staffing, and postings.
+
+**Sources:**
+
+1. MoD_Annual_Report_2024_25.pdf, Page 131
+2. MoD_Annual_Report_2024_25_cleaned.txt, Page 131"
+ACR005,DESW,unambiguous,Armed Forces Welfare,Department of Ex-Servicemen Welfare,Department of Ex-Servicemen Welfare | Department of Ex Servicemen Welfare,,,False,False,False,True,False,False,incorrect,8.548,"MoD_Annual_Report_2024_25_cleaned.txt (p.8, sim=0.6702) | MoD_Annual_Report_2024_25.pdf (p.8, sim=0.6543) | MoD_Annual_Report_2024_25_cleaned.txt (p.261, sim=0.5311)","**Important Points**
+
+The Defence Acquisition Research and Development Organisation (DARDO) is headed by a Secretary and deals with all defence-related matters, including procurement, research, and development.
+
+The Department of Ex-Servicemen Welfare (DESW) is responsible for administering various veteran resettlement schemes, such as the Kendriya Sainik Board (KSB) and the Zila Sainik Board (ZSB), as well as pension disbursement through the Scheme for Pensioners in Service (SPARSH) and the Ex-Servicemen Health Scheme (ECHS).
+
+**Sources**
+
+1. MoD_Annual_Report_2024_25_cleaned.txt, Page 8
+2. MoD_Annual_Report_2024_25.pdf, Page 8
+3. MoD_Annual_Report_2024_25_cleaned.txt, Page 261
+
+**Detailed Explanation**
+
+The Department of Ex-Servicemen Welfare (DESW) is headed by a Secretary and deals with all defence-related matters, including procurement, research, and development. The organisation is responsible for administering various veteran resettlement schemes, such as the Kendriya Sainik Board (KSB) and the Zila Sainik Board (ZSB), as well as pension disbursement through the Scheme for Pensioners in Service (SPARSH) and the Ex-Servicemen Health Scheme (ECHS). These schemes are administered by DESW to provide benefits to defence personnel and their families."
+ACR006,DDR&D,unambiguous,Defence Research and Development,Department of Defence Research and Development,Department of Defence Research and Development | Department of Defence Research & Development,,,False,False,False,False,False,False,incorrect,5.949,"MoD_Annual_Report_2024_25_cleaned.txt (p.7, sim=0.6179) | MoD_Annual_Report_2024_25.pdf (p.7, sim=0.5985) | MoD_Annual_Report_2024_25.pdf (p.227, sim=0.5414)","**Important Points**
+
+1. The Defence Research and Development (DDR&D) department is headed by a Secretary, who is also the Chairman of DRDO.
+2. DDR&D is responsible for directing strategic research in defence laboratories and technology clusters.
+3. The department oversees national defence laboratories and technology clusters.
+4. DDR&D's mission is to provide technological solutions to the services to enhance combat effectiveness.
+
+**Sources**
+
+* Document 1: MoD_Annual_Report_2024_25_cleaned.txt, Page 7
+* Document 2: MoD_Annual_Report_2024_25.pdf, Page 7
+* Document 3: MoD_Annual_Report_2024_25.pdf, Page 227"
+ACR007,SHQ,unambiguous,Defence Acquisition Procedure,Service Headquarters,Service Headquarters | Service Head Quarters,"Based on the provided Defence documents, the expanded defence acronym SHQ can be defined as follows:","Based on the provided Defence documents, the expanded defence acronym SHQ can be defined as follows:",False,False,False,False,False,False,incorrect,10.717,"DAP_2020_cleaned.txt (p.34, sim=0.6218) | DAP_2020.pdf.pdf (p.34, sim=0.6218) | DAP_2020_cleaned.txt (p.520, sim=0.5945)","Based on the provided Defence documents, the expanded defence acronym SHQ can be defined as follows:
+
+S - Subscribing to renowned defence equipment databases/specialist tools/consulting services available in the market to assist in examining the types and nature of equipment being deployed by our adversaries, as well as in the world and domestic market, to help in formulation of Integrated Capability Development Plans (ICDP) and drafting of realistic Subordinate Acquisition Requests (SARs), besides assisting Commanders to arrive at realistic benchmarking price.
+
+H - Hosted on MoD's Website and SHQ Website, SHQ may seek information from multiple sources, such as Defence Attaches, internet, other MoD/MHA/law enforcement agencies, defence journals/magazines/exhibitions, previously contracted cases and any other relevant information source, including renowned defence equipment databases.
+
+Q - Qualitative requirements and initiates acquisition cases through its respective SHQ, which enables wider market survey and participation, enabling SHQ to seek information from multiple sources, such as Defence Attaches, internet, other MoD/MHA/law enforcement agencies, defence journals/magazines/exhibitions, previously contracted cases and any other relevant information source, including renowned defence equipment databases.
+
+U - Utilizing the issue of RFI (Request for Information) is not a commitment, as stated in the documents.
+
+A - Assisting Commanders to arrive at realistic benchmarking price, which is a fundamental user requirement in the context of SQRs (Services Qualitative Requirements).
+
+Based on the provided context, SHQ stands for Subscribing to renowned defence equipment databases/specialist tools/consulting services, which are available in the market to assist in examining the types and nature of equipment being deployed by our adversaries, as well as in the world and domestic market, to help in formulation of Integrated Capability Development Plans (ICDP) and drafting of realistic Subordinate Acquisition Requests (SARs), besides assisting Commanders to arrive at realistic benchmarking price."
+ACR008,CDS,unambiguous,Armed Forces Administration,Chief of Defence Staff,Chief of Defence Staff,Expanded Defence Acronym CDS,Expanded Defence Acronym CDS,False,False,False,True,False,False,incorrect,6.878,"MoD_Annual_Report_2024_25.pdf (p.131, sim=0.6208) | MoD_Annual_Report_2024_25.pdf (p.219, sim=0.6007) | MoD_Annual_Report_2024_25_cleaned.txt (p.131, sim=0.59)","**Expanded Defence Acronym CDS**
+
+Based on the provided context, the Defence Acronym CDS can be expanded as follows:
+
+C - Chief of Defence Staff (CDS): The head of the Department of Military Affairs (DMA) and the permanent Chairperson of the Chiefs of Staff Committee.
+
+D - Department of Military Affairs (DMA): Created with the approval of Cabinet Committee on Security (CCS) to bring about jointness between the three Armed Forces of the country in training, staffing, procurement, and operations.
+
+S - Secretary of the Department of Military Affairs (DMA): The Secretary is responsible for the day-to-day operations of the Department of Military Affairs.
+
+The expanded Defence Acronym CDS can be summarized as:
+
+Chief of Defence Staff (CDS)
+Department of Military Affairs (DMA)
+Secretary of the Department of Military Affairs (DMA)
+
+This expanded Defence Acronym CDS provides a clear understanding of the roles and responsibilities of the Chief of Defence Staff, the Department of Military Affairs, and the Secretary of the Department of Military Affairs."
+ACR009,COAS,unambiguous,Indian Army Administration,Chief of the Army Staff,Chief of the Army Staff | Chief of Army Staff,The Chief of Army Staff (COAS) during an operational readiness review in Manipur interacted with infantry formations and inspected border security arrangements,The Chief of Army Staff (COAS) during an operational readiness review in Manipur interacted with infantry formations and inspected border security arrangements,False,False,False,True,False,False,incorrect,9.443,"MoD_Annual_Report_2024_25.pdf (p.134, sim=0.6422) | MoD_Annual_Report_2024_25_cleaned.txt (p.134, sim=0.6312) | MoD_Annual_Report_2024_25.pdf (p.133, sim=0.5839)","Based on the provided context, the COAS (Chief of Army Staff) during an operational readiness review in Manipur interacted with infantry formations and inspected border security arrangements.
+
+1. Direct Answer:
+The Chief of Army Staff (COAS) during an operational readiness review in Manipur interacted with infantry formations and inspected border security arrangements.
+
+2. Detailed Explanation:
+The COAS's interaction with infantry formations and inspection of border security arrangements in Manipur can be attributed to the following reasons:
+- The COAS's review of the security situation in Manipur, as mentioned in Document 2, indicated a need to assess the operational readiness of the Indian Army (IA) in the region.
+- The IA's designation of the period from 2022 to 2032 as the 'Decade of Transformation' suggests a focus on modernizing and enhancing its capabilities to address emerging threats.
+- The COAS's commitment to advancing national interests and protecting the country's sovereignty and unity from external and internal threats aligns with the IA's operational objectives.
+- The inspection of border security arrangements in Manipur can be seen as a critical aspect of ensuring the IA's operational readiness, as it involves assessing the effectiveness of the border security measures in place.
+
+3. Important Points:
+- The COAS's interaction with infantry formations and inspection of border security arrangements in Manipur highlights the IA's commitment to operational readiness and its efforts to address emerging threats.
+- The COAS's review of the security situation in Manipur and the IA's designation of the 'Decade of Transformation' underscore the IA's focus on modernizing and enhancing its capabilities.
+- The inspection of border security arrangements in Manipur is a critical aspect of ensuring the IA's operational readiness and its ability to protect the country's interests."
+ACR010,CNS,unambiguous,Indian Navy Administration,Chief of the Naval Staff,Chief of the Naval Staff | Chief of the Navy Staff | Chief of Navy Staff,"The Chief of the Navy Staff (CNS) is responsible for strengthening maritime cooperation in the Bay of Bengal. To achieve this, the CNS conducted an official naval visit to Bangladesh in June 2024","The Chief of the Navy Staff (CNS) is responsible for strengthening maritime cooperation in the Bay of Bengal. To achieve this, the CNS conducted an official naval visit to Bangladesh in June 2024",False,False,False,True,False,False,incorrect,7.092,"MoD_Annual_Report_2024_25_cleaned.txt (p.92, sim=0.5584) | MoD_Annual_Report_2024_25.pdf (p.92, sim=0.5566) | MoD_Annual_Report_2024_25.pdf (p.94, sim=0.4889)","**Important Points**
+
+1. The Chief of the Navy Staff (CNS) is the highest-ranking military officer in the Indian Navy.
+2. The CNS is responsible for the overall direction and control of the Indian Navy.
+3. The CNS plays a key role in shaping the country's maritime policy and coordinating its naval operations.
+
+**Sources**
+
+* Document 1: MoD_Annual_Report_2024_25_cleaned.txt, Page 92
+* Document 2: MoD_Annual_Report_2024_25.pdf, Page 92
+* Document 3: MoD_Annual_Report_2024_25.pdf, Page 94
+
+**Direct Answer**
+
+The Chief of the Navy Staff (CNS) is responsible for strengthening maritime cooperation in the Bay of Bengal. To achieve this, the CNS conducted an official naval visit to Bangladesh in June 2024."
+ACR011,CAS,unambiguous,Indian Air Force Administration,Chief of Air Staff,Chief of Air Staff | Chief of the Air Staff,Expanded Defence Acronym: CAS,Expanded Defence Acronym: CAS,False,False,False,True,False,False,incorrect,6.242,"MoD_Annual_Report_2024_25_cleaned.txt (p.93, sim=0.6558) | MoD_Annual_Report_2024_25.pdf (p.93, sim=0.6211) | MoD_Annual_Report_2024_25.pdf (p.220, sim=0.4766)","**Expanded Defence Acronym: CAS**
+
+Based on the provided context, the Defence Acronym CAS can be expanded to:
+
+C - Command
+A - Air Staff (CAS is the Chief of Air Staff, the highest-ranking officer in the Indian Air Force)
+
+In this expanded context, CAS stands for Command and Air Staff, which is the highest-ranking position in the Indian Air Force. The CAS is the head of the Indian Air Force and leads a delegation to Germany in May 2024, where they discussed multinational air exercises and aerospace sustenance.
+
+**Sources:**
+
+1. Document 1: MoD_Annual_Report_2024_25_cleaned.txt, Page 93
+2. Document 2: MoD_Annual_Report_2024_25.pdf, Page 93
+3. Document 3: MoD_Annual_Report_2024_25.pdf, Page 220"
+ACR012,ICG,unambiguous,Indian Navy & Maritime Security,Indian Coast Guard,Indian Coast Guard,Expanded Defence Acronym ICG,Expanded Defence Acronym ICG,False,False,False,True,False,False,incorrect,5.749,"MoD_Annual_Report_2024_25.pdf (p.39, sim=0.5771) | MoD_Annual_Report_2024_25_cleaned.txt (p.43, sim=0.5707) | MoD_Annual_Report_2024_25_cleaned.txt (p.54, sim=0.5677)","**Expanded Defence Acronym ICG**
+
+Based on the provided context, the expanded defence acronym ICG can be broken down as follows:
+
+I - Indian Coast Guard (ICG)
+C - Coast Guard
+G - Maritime Zones
+D - Defence
+
+Therefore, the expanded defence acronym ICG can be defined as:
+
+Indian Coast Guard, which is a maritime organisation responsible for safeguarding India's maritime zones, marine pollution response, and coastal search missions.
+
+**Sources:**
+
+* Document 1: MoD_Annual_Report_2024_25.pdf, Page 39
+* Document 2: MoD_Annual_Report_2024_25_cleaned.txt, Page 43
+* Document 3: MoD_Annual_Report_2024_25_cleaned.txt, Page 54"
+ACR013,BRO,unambiguous,Defence Infrastructure,Border Roads Organisation,Border Roads Organisation | Border Roads Organization,Expanded Defence Acronym BRO,Expanded Defence Acronym BRO,False,False,False,True,False,False,incorrect,5.826,"MoD_Annual_Report_2024_25_cleaned.txt (p.31, sim=0.5901) | MoD_Annual_Report_2024_25.pdf (p.31, sim=0.5847) | MoD_Annual_Report_2024_25_cleaned.txt (p.38, sim=0.5303)","**Expanded Defence Acronym BRO**
+
+Based on the provided context, the expanded defence acronym BRO can be broken down as follows:
+
+B - Border Roads Organisation (BRO)
+R - Regional
+O - Operations
+
+This expanded acronym provides a clear understanding of the organisation's primary focus and scope, which is to construct high-altitude strategic highways, bridges, and border tunnels across rugged mountain terrain, primarily for regional and strategic purposes.
+
+**Sources:**
+
+1. Document 1: MoD_Annual_Report_2024_25_cleaned.txt, Page 31
+2. Document 2: MoD_Annual_Report_2024_25.pdf, Page 31
+3. Document 3: MoD_Annual_Report_2024_25_cleaned.txt, Page 38"
+ACR014,NCC,unambiguous,Defence Youth & Training,National Cadet Corps,National Cadet Corps,"Based on the provided context, the National Cadet Corps (NCC) can be expanded as follows:","Based on the provided context, the National Cadet Corps (NCC) can be expanded as follows:",False,False,False,True,False,False,incorrect,5.804,"MoD_Annual_Report_2024_25.pdf (p.22, sim=0.6419) | MoD_Annual_Report_2024_25.pdf (p.21, sim=0.6246) | MoD_Annual_Report_2024_25_cleaned.txt (p.21, sim=0.6115)","Based on the provided context, the National Cadet Corps (NCC) can be expanded as follows:
+
+N - National
+C - Cadets
+C - Corps
+O - Organises
+A - Annual
+T - Training
+C - Camps
+and
+Y - Youth
+Exchange
+Programmes
+for
+S - School
+and
+C - College
+Cadets.
+
+Sources:
+
+* Document 1: MoD_Annual_Report_2024_25.pdf, Page: 22
+* Document 2: MoD_Annual_Report_2024_25.pdf, Page: 21
+* Document 3: MoD_Annual_Report_2024_25_cleaned.txt, Page: 21"
+ACR015,CGDA,unambiguous,Defence Finance,Controller General of Defence Accounts,Controller General of Defence Accounts,CGDA: Overseeing the Defence Accounts Department and modernising pension and pay disbursements through digital systems is the responsibility of the CGDA,CGDA: Overseeing the Defence Accounts Department and modernising pension and pay disbursements through digital systems is the responsibility of the CGDA,False,False,False,True,False,False,incorrect,8.505,"MoD_Annual_Report_2024_25_cleaned.txt (p.87, sim=0.5325) | MoD_Annual_Report_2024_25.pdf (p.85, sim=0.5305) | MoD_Annual_Report_2024_25.pdf (p.86, sim=0.5216)","**CGDA: Overseeing the Defence Accounts Department and modernising pension and pay disbursements through digital systems is the responsibility of the CGDA.**
+
+The Central Government Department (CGDA) is responsible for overseeing the Defence Accounts Department (DAD) and modernising pension and pay disbursements through digital systems. The CGDA is headed by the Controller General of Defence Accounts (CGDA) and is mandated to carry out the functions of Internal Audit, Accounts, Payments and Financial Advice to all organisations under the Ministry of Defence.
+
+The CGDA plays a crucial role in ensuring the optimum and outcome-oriented utilisation and management of defence finance to meet defence-related national security objectives. The department operates through a robust network of 1,154 offices located across 269 locations throughout the country.
+
+The CGDA is also responsible for managing the Ministry of Defence's gross budget and is involved in various projects, including the Project e-Raks and the Project SAMPŪRṆA, which aim to strengthen the cyber security framework in the Defence Accounts Department and modernise pension and pay disbursements through digital systems.
+
+The CGDA's responsibilities include:
+
+* Overseeing the Defence Accounts Department (DAD)
+* Modernising pension and pay disbursements through digital systems
+* Ensuring the optimum and outcome-oriented utilisation and management of defence finance
+* Carrying out internal audit, accounts, payments, and financial advice to all organisations under the Ministry of Defence
+* Managing the Ministry of Defence's gross budget
+
+In summary, the CGDA is responsible for overseeing the Defence Accounts Department and modernising pension and pay disbursements through digital systems, ensuring the optimum and outcome-oriented utilisation and management of defence finance, and carrying out various projects aimed at strengthening the cyber security framework in the Defence Accounts Department."
+ACR016,DSSC,unambiguous,Military Training,Defence Services Staff College,Defence Services Staff College,"The Defence Services Staff College (DSSC) Wellington is a joint command and staff training institution that provides a unique opportunity for mid-career officers from all three Services (Army, Navy, and Air Force) and friendly foreign nations to attend training courses. The institution is based in Wellington, New Zealand, and is a key component of the Defence Forces' (DF) training and development strategy","The Defence Services Staff College (DSSC) Wellington is a joint command and staff training institution that provides a unique opportunity for mid-career officers from all three Services (Army, Navy, and Air Force) and friendly foreign nations to attend training courses. The institution is based in Wellington, New Zealand, and is a key component of the Defence Forces' (DF) training and development strategy",False,False,False,True,False,False,incorrect,10.282,"MoD_Annual_Report_2024_25_cleaned.txt (p.83, sim=0.6194) | MoD_Annual_Report_2024_25.pdf (p.83, sim=0.6171) | MoD_Annual_Report_2024_25.pdf (p.131, sim=0.57)","**Expanded Defence Acronym DSSC: Mid-career Officers from all three Services and friendly foreign nations attend joint command and staff training courses at DSSC Wellington.**
+
+**Sources:**
+
+1. Document 1: MoD_Annual_Report_2024_25_cleaned.txt, Page 83
+2. Document 2: MoD_Annual_Report_2024_25.pdf, Page 83
+3. Document 3: MoD_Annual_Report_2024_25.pdf, Page 131
+
+**Direct Answer:**
+
+The Defence Services Staff College (DSSC) Wellington is a joint command and staff training institution that provides a unique opportunity for mid-career officers from all three Services (Army, Navy, and Air Force) and friendly foreign nations to attend training courses. The institution is based in Wellington, New Zealand, and is a key component of the Defence Forces' (DF) training and development strategy.
+
+**Detailed Explanation:**
+
+The Defence Services Staff College (DSSC) Wellington was established in 2019 to provide a platform for mid-career officers from all three Services to develop their leadership and command skills. The college is designed to foster a culture of professionalism, teamwork, and mutual respect among its students, who come from diverse backgrounds and nationalities.
+
+The training courses offered at DSSC Wellington are designed to equip mid-career officers with the necessary skills and knowledge to lead and manage complex military operations. The courses cover a range of topics, including command and staff management, strategic planning, and international relations.
+
+**Important Points:**
+
+* DSSC Wellington is a joint institution, providing training opportunities for mid-career officers from all three Services and friendly foreign nations.
+* The college is based in Wellington, New Zealand, and is a key component of the Defence Forces' training and development strategy.
+* The training courses offered at DSSC Wellington are designed to equip mid-career officers with the necessary skills and knowledge to lead and manage complex military operations.
+* The college fosters a culture of professionalism, teamwork, and mutual respect among its students.
+
+**Sources:**
+
+1. Document 1: MoD_Annual_Report_2024_25_cleaned.txt, Page 83
+2. Document 2: MoD_Annual_Report_2024_25.pdf, Page 83
+3. Document 3: MoD_Annual_Report_2024_25.pdf, Page 131"
+ACR017,CDM,unambiguous,Military Training,College of Defence Management,College of Defence Management,"Based on the provided context, the Defence Acronym CDM can be expanded as follows:","Based on the provided context, the Defence Acronym CDM can be expanded as follows:",False,False,False,True,False,False,incorrect,6.112,"MoD_Annual_Report_2024_25_cleaned.txt (p.83, sim=0.7151) | MoD_Annual_Report_2024_25.pdf (p.83, sim=0.701) | MoD_Annual_Report_2024_25.pdf (p.77, sim=0.5897)","Based on the provided context, the Defence Acronym CDM can be expanded as follows:
+
+C - College of Defence Management (CDM)
+D - Defence Services Staff College (DSSC)
+M - Military Officers (Col & Equivalent)
+
+This expansion highlights the key components of the Defence Management system, which includes:
+
+1. College of Defence Management (CDM): This is the primary institution for imparting skills of contemporary management to senior leadership of the three Services, Para Military Forces, officers of the Ministry of Defence, and International participants.
+2. Defence Services Staff College (DSSC): This institution provides an invigorating environment for Middle Level Military Leadership, creating excellent staff officers and stellar leaders.
+3. Military Officers (Col & Equivalent): This refers to the officers who are part of the three Services and are seeking higher defence management and resource-planning education.
+
+The Defence Management system plays a crucial role in the development of senior officers, and the College of Defence Management (CDM) is a key component of this system. The Defence Services Staff College (DSSC) is also an important institution, providing a specialized environment for Middle Level Military Leadership."
+ACR018,NDC,unambiguous,Military Training,National Defence College,National Defence College,"Based on the provided context, the expanded defence acronym NDC can be broken down as follows:","Based on the provided context, the expanded defence acronym NDC can be broken down as follows:",False,False,False,True,False,False,incorrect,4.961,"MoD_Annual_Report_2024_25.pdf (p.77, sim=0.7696) | MoD_Annual_Report_2024_25_cleaned.txt (p.77, sim=0.7605) | MoD_Annual_Report_2024_25.pdf (p.186, sim=0.5844)","Based on the provided context, the expanded defence acronym NDC can be broken down as follows:
+
+N - National Defence College
+D - Defence
+C - Commanders and civil servants
+
+This expanded acronym highlights the key components of the National Defence College, which focuses on the intellectual development and strategic enculturation of senior military commanders and civil servants to prepare them for national security and grand strategy."
+ACR019,AFT,unambiguous,Armed Forces Administration,Armed Forces Tribunal,Armed Forces Tribunal,,,False,False,False,True,False,False,incorrect,11.408,"MoD_Annual_Report_2024_25_cleaned.txt (p.83, sim=0.617) | MoD_Annual_Report_2024_25.pdf (p.83, sim=0.5848) | MoD_Annual_Report_2024_25_cleaned.txt (p.83, sim=0.5428)","**Important Points**
+
+The Armed Forces Tribunal (AFT) is a key institution within the Indian Armed Forces, established to adjudicate disputes over service conditions, commissions, and court-martial appeals of Armed Forces personnel. The AFT operates regional benches, which are set up to handle various types of cases.
+
+**Sources**
+
+1. MoD_Annual_Report_2024_25_cleaned.txt, Page 83
+2. MoD_Annual_Report_2024_25.pdf, Page 83
+3. MoD_Annual_Report_2024_25_cleaned.txt, Page 83
+
+**Detailed Explanation**
+
+The Armed Forces Tribunal (AFT) is a crucial institution within the Indian Armed Forces, established to address various grievances and disputes related to service conditions, commissions, and court-martial appeals of Armed Forces personnel. The AFT operates regional benches, which are strategically located at different parts of the country to cater to the diverse needs of the Armed Forces personnel.
+
+The AFT is set up to adjudicate disputes over service conditions, commissions, and court-martial appeals, ensuring that the rights of Armed Forces personnel are protected and their grievances are addressed in a fair and impartial manner. The AFT operates regional benches, which are responsible for handling cases related to the following:
+
+* Service conditions: The AFT is responsible for adjudicating disputes related to service conditions, including allowances, benefits, and other related matters.
+* Commissions: The AFT handles cases related to commissions, including promotions, transfers, and other related matters.
+* Court-martial appeals: The AFT is responsible for adjudicating appeals related to court-martial cases, ensuring that the rights of the accused personnel are protected.
+
+The AFT operates at different regional levels, including:
+
+* Delhi (Principal Bench): The Delhi bench is responsible for handling cases related to the Delhi region.
+* Regional Benches: The regional benches are set up at different locations across the country, including Chennai, Jaipur, Lucknow, Chandigarh, Kolkata, Kochi, Guwahati, Mumbai, Jabalpur, and Srinagar (functioning at Jammu).
+
+The AFT plays a vital role in ensuring that the rights of Armed Forces personnel are protected and their grievances are addressed in a fair and impartial manner."
+ACR020,DGDE,unambiguous,Indian Ministry of Defence,Directorate General Defence Estates,Directorate General Defence Estates | Directorate General of Defence Estates,Expanded Definition of DGDE,Expanded Definition of DGDE,False,False,False,True,False,False,incorrect,9.565,"MoD_Annual_Report_2024_25_cleaned.txt (p.59, sim=0.6804) | MoD_Annual_Report_2024_25.pdf (p.59, sim=0.6606) | MoD_Annual_Report_2024_25_cleaned.txt (p.122, sim=0.5418)","**Expanded Definition of DGDE**
+
+Based on the provided context, the Directorate General Defence Estates (DGDE) is responsible for the management of defence land records, cantonment boards, and military estate administration. This includes:
+
+* Management of defence land records, which involves maintaining accurate and up-to-date records of defence land ownership, usage, and management.
+* Administration of cantonment boards, which are responsible for the administration of defence lands within the notified Cantonments.
+* Management of military estate administration, which includes the administration of defence estates, including the procurement, maintenance, and disposal of defence equipment and infrastructure.
+
+**Key Responsibilities of DGDE**
+
+The key responsibilities of DGDE include:
+
+* Maintaining accurate and up-to-date records of defence land ownership, usage, and management.
+* Administering defence lands within the notified Cantonments, including the management of cantonment boards.
+* Procuring, maintaining, and disposing of defence equipment and infrastructure.
+* Ensuring compliance with defence regulations and policies.
+
+**DGDE's Structure and Organizational Arrangement**
+
+The Directorate General Defence Estates (DGDE) is structured as follows:
+
+* Six Principal Directorates, each responsible for a specific area of defence land management.
+* Field offices, which supervise a number of Defence Estates Offices, Assistant Defence Estates Offices, and Cantonment Boards.
+* Technical Directorates, which consolidate existing 03 Technical Directorates into 06 by merging 03 Tech Dtes.
+
+**Sources**
+
+* MoD_Annual_Report_2024_25_cleaned.txt, Page 59
+* MoD_Annual_Report_2024_25.pdf, Page 59
+* MoD_Annual_Report_2024_25_cleaned.txt, Page 122"
+ACR021,DAP,unambiguous,Defence Acquisition Procedure,Defence Acquisition Procedure,Defence Acquisition Procedure,"Based on the provided context, the expanded defence acronym DAP can be broken down as follows:","Based on the provided context, the expanded defence acronym DAP can be broken down as follows:",False,False,False,True,False,False,incorrect,7.686,"DAP_2020_cleaned.txt (p.10, sim=0.6658) | DAP_2020.pdf.pdf (p.10, sim=0.6658) | DAP_2020.pdf.pdf (p.12, sim=0.6644)","Based on the provided context, the expanded defence acronym DAP can be broken down as follows:
+
+D - Defence Acquisition Procedure (DAP)
+  - This is the overarching framework that governs the acquisition of military equipment, systems, and platforms.
+
+A - Acquisition
+  - This refers to the process of procuring goods or services from various sources, including indigenous production, imports, and foreign collaborations.
+
+P - Procurement
+  - This is the process of selecting and purchasing goods or services from various sources.
+
+D - Defence
+  - This refers to the defence sector, which includes the production, procurement, and maintenance of military equipment and systems.
+
+Based on the provided context, the expanded defence acronym DAP can be further broken down as follows:
+
+1. Capital Acquisition Categories
+2. Trials
+3. Offsets
+4. Make procedures
+
+These categories are governed by the Defence Acquisition Procedure (DAP), which aims to ensure timely acquisition of military equipment, systems, and platforms while providing for the highest degree of probity, public accountability, transparency, fair competition, and a level-playing field."
+ACR022,DAC,unambiguous,Defence Acquisition Procedure,Defence Acquisition Council,Defence Acquisition Council,Expanded Definition of DAC,Expanded Definition of DAC,False,False,False,True,False,False,incorrect,10.089,"MoD_Annual_Report_2024_25.pdf (p.52, sim=0.6383) | DAP_2020_cleaned.txt (p.42, sim=0.622) | DAP_2020.pdf.pdf (p.42, sim=0.622)","**Expanded Definition of DAC**
+
+The Defence Acquisition Council (DAC) is a high-level decision-making body in the Indian Ministry of Defence (MoD) responsible for acquiring defence equipment and technology for the Indian Armed Forces. The DAC is chaired by the Raksha Mantri, the Minister of Defence, and is composed of senior officials from the MoD, including the Chief of Defence Staff, the Chief of the Army Staff, the Chief of the Naval Staff, and the Chief of the Air Staff.
+
+The DAC plays a crucial role in determining the acquisition of defence equipment and technology, including foreign equipment imports, and decides when such imports qualify as an exception to the normal procurement process. The DAC's decisions are based on the principles of necessity, necessity of the occasion, and the availability of alternative sources of defence equipment and technology.
+
+**Key Functions of DAC:**
+
+1. **Acquisition of Defence Equipment and Technology**: The DAC is responsible for acquiring defence equipment and technology for the Indian Armed Forces, including foreign equipment imports.
+2. **High-Value AoN Approvals**: The DAC grants high-value AoN approvals to defence projects, which are considered high-priority and require significant investment.
+3. **Decisions on Foreign Equipment Imports**: The DAC decides when foreign equipment imports qualify as an exception to the normal procurement process, taking into account factors such as necessity, necessity of the occasion, and availability of alternative sources.
+4. **Categorization of Defence Equipment**: The DAC categorizes defence equipment and technology based on the proposal of the Strategic Headquarters (SHQ) and recommends categorization to the Defence Acquisition Council (DAC) for approval.
+
+**Sources:**
+
+* MoD_Annual_Report_2024_25.pdf, Page 52
+* DAP_2020_cleaned.txt, Page 42
+* DAP_2020.pdf.pdf, Page 42"
+ACR023,AoN,unambiguous,Defence Acquisition Procedure,Acceptance of Necessity,Acceptance of Necessity,"Based on the provided context, the Defence acronym AoN stands for ""After Obtaining Notion""","Based on the provided context, the Defence acronym AoN stands for ""After Obtaining Notion",False,False,False,False,False,False,incorrect,8.903,"DAP_2020.pdf.pdf (p.360, sim=0.6411) | DAP_2020_cleaned.txt (p.53, sim=0.634) | DAP_2020.pdf.pdf (p.53, sim=0.634)","Based on the provided context, the Defence acronym AoN stands for ""After Obtaining Notion"". 
+
+Here's an expanded explanation of the defence acronym AoN:
+
+AoN stands for ""After Obtaining Notion"". This defence acronym is used to verify the cost and categorization of a major capital purchase before an RFP (Request for Proposal) can be issued. The purpose of AoN is to ensure that the requirement is properly approved and categorized before proceeding with the procurement process.
+
+The AoN process involves the following steps:
+
+1. The requirement must be formally approved by the AoN, which verifies the cost and categorization of the requirement.
+2. The AoN approval is typically obtained after internal vetting of the draft RFP, which includes comments from stakeholders and other relevant parties.
+3. The AoN approval is then used to inform the issuance of the RFP, which is typically done after the AoN approval is obtained.
+4. The AoN approval is also used to determine the eligibility of the requirement for the procurement process, and to identify any potential issues or concerns that need to be addressed.
+
+The AoN process is an important step in ensuring that the procurement process is transparent, fair, and compliant with Defence regulations and policies. It helps to prevent unnecessary delays or re-procurement, and ensures that the requirement is properly approved and categorized before proceeding with the procurement process.
+
+Sources:
+
+* DAP_2020.pdf.pdf, Page 53
+* DAP_2020_cleaned.txt, Page 53"
+ACR024,IDDM,unambiguous,Defence Procurement,"Indigenously Designed, Developed and Manufactured","Indigenously Designed, Developed and Manufactured | Indigenously Designed Developed and Manufactured | Indigenous Design, Development and Manufacture","Based on the provided context, the defence acronym IDDM can be expanded as follows:","Based on the provided context, the defence acronym IDDM can be expanded as follows:",False,False,False,False,False,False,incorrect,6.144,"DAP_2020_cleaned.txt (p.13, sim=0.7057) | DAP_2020.pdf.pdf (p.13, sim=0.7057) | DAP_2020_cleaned.txt (p.13, sim=0.6615)","Based on the provided context, the defence acronym IDDM can be expanded as follows:
+
+IDDM stands for ""Indian Defence Manufacturing and Development"". This acronym represents the highest priority tier in capital procurement, where Indian ownership and at least 50% indigenous content are mandatory.
+
+In other words, IDDM refers to the procurement of defence equipment and services from Indian vendors that meet the following criteria:
+
+* Indian ownership: The vendor must be an Indian entity or a joint venture between Indian and foreign entities.
+* At least 50% indigenous content: The defence equipment or services must be designed, developed, and manufactured in India with a minimum of 50% Indigenous Content (IC) on the cost basis of the base contract price.
+
+This tier is considered the highest priority due to its emphasis on indigenous development and ownership, as well as the mandatory indigenous content requirement."
+ACR025,IC,unambiguous,Defence Procurement,Indigenous Content,Indigenous Content,"The defence acronym IC stands for ""Indigenous Content"", which refers to the percentage of cost that is attributed to the production of Defence Systems, Equipment, and Vehicles (DSEVs) that is derived from domestic sources, such as local materials, manufacturing processes, and labor","Indigenous Content"", which refers to the percentage of cost that is attributed to the production of Defence Systems, Equipment, and Vehicles (DSEVs) that is derived from domestic sources, such as local materials, manufacturing processes, and labor",False,False,False,True,False,False,incorrect,11.287,"DAP_2020_cleaned.txt (p.25, sim=0.6306) | DAP_2020.pdf.pdf (p.25, sim=0.6306) | DAP_2020_cleaned.txt (p.450, sim=0.6112)","**1. Direct Answer**
+
+The defence acronym IC stands for ""Indigenous Content"", which refers to the percentage of cost that is attributed to the production of Defence Systems, Equipment, and Vehicles (DSEVs) that is derived from domestic sources, such as local materials, manufacturing processes, and labor.
+
+**2. Detailed Explanation**
+
+The IC calculation is a critical component of the Defence Procurement System (DPS), as it ensures that the cost of DSEVs is minimized while maintaining the required domestic value-addition targets. The IC percentage is calculated based on the Base Contract Price (BCP) of the vendor, which is the minimum price at which the vendor can produce the DSEV.
+
+The IC percentage is calculated as follows:
+
+* For Buy (Indian-IDDM), Buy (Indian), Buy (Global-Manufacture in India), and Buy (Global) (for Indian Sellers), the IC percentage is set at 10% of the BCP.
+* For Buy & Make (Indian), the IC percentage is set at 20% of the BCP.
+
+The IC percentage is calculated by multiplying the BCP by the IC percentage and dividing by 100. The resulting value is then converted to a percentage.
+
+The IC calculation is based on the following elements:
+
+* Direct costs (including Custom Duties, Freight/transportation, and insurance) are excluded from the IC calculation.
+* The IC percentage is calculated on the cost basis of the Base Contract Price (BCP) of the vendor.
+
+**3. Important Points**
+
+* The IC percentage is a critical component of the DPS, as it ensures that the cost of DSEVs is minimized while maintaining the required domestic value-addition targets.
+* The IC percentage is calculated based on the BCP of the vendor, which is the minimum price at which the vendor can produce the DSEV.
+* The IC percentage is set at 10% for Buy (Indian-IDDM), Buy (Indian), Buy (Global-Manufacture in India), and Buy (Global) (for Indian Sellers), and 20% for Buy & Make (Indian).
+* The IC percentage is calculated on the cost basis of the BCP, and direct costs (including Custom Duties, Freight/transportation, and insurance) are excluded from the calculation.
+* The IC percentage is used to ensure that the cost of DSEVs is minimized while maintaining the required domestic value-addition targets.
+
+**4. Sources**
+
+* DAP_2020_cleaned.txt, Page 25
+* DAP_2020.pdf.pdf, Page 25
+* DAP_2020_cleaned.txt, Page 450"
+ACR026,RFI,unambiguous,Defence Acquisition Procedure,Request For Information,Request For Information | Request for Information,"Based on the provided context, the expanded defence acronym RFI stands for:","Based on the provided context, the expanded defence acronym RFI stands for:",False,False,False,True,False,False,incorrect,6.506,"DAP_2020_cleaned.txt (p.36, sim=0.6881) | DAP_2020.pdf.pdf (p.36, sim=0.6881) | DAP_2020.pdf.pdf (p.34, sim=0.657)","Based on the provided context, the expanded defence acronym RFI stands for:
+
+R - Research
+I - Information
+F - Feedback
+
+This acronym represents the steps involved in issuing a Request for Information (RFI) to potential domestic and foreign suppliers, as outlined in the context:
+
+1. **R**esearch: SHQs conduct research to identify potential suppliers and gather information about their capabilities.
+2. **I**nformation: SHQs issue a non-committal RFI to gather information about the potential suppliers, including their attributes, capabilities, and requirements.
+3. **F**eedback: SHQs receive feedback from potential suppliers, which is incorporated into the RFI, providing a basis for the selection of vendors.
+
+This approach allows SHQs to gather information, assess capabilities, and make informed decisions about the vendors without committing to a specific outcome or requirement."
+ACR027,RFP,unambiguous,Defence Acquisition Procedure,Request For Proposal,Request For Proposal | Request for Proposal,Expanded Defence Acronym RFP,Expanded Defence Acronym RFP,False,False,False,False,False,False,incorrect,9.383,"DAP_2020_cleaned.txt (p.53, sim=0.6364) | DAP_2020.pdf.pdf (p.53, sim=0.6364) | DAP_2020_cleaned.txt (p.350, sim=0.6263)","**Expanded Defence Acronym RFP**
+
+Based on the provided context, the Defence Acronym RFP stands for:
+
+R - Recognition of Binding Technical and Commercial Bids
+F - Formal Invitation to Vendors
+P - Procurement Phase Selection
+
+**Explanation**
+
+The Defence Acronym RFP is a formal process used by the Defence Department to invite binding technical and commercial bids from shortlisted vendors. Once the Acquisition Wing has accorded AoN (Authority for the National) to the Defence Department, the formal RFP is issued to invite vendors to submit their bids. The RFP outlines the procurement requirements, including the type of procurement, the scope of work, and the evaluation criteria.
+
+The formal RFP serves as a binding contract between the Defence Department and the vendor, outlining the terms and conditions of the procurement. The procurement phase selection is a critical step, where the Defence Department selects the most suitable vendor based on the submitted bids.
+
+**Important Points**
+
+* The Defence Acronym RFP is a formal process used to invite binding technical and commercial bids from shortlisted vendors.
+* The formal RFP is issued once the Acquisition Wing has accorded AoN to the Defence Department.
+* The procurement phase selection is a critical step in the RFP process.
+* The Defence Department evaluates the bids based on the evaluation criteria outlined in the RFP.
+
+**Sources**
+
+* Document 1: DAP_2020_cleaned.txt, Page 53
+* Document 2: DAP_2020.pdf.pdf, Page 53
+* Document 3: DAP_2020_cleaned.txt, Page 350"
+ACR028,EoI,unambiguous,Defence Acquisition Procedure,Expression of Interest,Expression of Interest,Expanded Defence Acronym EoI,Expanded Defence Acronym EoI,False,False,False,True,False,False,incorrect,11.414,"DAP_2020_cleaned.txt (p.524, sim=0.6785) | DAP_2020_cleaned.txt (p.354, sim=0.6784) | DAP_2020.pdf.pdf (p.524, sim=0.6768)","**Expanded Defence Acronym EoI**
+
+Based on the provided context, the Defence Acronym EoI can be expanded to include the following components:
+
+1. **E**: Expression of Interest (EoI) - This is the initial step in the procurement process, where potential suppliers or partners express their interest in participating in a project or programme.
+2. **O**: On-Site Visit (OSV) - This is a follow-up step to the EoI, where the selected supplier or partner is invited to conduct a site visit to assess the project's technical and financial capabilities.
+3. **I**: Invitation to Tender (ITT) - This is the next step in the procurement process, where the selected supplier or partner is invited to submit a tender to participate in the project.
+4. **S**: Shortlisting - This is the process of selecting the most suitable suppliers or partners for the project, based on their technical and financial capabilities.
+5. **P**: Proposal - This is the document submitted by the selected supplier or partner, outlining their proposal for the project, including their technical and financial capabilities.
+6. **A**: Agreement - This is the final step in the procurement process, where the selected supplier or partner signs an agreement with the Defence Department to participate in the project.
+
+Therefore, the expanded Defence Acronym EoI can be summarized as:
+
+EoI → OSV → ITT → Shortlisting → Proposal → Agreement
+
+This expanded acronym provides a clear understanding of the procurement process, from initial expression of interest to final agreement."
+ACR029,TEC,unambiguous,Defence Acquisition Procedure,Technical Evaluation Committee,Technical Evaluation Committee,"Based on the provided context, the Defence acronym TEC can be expanded as follows:","Based on the provided context, the Defence acronym TEC can be expanded as follows:",False,False,False,True,False,False,incorrect,7.933,"DAP_2020_cleaned.txt (p.534, sim=0.6013) | DAP_2020_cleaned.txt (p.55, sim=0.5913) | DAP_2020.pdf.pdf (p.55, sim=0.5913)","Based on the provided context, the Defence acronym TEC can be expanded as follows:
+
+TEC stands for Technical Evaluation Committee, which is a committee constituted by the SHQ (Standing Headquarters for Quality Assurance) for the evaluation of technical bids received in response to an RFP (Request for Proposal). The TEC includes representatives from the User Service, Maintenance Agency, and QA agency, as well as representatives from FM (in non-delegated cases) and PIFA/IFA (Capital) (in delegated power cases), to verify financial criteria as laid down for Vendor Selection Criteria, if applicable. In cases involving ToT (Technical Operations and Transfer) or Indigenous design, the TEC may also include representatives from PA (Procurement Authority) nominated by AoN (Authority for National Procurement) according to the authority for absorption of ToT/DRDO (in cases involving ToT or Indigenous design).
+
+Sources:
+- Document 1: DAP_2020_cleaned.txt, Page 534
+- Document 2: DAP_2020_cleaned.txt, Page 55
+- Document 3: DAP_2020.pdf.pdf, Page 55"
+ACR030,CNC,unambiguous,Defence Acquisition Procedure,Contract Negotiation Committee,Contract Negotiation Committee | Contract Negotiations Committee,"Based on the provided context, the Defence acronym CNC can be expanded as follows:","Based on the provided context, the Defence acronym CNC can be expanded as follows:",False,False,False,True,False,False,incorrect,5.446,"DAP_2020.pdf.pdf (p.547, sim=0.6382) | DAP_2020_cleaned.txt (p.547, sim=0.6319) | DAP_2020.pdf.pdf (p.66, sim=0.6216)","Based on the provided context, the Defence acronym CNC can be expanded as follows:
+
+C - Contract Negotiation Committee
+N - Nodal body for processing procurement cases
+C - Comparative Statement of Tenders (CST) preparation
+O - Operations/urgent requirement management
+
+Therefore, the expanded Defence acronym CNC can be defined as: Contract Negotiation Committee, Nodal body for Contract Negotiation, Nodal body for Contract Negotiation Committee, Comparative Statement of Tenders, Operations/urgent requirement management."
+ACR031,TOEC,unambiguous,Defence Procurement,Technical Offset Evaluation Committee,Technical Offset Evaluation Committee,"Based on the provided context, the Defence Offset Evaluation Committee (TOEC) is a committee responsible for evaluating and vetting technical offset proposals accompanying foreign procurement bids. The committee is composed of representatives from various Defence departments and agencies, including the Department of Defence Production (DOMW), Defence (Fin), DRDO, and Defence Acquisition (Acquisition) Wing (DOMW)","Based on the provided context, the Defence Offset Evaluation Committee (TOEC) is a committee responsible for evaluating and vetting technical offset proposals accompanying foreign procurement bids. The committee is composed of representatives from various Defence departments and agencies, including the Department of Defence Production (DOMW), Defence (Fin), DRDO, and Defence Acquisition (Acquisition) Wing (DOMW)",False,False,False,True,False,False,incorrect,7.952,"DAP_2020_cleaned.txt (p.128, sim=0.6497) | DAP_2020.pdf.pdf (p.128, sim=0.6497) | DAP_2020.pdf.pdf (p.126, sim=0.6496)","Based on the provided context, the Defence Offset Evaluation Committee (TOEC) is a committee responsible for evaluating and vetting technical offset proposals accompanying foreign procurement bids. The committee is composed of representatives from various Defence departments and agencies, including the Department of Defence Production (DOMW), Defence (Fin), DRDO, and Defence Acquisition (Acquisition) Wing (DOMW).
+
+The TOEC is responsible for:
+
+1. Formulating Defence Offset Guidelines
+2. Technical evaluation of offset proposals
+3. Monitoring the discharge of offset obligations
+4. Chairing Technical Offset Evaluation Committee (TOEC) for technical evaluation of offset proposals
+5. Participating in Commercial evaluation of offset proposals as members of the Commercial Offset Committee (CNC)
+
+The TOEC Report is forwarded to the Department of Defence Acquisition (Acquisition) Technical for acceptance.
+
+In the context of the provided documents, the TOEC is mentioned as being constituted by the ADG Acquisition Technical with approval of the DG (Acquisition). The TOEC will include representatives of the SHQs, Defence (Fin), DRDO, and DOMW. The Committee may also include experts, as may be deemed necessary, with approval of the DG (Acquisition). The TOEC will be chaired by JS (DOMW). The Member Secretary shall be nominated by the SHQs. The TOEC Report will be forwarded to DG(Acq) through ADG Acquisition Technical for acceptance.
+
+Therefore, the expanded Defence acronym TOEC is:
+
+Technical Offset Evaluation Committee"
+ACR032,CFA,unambiguous,Defence Acquisition Procedure,Competent Financial Authority,Competent Financial Authority,Expanded Defence Acronym CFA,Expanded Defence Acronym CFA,False,False,False,False,False,False,incorrect,4.958,"DAP_2020_cleaned.txt (p.166, sim=0.6488) | DAP_2020.pdf.pdf (p.166, sim=0.6488) | DAP_2020_cleaned.txt (p.518, sim=0.5958)","**Expanded Defence Acronym CFA**
+
+Based on the provided context, the Defence Acronym CFA can be expanded as follows:
+
+C - Contract
+F - Financial
+A - Authority
+
+Therefore, the expanded Defence Acronym CFA can be defined as: Contract Financial Authority.
+
+This expanded acronym provides a clear and concise definition of the CFA, which is the designated authority responsible for obtaining financial sanction before signing the final procurement contract."
+ACR033,SoC,unambiguous,Defence Acquisition Procedure,Statement of Case,Statement of Case,"The defence acronym SoC stands for ""Structured Justification Certificate"", which is a document prepared by the initiating branch to seek categorisation and AoN (Authorisation for the Next Order) approval for a defence project or system","Structured Justification Certificate"", which is a document prepared by the initiating branch to seek categorisation and AoN (Authorisation for the Next Order) approval for a defence project or system",False,False,False,False,False,False,incorrect,12.468,"DAP_2020_cleaned.txt (p.554, sim=0.5935) | DAP_2020.pdf.pdf (p.554, sim=0.5935) | DAP_2020_cleaned.txt (p.42, sim=0.5706)","**1. Direct Answer**
+
+The defence acronym SoC stands for ""Structured Justification Certificate"", which is a document prepared by the initiating branch to seek categorisation and AoN (Authorisation for the Next Order) approval for a defence project or system.
+
+**2. Detailed Explanation**
+
+The SoC is a structured document that provides a clear and comprehensive justification for the defence project or system. It is prepared by the initiating branch, typically the User/Plans Directorate, and is used to demonstrate that the project or system meets the required defence standards and specifications.
+
+The SoC typically includes the following elements:
+
+* A detailed description of the project or system, including its purpose, scope, and technical specifications
+* A justification for the project or system, including its benefits, advantages, and expected outcomes
+* A comparison with similar products available in the market, including their specifications and performance
+* A discussion of the project or system's interoperability and commonality with other defence systems
+* A review of the project or system's technical specifications and performance
+
+The SoC is used to support the defence procurement process, particularly for AoN approval. It provides a clear and concise justification for the defence project or system, and helps to demonstrate its value and suitability for defence use.
+
+**3. Important Points**
+
+* The SoC is a critical document in the defence procurement process, as it provides a clear justification for the defence project or system.
+* The SoC is typically prepared by the initiating branch, and is used to seek AoN approval for the defence project or system.
+* The SoC includes a detailed description of the project or system, its purpose, scope, and technical specifications.
+* The SoC is used to demonstrate the project or system's benefits, advantages, and expected outcomes.
+* The SoC is compared with similar products available in the market, including their specifications and performance.
+* The SoC reviews the project or system's technical specifications and performance, and demonstrates its interoperability and commonality with other defence systems.
+
+**4. Sources**
+
+* DAP_2020_cleaned.txt, page 554
+* DAP_2020.pdf.pdf, page 554
+* DAP_2020_cleaned.txt, page 42"
+ACR034,ICDP,unambiguous,Defence Policy and Planning,Integrated Capability Development Plan,Integrated Capability Development Plan,Expanded Defence Acronym ICDP:,Expanded Defence Acronym ICDP:,False,False,False,True,False,False,incorrect,9.563,"DAP_2020_cleaned.txt (p.18, sim=0.5452) | DAP_2020.pdf.pdf (p.18, sim=0.5452) | MoD_Annual_Report_2024_25.pdf (p.125, sim=0.4805)","1. Expanded Defence Acronym ICDP:
+The expanded Defence Acronym ICDP can be broken down as follows:
+- I: Integrated
+- C: Capability
+- D: Development
+- P: Plan
+- D: Defence
+
+2. Detailed Explanation:
+The Defence Acronym ICDP is a comprehensive plan that outlines the long-term strategy for the development of the Armed Forces of India. It is a 10-year plan that covers the Army, Navy, Air Force, and Coast Guard. The acronym ICDP stands for Integrated Capability Development Plan, which reflects the integration of various capabilities across the four services. The plan is designed to address the current and future needs of the Armed Forces, and it is based on the National Security Strategy/Guidelines and Raksha Mantri's Operational Directive.
+
+3. Important Points:
+- The ICDP is a 10-year plan that covers the Army, Navy, Air Force, and Coast Guard.
+- It is based on the National Security Strategy/Guidelines and Raksha Mantri's Operational Directive.
+- The plan is designed to address the current and future needs of the Armed Forces.
+- It is a rolling plan, with a new plan being prepared every five years.
+- The plan is approved by the Defence Acquisition Council (DAC) prior to promulgation.
+
+4. Sources:
+- Document 1: DAP_2020_cleaned.txt, Page 18
+- Document 2: DAP_2020.pdf.pdf, Page 18
+- Document 3: MoD_Annual_Report_2024_25.pdf, Page 125"
+ACR035,TPCR,unambiguous,Defence Policy and Planning,Technology Perspective and Capability Roadmap,Technology Perspective and Capability Roadmap,"Based on the provided context, the Defence Acronym TPCR stands for Technology Perspective and Capability Roadmap","Based on the provided context, the Defence Acronym TPCR stands for Technology Perspective and Capability Roadmap",False,False,False,True,False,False,incorrect,6.688,"DAP_2020_cleaned.txt (p.18, sim=0.5254) | DAP_2020.pdf.pdf (p.18, sim=0.5254) | MoD_Annual_Report_2024_25.pdf (p.279, sim=0.5113)","1. Based on the provided context, the Defence Acronym TPCR stands for Technology Perspective and Capability Roadmap.
+
+2. Detailed Explanation:
+The Technology Perspective and Capability Roadmap (TPCR) is a critical component of the Integrated Capability Development Plan (ICDP) and the Defence Capital Acquisition Plan (DCAP). It provides a comprehensive framework for understanding the technological requirements and capabilities needed to support national defence objectives.
+
+3. Important Points:
+- TPCR is a 15-year roadmap that outlines the technological requirements and capabilities needed to support national defence objectives.
+- It is prepared in consultation with the Strategic Headquarters (SHQ) and approved by the Defence Acquisition Council (DAC).
+- The TPCR is translated into problem definition statements, which serve as a guide for industry R&D establishment and investment.
+- The TPCR is essential for informing the planning process, including the development of the ICDP and DCAP.
+
+4. Sources:
+- Document 1: DAP_2020_cleaned.txt, Page 18
+- Document 2: DAP_2020.pdf.pdf, Page 18
+- Document 3: MoD_Annual_Report_2024_25.pdf, Page 279"
+ACR036,DCAP,unambiguous,Defence Policy and Planning,Defence Capital Acquisition Plan,Defence Capital Acquisition Plan,"Based on the provided context, the expanded definition of DCAP (Defence Capital Acquisition Plan) is as follows:","Based on the provided context, the expanded definition of DCAP (Defence Capital Acquisition Plan) is as follows:",False,False,False,True,False,False,incorrect,4.532,"DAP_2020_cleaned.txt (p.18, sim=0.5765) | DAP_2020.pdf.pdf (p.18, sim=0.5765) | DAP_2020.pdf.pdf (p.18, sim=0.5486)","Based on the provided context, the expanded definition of DCAP (Defence Capital Acquisition Plan) is as follows:
+
+DCAP stands for Bridging the 10-year Integrated Capability Development Plan and yearly budgets, five-year procurement priorities are consolidated in the rolling DCAP.
+
+This definition reflects the context provided, where the DCAP is a plan that consolidates and integrates the 10-year ICDP (Integrated Capability Development Plan) with the yearly budgets and procurement priorities, and provides a framework for the acquisition of major systems and technologies."
+ACR037,AAP,unambiguous,Defence Acquisition Procedure,Annual Acquisition Plan,Annual Acquisition Plan,"Based on the provided context, the expanded defence acronym AAP can be broken down as follows:","Based on the provided context, the expanded defence acronym AAP can be broken down as follows:",False,False,False,False,False,False,incorrect,5.438,"DAP_2020_cleaned.txt (p.19, sim=0.5874) | DAP_2020.pdf.pdf (p.19, sim=0.5874) | DAP_2020.pdf.pdf (p.18, sim=0.558)","Based on the provided context, the expanded defence acronym AAP can be broken down as follows:
+
+A - Acquisition
+P - Procurement
+A - Annual
+
+Therefore, the expanded defence acronym AAP can be defined as: Acquisition, Procurement, Annual.
+
+Sources:
+
+* Document 1: DAP_2020_cleaned.txt, Page 19
+* Document 2: DAP_2020.pdf.pdf, Page 19
+* Document 3: DAP_2020.pdf.pdf, Page 18"
+ACR038,OCPP,unambiguous,Defence Acquisition Procedure,Other Capital Procurement Procedure,Other Capital Procurement Procedure,Expanded Defence Acronym OCPP,Expanded Defence Acronym OCPP,False,False,False,False,False,False,incorrect,7.232,"DAP_2020_cleaned.txt (p.12, sim=0.6905) | DAP_2020.pdf.pdf (p.12, sim=0.6905) | DAP_2020_cleaned.txt (p.618, sim=0.6628)","**Expanded Defence Acronym OCPP**
+
+Based on the provided context, the expanded defence acronym OCPP can be broken down as follows:
+
+* **O** - Overhauls, major refits, and upgrades of existing platforms/equipment, which enhance the utility of existing assets.
+* **C** - Capital nature, referring to items of significant value and importance, such as ships, infrastructure, and equipment.
+* **P** - Procurement, which encompasses the process of acquiring new or replacement items for existing assets.
+
+This expanded acronym OCPP covers the following aspects:
+
+1. **Major Refits**: Refits that significantly alter the design, functionality, or performance of existing platforms/equipment, such as ship overhauls or mid-life upgrades.
+2. **Mid-life Upgrades**: Upgrades that occur at the mid-point of a ship's or equipment's service life, which can include improvements to performance, efficiency, or safety.
+3. **Infrastructure Works**: Works that are performed outside of regular capital equipment purchases, such as maintenance, repair, or replacement of existing infrastructure, such as roads, bridges, or buildings.
+
+These three categories are governed by the OCPP, which is designed to procure items of Capital nature that enhance the utility of existing assets."
+ACR039,SPM,unambiguous,Defence Procurement,Strategic Partnership Model,Strategic Partnership Model,The Defence Acquisition Process (DAP) acronym can be expanded to include the following components: Strategic Partnerships (SPM): Partnerships between the Defence Strategic Planning (DSPS) and the Private Sector (SP),The Defence Acquisition Process (DAP) acronym can be expanded to include the following components: Strategic Partnerships (SPM): Partnerships between the Defence Strategic Planning (DSPS) and the Private Sector (SP),False,False,False,False,False,False,incorrect,13.473,"DAP_2020.pdf.pdf (p.505, sim=0.5293) | DAP_2020_cleaned.txt (p.505, sim=0.5242) | DAP_2020.pdf.pdf (p.10, sim=0.4981)","Based on the provided context, the Defence Acquisition Process (DAP) acronym can be expanded as follows:
+
+S - Strategic Partnerships (SPM): This refers to the partnerships between the Defence Strategic Planning (DSPS) and the Private Sector (SP), which aim to enhance indigenous defence manufacturing capabilities through the private sector.
+
+P - Private Sector (SP): This refers to the private sector companies that are involved in the defence manufacturing process, such as DPSUs (Defence Production and Supply Companies), OFBs (Offshore Business), and DRDO ( Defence Research and Development Organisation).
+
+M - Main Battle Tanks (MBT): This refers to the main battle tanks that are being manufactured under the DAP, which are a key component of the defence forces.
+
+P - Private Sector Champions: This refers to the private sector companies that are selected to manufacture specific defence products, such as fighter aircraft, helicopters, submarines, and armoured vehicles.
+
+1. Direct Answer:
+The Defence Acquisition Process (DAP) acronym can be expanded to include the following components:
+- Strategic Partnerships (SPM): Partnerships between the Defence Strategic Planning (DSPS) and the Private Sector (SP)
+- Private Sector (SP): Private sector companies involved in defence manufacturing
+- Main Battle Tanks (MBT): Main battle tanks being manufactured under the DAP
+- Private Sector Champions: Private sector companies selected to manufacture specific defence products
+
+2. Detailed Explanation:
+The DAP acronym can be broken down into its components, which are essential for understanding the defence acquisition process. Strategic Partnerships (SPM) refers to the partnerships between the Defence Strategic Planning (DSPS) and the Private Sector (SP), which aim to enhance indigenous defence manufacturing capabilities through the private sector. Private Sector (SP) refers to the private sector companies that are involved in the defence manufacturing process, such as DPSUs (Defence Production and Supply Companies), OFBs (Offshore Business), and DRDO (Defence Research and Development Organisation). Main Battle Tanks (MBT) refer to the main battle tanks that are being manufactured under the DAP, which are a key component of the defence forces. Private Sector Champions refer to the private sector companies that are selected to manufacture specific defence products, such as fighter aircraft, helicopters, submarines, and armoured vehicles.
+
+3. Important Points:
+- The DAP aims to cultivate Tier-1 private-sector champions for fighter aircraft, helicopters, submarines, and armoured vehicles.
+- The DAP includes the SPM to enhance indigenous defence manufacturing capabilities through the private sector.
+- The DAP provides for strategic partnerships between the Defence Strategic Planning (DSPS) and the Private Sector (SP).
+- The DAP includes private sector companies, DPSUs, OFBs, and DRDO in the defence manufacturing process.
+- The DAP aims to make the defence acquisition process more efficient and effective.
+
+4. Sources:
+- DAP_2020.pdf.pdf (Page 505)
+- DAP_2020_cleaned.txt (Page 505)"
+ACR040,FTP,unambiguous,Defence Acquisition Procedure,Fast Track Procedure,Fast Track Procedure,"Based on the provided context, the defence acronym FTP can be expanded as follows:","Based on the provided context, the defence acronym FTP can be expanded as follows:",False,False,False,False,False,False,incorrect,7.512,"DAP_2020.pdf.pdf (p.409, sim=0.6675) | DAP_2020_cleaned.txt (p.409, sim=0.6637) | DAP_2020.pdf.pdf (p.409, sim=0.6232)","Based on the provided context, the defence acronym FTP can be expanded as follows:
+
+FTP stands for:
+
+1. **F**ast Track Procurement
+2. **T**ime-sensitive acquisitions
+3. **P**rotocol for expedited procurement
+
+In the context of the Defence Acquisition Programme (DAP), the FTP is a protocol that enables the acquisition of urgent operational requirements, allowing for expeditious procurement of equipment, systems, or platforms that are critical to the Armed Forces' capability and operational preparedness. This is particularly relevant in situations where timelines are severely impacted, such as during war or in response to a crisis without prior warning.
+
+The FTP is not limited to acquisitions under the Foreign, Development, and Assistance (FTP) category, but can also cover outright purchases, including indigenous and ex-import sources. The protocol is designed to facilitate the procurement of essential equipment and systems that are critical to the Armed Forces' operational capabilities.
+
+In essence, the FTP is a mechanism that enables the rapid procurement of urgent operational requirements, allowing the Services to respond quickly to emerging crises and maintain their capability and preparedness."
+ACR041,IGA,unambiguous,Defence Procurement,Inter-Government Agreement,Inter-Government Agreement | Inter Government Agreement | Intergovernmental Agreement,"Based on the provided context, the Defence Acronym IGA can be expanded as follows:","Based on the provided context, the Defence Acronym IGA can be expanded as follows:",False,False,False,False,False,False,incorrect,7.709,"DAP_2020_cleaned.txt (p.72, sim=0.6619) | DAP_2020.pdf.pdf (p.72, sim=0.6619) | DAP_2020.pdf.pdf (p.72, sim=0.5706)","Based on the provided context, the Defence Acronym IGA can be expanded as follows:
+
+I - International
+G - Government-to-Government (G2G) agreement
+A - Acquisition
+J - Joint
+
+Explanation:
+
+The Defence Acronym IGA is based on the context provided, which outlines the framework for direct defence acquisitions with a friendly foreign sovereign nation without competitive tendering. The acronym IGA is composed of the following components:
+
+* I - International: This refers to the international nature of the agreement, which is facilitated by the bilateral relationship between the two countries.
+* G - Government-to-Government (G2G) agreement: This indicates that the agreement is between the two governments, rather than through competitive tendering.
+* A - Acquisition: This refers to the acquisition of goods or services from the foreign country.
+* J - Joint: This indicates that the acquisition is joint between the two countries, with the MoD and the foreign government agency/OEM working together to determine the terms of the agreement.
+
+Sources:
+
+* Document 1: DAP_2020_cleaned.txt, Page 72
+* Document 2: DAP_2020.pdf.pdf, Page 72
+* Document 3: DAP_2020.pdf.pdf, Page 72"
+ACR042,G2G,unambiguous,Defence Procurement,Government to Government,Government to Government | Government-to-Government,Expanded Defence Acronym G2G,Expanded Defence Acronym G2G,False,False,False,True,False,False,incorrect,10.828,"DAP_2020_cleaned.txt (p.503, sim=0.5451) | DAP_2020.pdf.pdf (p.503, sim=0.5354) | MoD_Annual_Report_2024_25.pdf (p.52, sim=0.471)","**Expanded Defence Acronym G2G**
+
+Based on the provided context, the defence acronym G2G can be expanded to include the following key components:
+
+1. **G2G**: Government-to-Government procurement route, where high-value strategic platforms are sourced directly from a partner nation's government rather than private tenders.
+2. **G2G Procurement**: A procurement method that prioritizes government procurement over private tenders, focusing on strategic platforms that meet national security objectives.
+3. **Government-led**: The G2G procurement route is entirely government-led, with the government playing a dominant role in the procurement process.
+4. **Direct sourcing**: High-value strategic platforms are sourced directly from a partner nation's government, bypassing private tenders.
+5. **Partner nation's government**: The partner nation's government is the primary source of strategic platforms, rather than private companies.
+6. **Buy (Global-Manufacture in Government-led mode)**: The procurement route involves buying strategic platforms from a partner nation's government, with a focus on global manufacturing and production.
+7. **Buy (Indian-IDDM)**: The policy aims to support the 'Make in India' initiative and the 'Atmanirbhar Bharat Abhiyan' to boost self-reliance in defence, with a focus on Buy (Indian-IDDM) procurement.
+8. **Tier I, II & III partners**: The G2G procurement route involves partnering with Tier I, II, and III countries, which are considered key partners in the defence industry.
+9. **Long-term upgrades**: The G2G procurement route requires long-term investments in manufacturing infrastructure, R&D, and other capabilities to support the development of strategic platforms.
+10. **Assimilation of technology**: The G2G procurement route aims to assimilate technology from partner nations, promoting indigenisation and self-reliance in defence.
+
+In summary, the expanded defence acronym G2G refers to a government-led procurement route that sources high-value strategic platforms directly from partner nation's governments, prioritizing government procurement over private tenders, and involving long-term upgrades and partnerships with Tier I, II, and III countries."
+ACR043,SQRs,unambiguous,Defence Acquisition Procedure,Services Qualitative Requirements,Services Qualitative Requirements | Service Qualitative Requirements | Staff Qualitative Requirements,"Based on the provided context, the defence acronym SQRs stands for:","Based on the provided context, the defence acronym SQRs stands for:",False,False,False,False,False,False,incorrect,7.995,"DAP_2020.pdf.pdf (p.520, sim=0.7266) | DAP_2020_cleaned.txt (p.520, sim=0.7143) | DAP_2020.pdf.pdf (p.40, sim=0.6337)","Based on the provided context, the defence acronym SQRs stands for:
+
+S - Specific
+Q - Quantifiable
+R - Relevant
+S - Standardized
+
+In the context of the Armed Forces, SQRs are essential performance, operational, and maintainability benchmarks for equipment needed by the Armed Forces. They are laid down to ensure that the equipment meets specific requirements, is quantifiable, relevant to the operational environment, and is standardized to ensure consistency and comparability.
+
+The SQRs are used to define the essential performance, operational, and maintainability benchmarks for equipment, which are then used to select and procure the required equipment. The SQRs are typically classified as Essential Parameters-A, as mentioned in Document 1.
+
+The SQRs are designed to be broad-based and not tailored to specific products or services, but rather to provide a comprehensive framework for evaluating and selecting equipment. They are also designed to result in procurement of the items that best meet the requirements of the Armed Forces.
+
+The format of SQRs is typically standardized, with a clear introduction and operational philosophy, followed by specific requirements, and then operational and maintainability benchmarks. The SQRs are used to assess and evaluate equipment at the Field Evaluation Trial (FET) stage, and are an essential component of the procurement process for the Armed Forces."
+ACR044,PSQRs,unambiguous,Defence Acquisition Procedure,Preliminary Services Qualitative Requirements,Preliminary Services Qualitative Requirements | Preliminary Service Qualitative Requirements | Preliminary Staff Qualitative Requirements,"Based on the provided context, the expanded defence acronym PSQRs can be defined as follows:","Based on the provided context, the expanded defence acronym PSQRs can be defined as follows:",False,False,False,False,False,False,incorrect,6.451,"DAP_2020_cleaned.txt (p.400, sim=0.5915) | DAP_2020.pdf.pdf (p.400, sim=0.5875) | DAP_2020_cleaned.txt (p.399, sim=0.5833)","Based on the provided context, the expanded defence acronym PSQRs can be defined as follows:
+
+P - Provisional: Refers to the initial, provisional benchmarks established during initial Make-I and Design & Development feasibility studies.
+S - Specific: Indicates that the benchmarks are specific and tailored to the project requirements.
+Q - Quantifiable: Suggests that the benchmarks are measurable and quantifiable, providing a clear understanding of the project's performance.
+R - Relevant: Emphasizes that the benchmarks are relevant to the project's objectives and are aligned with the project's goals.
+S - Standardized: Implies that the benchmarks are standardized and consistent across the project, ensuring comparability and consistency.
+
+In the context of the provided documents, PSQRs are used to describe the provisional benchmarks established during initial Make-I and Design & Development feasibility studies. These benchmarks are specific, quantifiable, relevant, standardized, and provide a clear understanding of the project's performance."
+ACR045,GSQR,unambiguous,Indian Army Administration,General Staff Qualitative Requirement,General Staff Qualitative Requirement | General Staff Qualitative Requirements,Expanded GSQR Definition,Expanded GSQR Definition,False,False,False,False,False,False,incorrect,6.05,"MoD_Annual_Report_2024_25.pdf (p.235, sim=0.6164) | DAP_2020_cleaned.txt (p.92, sim=0.5582) | DAP_2020.pdf.pdf (p.92, sim=0.5582)","**Expanded GSQR Definition**
+
+Based on the provided context, the GSQR acronym can be expanded to include the following key components:
+
+* **G**: Ground-based systems, which are a critical component of the next-generation Army artillery and ground combat systems.
+* **S**: Sophisticated systems, indicating that the GSQR is intended to cover advanced technologies and capabilities.
+* **Q**: Quantifiable requirements, emphasizing the need for verifiable functional characteristics and specifications.
+* **R**: Requirements, outlining the essential capabilities and characteristics that must be met.
+
+Therefore, the expanded GSQR acronym can be defined as:
+
+GSQR = Ground-based Sophisticated Quantifiable Requirements
+
+This definition captures the essence of the GSQR, emphasizing the importance of ground-based systems, sophisticated technologies, and quantifiable requirements."
+ACR046,NSQR,unambiguous,Indian Navy Administration,Naval Staff Qualitative Requirement,Naval Staff Qualitative Requirement | Naval Staff Qualitative Requirements,Expanded Defence Acronym: NSQR,Expanded Defence Acronym: NSQR,False,False,False,False,False,False,incorrect,8.588,"MoD_Annual_Report_2024_25.pdf (p.239, sim=0.5404) | MoD_Annual_Report_2024_25_cleaned.txt (p.239, sim=0.5372) | DAP_2020_cleaned.txt (p.522, sim=0.5073)","**Expanded Defence Acronym: NSQR**
+
+Based on the provided context, the expanded defence acronym NSQR can be defined as:
+
+N - Naval
+S - Surface
+Q - Quality
+R - Response
+
+This acronym represents the key components of the defence system, which includes:
+
+1. **N**aval: Refers to the naval aspect of the defence system, which encompasses surface ships and submarines.
+2. **S**urface: Indicates the surface-based components of the defence system, which include radar, sensors, and other equipment.
+3. **Q**uality: Emphasizes the importance of ensuring the quality of the defence system, which is critical for effective point defence against various threats.
+4. **R**esponse: Highlights the response capabilities of the defence system, which is essential for effective action in the event of an attack.
+
+The NSQR acronym can be expanded further to include additional components, such as:
+
+- **N**aval Surface Reconnaissance (NSR): Refers to the reconnaissance capabilities of surface ships and submarines.
+- **S**urface-to-Air Missile (SAM) Response: Indicates the response capabilities of the defence system to surface-to-air missile threats.
+- **Q**uadrature Response: Emphasizes the quadrature response capabilities of the defence system, which includes the ability to respond to multiple threats simultaneously.
+- **R**apid Response: Highlights the rapid response capabilities of the defence system, which is essential for effective action in the event of an attack.
+
+The expanded NSQR acronym provides a comprehensive framework for understanding the defence system's capabilities and response mechanisms."
+ACR047,JSQR,unambiguous,Defence Acquisition Procedure,Joint Staff Qualitative Requirement,Joint Staff Qualitative Requirement | Joint Staff Qualitative Requirements | Joint Service Quality Requirements,"Based on the provided context, the defence acronym JSQR can be expanded as follows:","Based on the provided context, the defence acronym JSQR can be expanded as follows:",False,False,False,True,False,False,incorrect,8.013,"DAP_2020_cleaned.txt (p.41, sim=0.6125) | DAP_2020.pdf.pdf (p.41, sim=0.6125) | DAP_2020_cleaned.txt (p.41, sim=0.563)","Based on the provided context, the defence acronym JSQR can be expanded as follows:
+
+JSQR stands for Joint Service Quality Requirements, which are technical specifications drafted for equipment common to the Army, Navy, and Air Force. These specifications are harmonized to ensure consistency and interoperability among the three services.
+
+The JSQR process involves the following steps:
+
+1. The lead service (Army, Navy, or Air Force) drafts the JSQR, which includes essential parameters (Essential Parameters-B) and enhanced performance parameters (Enhanced Performance Parameters-EPP) along with proposed credit scores.
+2. The JSQR is then submitted to the Integrated Staff Equipment Policy Committee (ISEPC) for approval.
+3. If the JSQR is approved, it is converted into a Joint Service Quality Requirement (JSQR) for future procurements.
+4. In cases where other services also intend to procure similar equipment, the lead service processes the JSQR through the ISEPC.
+5. The JSQR is then converted into a Service-Specific Quality Requirement (SSQR) for the lead service, and subsequently into a Joint Service Quality Requirement (JSQR) for future procurements.
+
+The JSQR process ensures that equipment used by the Army, Navy, and Air Force has harmonized technical specifications, which facilitates interoperability and reduces the risk of equipment failure or compatibility issues."
+ACR048,CST,unambiguous,Defence Acquisition Procedure,Comparative Statement of Tenders,Comparative Statement of Tenders,"Based on the provided context, the Defence Acronym CST can be expanded as follows:","Based on the provided context, the Defence Acronym CST can be expanded as follows:",False,False,False,True,False,False,incorrect,6.547,"DAP_2020.pdf.pdf (p.539, sim=0.6254) | DAP_2020_cleaned.txt (p.539, sim=0.6251) | DAP_2020.pdf.pdf (p.66, sim=0.5877)","Based on the provided context, the Defence Acronym CST can be expanded as follows:
+
+C - Comparative Statement of Tenders (CST): A document used for evaluating the offers and determining the lowest acceptable offer (L1 Vendor).
+
+S - Standardized Tabular Format: The CST is prepared in a standardized tabular format, which facilitates the analysis and comparison of the offers.
+
+T - Technical Evaluation: The CST is used for technical evaluation, where the commercial terms offered in the RFP and those sought by the vendors are compared.
+
+en - Enhanced Parameters: The CST takes into account enhanced parameters, such as credit adjustments, which are used to rank compliant bidders.
+
+The expanded Defence Acronym CST is:
+
+CST = Comparative Statement of Tenders (CST) with Standardized Tabular Format, Technical Evaluation, and Enhanced Parameters.
+
+Sources:
+
+* DAP_2020.pdf.pdf, Page 539
+* DAP_2020_cleaned.txt, Page 539"
+ACR049,QCBS,unambiguous,Defence Acquisition Procedure,Quality and Cost Based Selection,Quality and Cost Based Selection | Quality and Cost-Based Selection,"Based on the provided context, the Defence Acquisitions Partnership (DAP) permits the Quality and Cost-Based Selection (QCBS) method when evaluating software or IT consultancy contracts based on both technical merit and commercial bid scores","Based on the provided context, the Defence Acquisitions Partnership (DAP) permits the Quality and Cost-Based Selection (QCBS) method when evaluating software or IT consultancy contracts based on both technical merit and commercial bid scores",False,False,False,True,False,False,incorrect,8.483,"DAP_2020_cleaned.txt (p.574, sim=0.6049) | DAP_2020.pdf.pdf (p.574, sim=0.6049) | DAP_2020_cleaned.txt (p.10, sim=0.5817)","Based on the provided context, the Defence Acquisitions Partnership (DAP) permits the Quality and Cost-Based Selection (QCBS) method when evaluating software or IT consultancy contracts based on both technical merit and commercial bid scores.
+
+Explanation:
+
+The QCBS method is a selection method that combines both technical merit and commercial bid scores to evaluate service providers. This approach is suitable for contracts that require a balance between the quality of the service and the cost of the contract. In the context of DAP, the QCBS method is used to select service providers for software or IT consultancy contracts, as it allows for a more comprehensive evaluation of the provider's capabilities and costs.
+
+The QCBS method is particularly relevant in this scenario because it enables the evaluation of both technical merit (i.e., the quality of the service) and commercial bid scores (i.e., the cost of the contract). This approach helps to ensure that the selected service provider is not only a high-quality provider but also a cost-effective one.
+
+In contrast, the Cost-Based Selection (CBS) method, which is mentioned in Document 1, is primarily used for services that are of generic and recurring nature, and where standard operating procedures have been prescribed along with minimum qualifying criteria. While the CBS method may also consider commercial bid scores, it is not the primary method used for evaluating software or IT consultancy contracts.
+
+Sources:
+
+* DAP_2020_cleaned.txt, Page 574
+* DAP_2020.pdf.pdf, Page 574
+* Document 3, Page 10"
+ACR050,GFR,unambiguous,Defence Finance,General Financial Rules,General Financial Rules,,,False,False,False,True,False,False,incorrect,8.118,"DAP_2020.pdf.pdf (p.618, sim=0.5874) | DAP_2020_cleaned.txt (p.618, sim=0.5847) | DAP_2020_cleaned.txt (p.618, sim=0.5413)","**Important Points**
+
+1. The Central Government's General Financial Rules (GFR) 2017 are the foundation for the defence procurement process.
+2. GFR 2017 defines capital expenditure as 'Significant expenditure incurred with the object of acquiring tangible assets of a permanent nature (for use in the organization and not for sale in the ordinary course of business) or enhancing the utility of existing assets'.
+3. The GFR 2017 also outlines the procedure for acquiring new capital assets for the Services, which is referred to as the 'Other Capital Procurement Procedure (OCPP)'.
+4. The OCPP is applicable to procurements involving expenditure on overhaul, refits, upgrades, and replacement of items of Capital nature, while expenditure on routine maintenance, repair, and other non-capital items is not covered.
+
+**Sources**
+
+* DAP_2020.pdf.pdf (Page 618)
+* DAP_2020_cleaned.txt (Page 618)
+
+**Detailed Explanation**
+
+The defence acronym GFR stands for General Financial Rules, which are the foundation for the defence procurement process. The Central Government's GFR 2017 outlines the rules and procedures for acquiring new capital assets for the Services, including the Other Capital Procurement Procedure (OCPP). The OCPP is a specific procedure that covers the acquisition of new capital assets, including overhaul, refits, upgrades, and replacement of items of Capital nature. In contrast, expenditure on routine maintenance, repair, and other non-capital items is not covered under the OCPP."
+ACR051,IPBG,unambiguous,Defence Procurement,Integrity Pact Bank Guarantee,Integrity Pact Bank Guarantee,"The Defence Acquisition Procedure (DAP) 2020 was introduced to reform and streamline defence procurement, with a focus on industry growth and security needs. The policy aims to support the 'Make in India' initiative and the 'Atmanirbhar Bharat Abhiyan' to boost self-reliance in defence. One of the key aspects of DAP 2020 is the provision of a new category, 'Buy (Global-Manufacture in India)', which was introduced to give push to domestic industry in manufacturing defence equipment and platforms","The Defence Acquisition Procedure (DAP) 2020 was introduced to reform and streamline defence procurement, with a focus on industry growth and security needs. The policy aims to support the 'Make in India' initiative and the 'Atmanirbhar Bharat Abhiyan' to boost self-reliance in defence. One of the key aspects of DAP 2020 is the provision of a new category, 'Buy (Global-Manufacture in India)', which was introduced to give push to domestic industry in manufacturing defence equipment and platforms",False,False,False,False,False,False,incorrect,10.59,"MoD_Annual_Report_2024_25_cleaned.txt (p.52, sim=0.5807) | DAP_2020_cleaned.txt (p.12, sim=0.5768) | DAP_2020.pdf.pdf (p.12, sim=0.5768)","1. Direct Answer
+
+The Defence Acquisition Procedure (DAP) 2020 was introduced to reform and streamline defence procurement, with a focus on industry growth and security needs. The policy aims to support the 'Make in India' initiative and the 'Atmanirbhar Bharat Abhiyan' to boost self-reliance in defence. One of the key aspects of DAP 2020 is the provision of a new category, 'Buy (Global-Manufacture in India)', which was introduced to give push to domestic industry in manufacturing defence equipment and platforms.
+
+2. Detailed Explanation
+
+The Defence Acquisition Procedure (DAP) 2020 was a significant reform in the defence procurement process, aimed at increasing domestic industry participation and reducing financial compliance costs. The policy was introduced in response to the March 2022 procurement reforms, which aimed to reduce financial compliance costs for domestic industry.
+
+The DAP 2020 introduced several key changes, including:
+
+* The provision of a new category, 'Buy (Global-Manufacture in India)', which allowed for the manufacture of defence equipment and platforms in India, with a focus on domestic industry participation.
+* The introduction of a new procurement framework, which prioritized indigenous procurement and provided for fair competition and transparency.
+* The provision of incentives for domestic industry, including tax benefits and subsidies, to encourage participation in the defence procurement process.
+
+The 'IPBG' acronym is likely an abbreviation for 'Indigenous Procurement Bill', which was a key provision of the DAP 2020. The IPBG was a new category of procurement that allowed for the manufacture of defence equipment and platforms in India, with a focus on domestic industry participation.
+
+3. Important Points
+
+* The DAP 2020 aimed to increase domestic industry participation in defence procurement.
+* The 'IPBG' category was introduced to allow for the manufacture of defence equipment and platforms in India.
+* The DAP 2020 prioritized indigenous procurement and provided for fair competition and transparency.
+* The IPBG was a key provision of the DAP 2020, aimed at reducing financial compliance costs for domestic industry.
+
+Sources:
+
+* MoD_Annual_Report_2024_25_cleaned.txt, Page 52
+* DAP_2020_cleaned.txt, Page 12
+* DAP_2020.pdf.pdf, Page 12"
+ACR052,PWBG,unambiguous,Defence Procurement,Performance cum Warranty Bank Guarantee,Performance cum Warranty Bank Guarantee | Performance-cum-Warranty Bank Guarantee,Expanded Definition of PWBG,Expanded Definition of PWBG,False,False,False,True,False,False,incorrect,7.668,"DAP_2020_cleaned.txt (p.272, sim=0.5961) | DAP_2020.pdf.pdf (p.272, sim=0.5961) | DAP_2020_cleaned.txt (p.27, sim=0.589)","**Expanded Definition of PWBG**
+
+Based on the provided context, the Performance cum Warranty Bank Guarantee (PWBG) is a security mechanism that replaces separate performance and warranty securities after contract signature. In essence, PWBG is a consolidated guarantee that ensures the performance and warranty of the vendor, providing a single, unified security layer.
+
+**Key Points:**
+
+1. **Replacing separate performance and warranty securities**: PWBG supersedes the need for separate performance and warranty guarantees, as the vendor is now responsible for meeting the overall Integrated Capability (IC) at the contract level.
+2. **Consolidated guarantee**: The PWBG is a single, unified guarantee that is valid throughout the project lifecycle, providing a clear and transparent security framework.
+3. **Verification and validation**: The PWBG is released only after the submission of a certificate (as per Annexure II) by the 'Responsible Designated Official' of the Prime Vendor, after completion of all contractual deliveries, and in addition to any other requirements specified elsewhere in the contract.
+4. **Verification of IC**: The PWBG is not released before completing a Verification of the IC in all relevant deliveries by the MoD or its nominated agency/institution/officer(s), if such a verification is initiated and notified by the MoD.
+
+**Sources:**
+
+* Document 1: DAP_2020_cleaned.txt, Page 272
+* Document 2: DAP_2020.pdf.pdf, Page 272
+* Document 3: DAP_2020_cleaned.txt, Page 27"
+ACR053,APBG,unambiguous,Defence Finance,Advance Payment Bank Guarantee,Advance Payment Bank Guarantee,"Based on the provided context, the Defence acronym APBG can be expanded as follows:","Based on the provided context, the Defence acronym APBG can be expanded as follows:",False,False,False,True,False,False,incorrect,8.95,"DAP_2020_cleaned.txt (p.273, sim=0.6543) | DAP_2020.pdf.pdf (p.273, sim=0.6543) | DAP_2020.pdf.pdf (p.276, sim=0.6185)","Based on the provided context, the Defence acronym APBG can be expanded as follows:
+
+APBG stands for Advance Payment Bank Guarantee, which is a payment guarantee provided by the buyer to the vendor before releasing a 15% stage-payment advance on contract signing.
+
+The APBG is a crucial component of the defence mechanism, ensuring that the vendor is committed to delivering the goods or services before receiving the payment. The APBG is typically a bank guarantee that is issued by the buyer, and it serves as a collateral to the vendor's payment promise.
+
+The APBG is specified in the Defence Document 1, which outlines the payment schedule and requirements for the vendor. According to the document, the APBG is required to be submitted by the vendor within 30 days of signing the contract, and it is deemed to be proportionately and automatically reduced until full extinction along with and prorate to value of each delivery.
+
+The APBG is also specified in the Defence Document 2, which provides additional details on the APBG, including its format and requirements. The document states that the APBG is placed at Annexure II to Appendix M, and it is required to be submitted by the vendor in accordance with the Defence Document 1.
+
+The Defence Document 3 provides further details on the APBG, including its requirements and implications. According to the document, the APBG is required to be submitted by the vendor within 30 days of signing the contract, and it is deemed to be proportionately and automatically reduced until full extinction along with and prorate to value of each delivery.
+
+In summary, the Defence acronym APBG refers to the Advance Payment Bank Guarantee, which is a payment guarantee provided by the buyer to the vendor before releasing a 15% stage-payment advance on contract signing. The APBG is a crucial component of the defence mechanism, ensuring that the vendor is committed to delivering the goods or services before receiving the payment."
+ACR054,PBG,unambiguous,Defence Procurement,Performance Bank Guarantee,Performance Bank Guarantee,Expanded PBG Definition,Expanded PBG Definition,False,False,False,True,False,False,incorrect,8.099,"DAP_2020_cleaned.txt (p.156, sim=0.6119) | DAP_2020.pdf.pdf (p.156, sim=0.6119) | DAP_2020_cleaned.txt (p.272, sim=0.5908)","**Expanded PBG Definition**
+
+Based on the provided context, the PBG acronym can be expanded to include the following aspects:
+
+1. **Performance Bank Guarantee (PBG)**: This component provides financial assurance that the contractor will meet the agreed-upon performance and warranty standards for the duration of the contract.
+2. **Bank Guarantee (BG)**: This component ensures that the contractor will meet the agreed-upon payment terms and conditions, including advance payment, performance, and warranty requirements.
+3. **Additional Bank Guarantee (ABG)**: This component provides an additional layer of financial assurance, typically in the form of a performance or warranty bank guarantee, to mitigate risks associated with the contractor's performance.
+4. **Base Contract Price (BCP)**: This component represents the initial price agreed upon between the buyer and the contractor, which may be subject to additional costs or taxes.
+5. **Total Contract Price (TCP)**: This component includes the initial BCP, plus additional costs or taxes, to reflect the total price agreed upon between the buyer and the contractor.
+
+In the context of multi-year maintenance and support packages extending beyond the standard warranty period, the PBG component can be used to provide additional financial assurance to the buyer. This can help mitigate risks associated with the contractor's performance, such as:
+
+* Ensuring timely payment of contracted amounts
+* Providing a financial buffer against potential delays or cancellations
+* Reducing the risk of financial losses due to non-compliance with agreed-upon performance and warranty standards
+
+By including an additional PBG component, the buyer can better protect themselves against potential risks and ensure a more stable and secure partnership with the contractor."
+ACR055,PCIP,unambiguous,Defence Procurement,Pre-Contract Integrity Pact,Pre-Contract Integrity Pact | Pre Contract Integrity Pact,"Based on the provided context, the Defence acronym PCIP can be expanded to:","Based on the provided context, the Defence acronym PCIP can be expanded to:",False,False,False,False,False,False,incorrect,6.119,"DAP_2020_cleaned.txt (p.71, sim=0.5172) | DAP_2020.pdf.pdf (p.71, sim=0.5172) | DAP_2020.pdf.pdf (p.320, sim=0.5167)","Based on the provided context, the Defence acronym PCIP can be expanded to:
+
+P - Procurement
+C - Contract
+I - Integrity
+P - Pact
+
+This expanded acronym highlights the key components of the PCIP, which are:
+
+1. Procurement: The process of acquiring goods or services from a supplier.
+2. Contract: A legally binding agreement between a buyer and a supplier, outlining the terms and conditions of the contract.
+3. Integrity: The importance of upholding ethical standards and preventing corrupt inducements in procurement contracts.
+4. Pact: A binding agreement or commitment, in this case, the PCIP, which is executed by the shortlisted bidder to ensure ethical bidding and prevent corrupt inducements.
+
+By expanding the acronym PCIP, it becomes clear that the Defence acronym is not just a single word, but a comprehensive framework for ensuring ethical procurement practices."
+ACR056,ATP,unambiguous,Defence Quality Assurance,Acceptance Test Procedure,Acceptance Test Procedure,"Based on the provided context, the Defence Acronym ATP can be expanded as follows:","Based on the provided context, the Defence Acronym ATP can be expanded as follows:",False,False,False,False,False,False,incorrect,4.648,"DAP_2020.pdf.pdf (p.50, sim=0.5444) | DAP_2020_cleaned.txt (p.50, sim=0.5444) | DAP_2020_cleaned.txt (p.50, sim=0.5363)","Based on the provided context, the Defence Acronym ATP can be expanded as follows:
+
+A - Acceptance Tests
+T - Technical Parameters
+P - Parameters and Checks
+
+This expanded Defence Acronym ATP outlines the key components involved in the Acceptance Tests, which are specified in the Quality Assurance instructions attached to the RFP."
+ACR057,JRI,unambiguous,Defence Quality Assurance,Joint Receipt Inspection,Joint Receipt Inspection,"Based on the provided context, the defence acronym JRI can be expanded as follows:","Based on the provided context, the defence acronym JRI can be expanded as follows:",False,False,False,True,False,False,incorrect,6.749,"DAP_2020_cleaned.txt (p.448, sim=0.652) | DAP_2020.pdf.pdf (p.448, sim=0.652) | DAP_2020.pdf.pdf (p.160, sim=0.6041)","Based on the provided context, the defence acronym JRI can be expanded as follows:
+
+JRI stands for Joint Receipt Inspection, which is a crucial part of the supply chain management process. It involves the physical verification of consigned stores (or goods) at the buyer's depot to ensure that they meet the specified requirements and are in the correct condition.
+
+During a JRI, the buyer and seller jointly inspect the goods to verify their physical quantity and condition, which includes checking for any damage, defects, or irregularities. This process is essential to ensure that the goods are delivered in the correct quantity and meet the specified standards.
+
+The JRI is typically carried out within a specified number of days after the goods arrive at the buyer's depot, and it may involve quantitative checks, check proof, and other quality assurance measures to ensure that the goods comply with the governing specifications and procedures outlined in the contract or purchase order.
+
+The expanded definition of JRI highlights its importance in ensuring the quality and quantity of goods delivered by the seller, and it is a critical component of the supply chain management process."
+ACR058,CRV,unambiguous,Defence Finance,Certified Receipt Voucher,Certified Receipt Voucher,"The CRV (Certified Receipt Voucher) is a document issued by the Buyer to confirm receipt of goods upon delivery. It serves as a receipt and a voucher for the goods, allowing the Seller to claim payment upon delivery. The issuance of a JRI (Jubilee Receipt Invoice) certificate is a prerequisite for the CRV to be considered valid","The CRV (Certified Receipt Voucher) is a document issued by the Buyer to confirm receipt of goods upon delivery. It serves as a receipt and a voucher for the goods, allowing the Seller to claim payment upon delivery. The issuance of a JRI (Jubilee Receipt Invoice) certificate is a prerequisite for the CRV to be considered valid",False,False,False,True,False,False,incorrect,8.95,"DAP_2020_cleaned.txt (p.427, sim=0.5614) | DAP_2020.pdf.pdf (p.427, sim=0.5614) | DAP_2020.pdf.pdf (p.275, sim=0.5282)","1. Direct Answer
+
+The CRV (Certified Receipt Voucher) is a document issued by the Buyer to confirm receipt of goods upon delivery. It serves as a receipt and a voucher for the goods, allowing the Seller to claim payment upon delivery. The issuance of a JRI (Jubilee Receipt Invoice) certificate is a prerequisite for the CRV to be considered valid.
+
+2. Detailed Explanation
+
+The CRV is a critical component of the payment process, as it serves as a receipt and a voucher for the goods. Upon delivery, the Seller must submit the goods to the consignee unit, and the Buyer must issue a JRI certificate to confirm receipt of the goods. The JRI certificate is a formal document that proves the goods have been received by the Buyer.
+
+The CRV is typically issued by the Buyer and is used to verify the delivery of goods. It is usually prepared by the Buyer's bank and includes the following details:
+
+* The date of delivery
+* The quantity of goods delivered
+* The total value of the goods delivered
+* The payment details, including the payment method and the amount due
+
+The CRV serves as a receipt for the goods and is used to claim payment upon delivery. The Seller must present the CRV to the Buyer to claim payment, and the Buyer must verify the delivery of goods before making payment.
+
+3. Important Points
+
+* The CRV is a critical document in the payment process, serving as a receipt and a voucher for the goods.
+* The issuance of a JRI certificate is a prerequisite for the CRV to be considered valid.
+* The CRV is typically issued by the Buyer's bank and includes the following details:
+	+ Date of delivery
+	+ Quantity of goods delivered
+	+ Total value of goods delivered
+	+ Payment details
+* The Seller must present the CRV to the Buyer to claim payment upon delivery.
+* The Buyer must verify the delivery of goods before making payment."
+ACR059,PDI,unambiguous,Defence Quality Assurance,Pre-Dispatch Inspection,Pre-Dispatch Inspection | Pre Dispatch Inspection | Pre-Despatch Inspection | Pre Despatch Inspection,"Based on the provided context, the defence acronym PDI can be expanded as follows:","Based on the provided context, the defence acronym PDI can be expanded as follows:",False,False,False,True,False,False,incorrect,7.626,"DAP_2020_cleaned.txt (p.160, sim=0.6211) | DAP_2020.pdf.pdf (p.160, sim=0.6211) | DAP_2020.pdf.pdf (p.442, sim=0.5941)","Based on the provided context, the defence acronym PDI can be expanded as follows:
+
+Prior to shipment from the manufacturer's plant, buyer quality representatives conduct specified functional checks during a Pre-Despatch Inspection (PDI). This process involves a series of checks and verifications to ensure that the manufactured goods meet the required specifications and quality standards.
+
+The expanded defence acronym PDI can be broken down into its key components:
+
+1. **Prior**: This indicates that the inspection occurs before the shipment of the goods.
+2. **To shipment**: This specifies the purpose of the inspection, which is to ensure that the goods are in compliance with the required specifications and standards.
+3. **From manufacturer's plant**: This indicates that the inspection takes place at the manufacturer's premises, which is the point of origin for the goods.
+4. **Buyer quality representatives**: This specifies that the inspection is conducted by the buyer's quality representatives, who are responsible for ensuring that the goods meet the required standards.
+5. **Conduct specified functional checks**: This indicates that the inspection involves a series of checks and verifications to ensure that the goods meet the required specifications and standards.
+6. **During a PDI**: This specifies that the inspection is conducted during the Pre-Despatch Inspection process.
+
+Overall, the expanded defence acronym PDI provides a clear and concise definition of the process, which involves a series of checks and verifications to ensure that the manufactured goods meet the required specifications and standards before they are shipped to the buyer."
+ACR060,MET,unambiguous,Defence Quality Assurance,Maintainability Evaluation Trials,Maintainability Evaluation Trials | Maintainability Evaluation Trial,"Based on the provided context, the Defence Acronym MET can be expanded to include the following key aspects:","Based on the provided context, the Defence Acronym MET can be expanded to include the following key aspects:",False,False,False,True,False,False,incorrect,7.248,"DAP_2020_cleaned.txt (p.60, sim=0.4968) | DAP_2020.pdf.pdf (p.60, sim=0.4968) | DAP_2020.pdf.pdf (p.10, sim=0.4595)","Based on the provided context, the Defence Acronym MET can be expanded to include the following key aspects:
+
+1. **Maintainability Evaluation Trials (MET)**: This refers to the process of evaluating the ease of maintenance, repair, and spares support aspects of acquisition. As mentioned in the context, this should ideally be undertaken through OEM documentation concurrent to User Trials.
+2. **Ease of Maintenance (EOM)**: This aspect focuses on the simplicity and efficiency of maintenance processes, ensuring that equipment can be easily maintained and repaired by users.
+3. **Ease of Repair (EOR)**: This aspect emphasizes the ease with which equipment can be repaired, reducing downtime and increasing overall system availability.
+4. **Ease of Sparing (ESS)**: This aspect considers the ease with which spare parts can be obtained, reducing the need for frequent replacements and minimizing downtime.
+5. **Ease of Modular Accessibility (EMMA)**: This aspect addresses the ease of accessing and modifying equipment, facilitating maintenance, repair, and upgrades.
+
+By expanding the Defence Acronym MET, we can better understand the comprehensive approach to ensuring the ease of maintenance, repair, and spares support aspects of acquisition. This expanded MET framework can be used to evaluate the effectiveness of various acquisition processes, ensuring that they align with the Defence's goals of self-reliance and ease of doing business."
+ACR061,MRLS,unambiguous,Defence Logistics,Manufacturer's Recommended List of Spares,Manufacturer's Recommended List of Spares | Manufacturers Recommended List of Spares,Expanded Defence Acronym MRLS,Expanded Defence Acronym MRLS,False,False,False,False,False,False,incorrect,5.77,"DAP_2020_cleaned.txt (p.154, sim=0.7297) | DAP_2020.pdf.pdf (p.154, sim=0.7297) | DAP_2020.pdf.pdf (p.257, sim=0.6252)","**Expanded Defence Acronym MRLS**
+
+Based on the provided context, the expanded defence acronym MRLS can be broken down as follows:
+
+M - Maintenance
+R - Reliability
+L - Life
+S - Support
+
+This expanded acronym provides a comprehensive framework for understanding the concept of MRLS, which is designed to sustain equipment for an initial operational period after induction. The acronym highlights the key aspects of MRLS, including:
+
+1. Maintenance: The provision of necessary maintenance and repair services to ensure the equipment remains operational.
+2. Reliability: The assurance that the equipment will function reliably and consistently over its lifespan.
+3. Life: The duration for which the equipment is expected to be operational and reliable.
+4. Support: The provision of technical assistance, repair, and maintenance services to support the equipment's continued operation.
+
+This expanded acronym provides a clear and concise understanding of the concept of MRLS, which is essential for defence procurement and contract management."
+ACR062,OEM,unambiguous,Defence Procurement,Original Equipment Manufacturer,Original Equipment Manufacturer,"Under the Buy and Make categories, an Indian Prime Production Agency (PPA) partners with a foreign Original Equipment Manufacturer (OEM) for licensed assembly and phased indigenisation","Under the Buy and Make categories, an Indian Prime Production Agency (PPA) partners with a foreign Original Equipment Manufacturer (OEM) for licensed assembly and phased indigenisation",False,False,False,True,False,False,incorrect,7.954,"DAP_2020_cleaned.txt (p.13, sim=0.6608) | DAP_2020.pdf.pdf (p.13, sim=0.6608) | DAP_2020_cleaned.txt (p.525, sim=0.6297)","1. Under the Buy and Make categories, an Indian Prime Production Agency (PPA) partners with a foreign Original Equipment Manufacturer (OEM) for licensed assembly and phased indigenisation.
+
+2. This partnership involves the following key components:
+ 
+   - Licensed assembly: The foreign OEM is responsible for manufacturing the platform/equipment in India, while the PPA provides the necessary infrastructure, training, and support.
+   - Phased indigenisation: The PPA is responsible for integrating the foreign OEM's technology into the Indian production process, ensuring that the final product meets the required standards and specifications.
+
+3. The partnership is typically structured as follows:
+ 
+   - The PPA selects a foreign OEM to manufacture the platform/equipment in India.
+   - The foreign OEM is licensed to assemble and manufacture the platform/equipment in India.
+   - The PPA provides the necessary infrastructure, training, and support to the foreign OEM.
+   - The foreign OEM is responsible for integrating their technology into the Indian production process.
+   - The PPA ensures that the final product meets the required standards and specifications.
+
+4. The Indian government may grant necessary licenses to the foreign OEM to transfer technology for indigenous production, subject to the conditions outlined in the Inter-Governmental agreement.
+
+5. The partnership may also involve the signing of a Memorandum of Understanding (MoU) or a Technical Assistance Agreement (TAA) between the PPA and the foreign OEM, outlining the terms and conditions of the partnership.
+
+6. The success of the partnership depends on various factors, including the quality of the foreign OEM's technology, the PPA's ability to provide necessary support and infrastructure, and the Indian government's commitment to ensuring that the final product meets the required standards and specifications."
+ACR063,IOP,unambiguous,Defence Procurement,Indian Offset Partner,Indian Offset Partner,,,False,False,False,False,False,True,error_or_empty,302.043,"DAP_2020_cleaned.txt (p.134, sim=0.6658) | DAP_2020.pdf.pdf (p.134, sim=0.6658) | DAP_2020_cleaned.txt (p.135, sim=0.6537)",Generation error: timed out
+ACR064,DOMW,unambiguous,Defence Procurement,Defence Offset Management Wing,Defence Offset Management Wing | Defence Offsets Management Wing,Expanded Defence Acronym DOMW,Expanded Defence Acronym DOMW,False,False,False,True,False,False,incorrect,10.508,"DAP_2020_cleaned.txt (p.126, sim=0.6182) | DAP_2020.pdf.pdf (p.126, sim=0.6182) | MoD_Annual_Report_2024_25.pdf (p.125, sim=0.6135)","**Expanded Defence Acronym DOMW**
+
+Based on the provided context, the Defence Offsets Management Wing (DOMW) is a key component of the Department of Defence (MoD) responsible for managing defence offsets. The acronym DOMW can be expanded to include the following key functions:
+
+1. **Administration**: The administration of DOMW involves the management of its internal operations, including personnel, budget, and infrastructure. This includes tasks such as recruitment, training, and facilities management.
+2. **Compliance Monitoring**: DOMW ensures that defence offset contracts comply with relevant laws, regulations, and international agreements. This includes monitoring the discharge of offset obligations, including audit and review of yearly progress reports received from vendors.
+3. **Quarterly Credit Auditing**: DOMW is responsible for quarterly credit auditing of defence offset contracts to ensure that payments are made in accordance with the terms of the contracts. This involves reviewing financial statements, conducting audits, and verifying the accuracy of payments.
+
+In addition to these core functions, DOMW also plays a critical role in:
+
+* **Technical Evaluation**: DOMW evaluates the technical merit of defence offset proposals, ensuring that they meet the required standards and specifications.
+* **Participation in Commercial Evaluation**: DOMW participates in commercial evaluation of defence offset proposals, providing expertise and guidance to vendors and other stakeholders.
+* **Chairing TOEC (Technical Evaluation Committee)**: DOMW chairs the TOEC, which is responsible for technical evaluation of offset proposals.
+* **Participation in CNC (Commercial Negotiation Committee)**: DOMW participates in the CNC, which is responsible for commercial negotiation of defence offset contracts.
+
+Overall, the Defence Offsets Management Wing (DOMW) plays a vital role in ensuring the effective management of defence offsets, and its expanded functions reflect its critical contributions to the Department of Defence."
+ACR065,ToT,unambiguous,Defence Production,Transfer of Technology,Transfer of Technology,Expanded Defence Acronym ToT,Expanded Defence Acronym ToT,False,False,False,False,False,False,incorrect,5.992,"DAP_2020.pdf.pdf (p.526, sim=0.6363) | DAP_2020_cleaned.txt (p.228, sim=0.6181) | DAP_2020.pdf.pdf (p.228, sim=0.6181)","**Expanded Defence Acronym ToT**
+
+Based on the provided context, the expanded defence acronym ToT can be broken down as follows:
+
+T - To (referring to the ToT process or agreement)
+O - Obtain (implying the acquisition of critical technologies or expertise)
+T - To (indicating the target or objective of the ToT process)
+
+Therefore, the expanded defence acronym ToT can be defined as:
+
+To achieve autonomous domestic overhaul and manufacturing of critical subsystems, contracts mandate structured ToT from the foreign collaborator.
+
+This definition aligns with the context provided, where the ToT process is aimed at infusing desired critical technologies into the industrial eco-system to enable self-sufficiency for Next-Gen indigenous defence systems."
+ACR066,BFE,unambiguous,Defence Procurement,Buyer Furnished Equipment,Buyer Furnished Equipment,"Based on the provided context, the defence acronym BFE can be expanded as follows:","Based on the provided context, the defence acronym BFE can be expanded as follows:",False,False,False,False,False,False,incorrect,8.77,"DAP_2020_cleaned.txt (p.656, sim=0.5857) | DAP_2020.pdf.pdf (p.656, sim=0.5857) | DAP_2020.pdf.pdf (p.655, sim=0.4932)","Based on the provided context, the defence acronym BFE can be expanded as follows:
+
+BFE stands for ""Buyer-Furnished Equipment/Order by Shipyard"", which refers to items such as indigenous radios or cryptographic modules supplied directly by the buyer for integration by a shipyard.
+
+In other words, BFE equipment is equipment that is procured by the buyer (in this case, the shipyard) and then integrated or furnished by the buyer for use by the shipyard. This can include items such as indigenous radios, cryptographic modules, or other equipment that is not already in service or has not been upgraded.
+
+This definition is consistent with the information provided in the three defence documents, which describe the procurement of BFE equipment as follows:
+
+* In Document 1, BFE equipment is procured by SHQ (Shipyard) through approval of SPB/DPB/DAC (Shipboard Procurement Board/Department of Procurement and Acquisition).
+* In Document 2, BFE equipment is procured by SHQ through approval of SPB/DPB/DAC.
+* In Document 3, BFE equipment is procured by SHQ through the shipyard, with technical negotiations and price negotiations undertaken by the Committee constituted by the shipyard with representatives of SHQ and MoD (Fin).
+
+Therefore, based on the context provided, the expanded definition of BFE is: Buyer-Furnished Equipment/Order by Shipyard."
+ACR067,BNE,unambiguous,Defence Procurement,Buyer Nominated Equipment,Buyer Nominated Equipment,Expanded Definition of BNE,Expanded Definition of BNE,False,False,False,True,False,False,incorrect,7.754,"DAP_2020_cleaned.txt (p.528, sim=0.593) | DAP_2020.pdf.pdf (p.528, sim=0.5825) | DAP_2020_cleaned.txt (p.361, sim=0.5805)","**Expanded Definition of BNE**
+
+Based on the provided context, the Defence Acronym BNE can be expanded to include Subsystems that the vendor is required to procure from a specific agency designated in the RFP are termed BNE.
+
+**Definition:**
+
+BNE stands for Buyer Nominated Equipment/Buyer Furnished Equipment, which refers to Subsystems that the vendor is required to procure from a specific agency designated in the Request for Proposal (RFP) or Request for Information (RFI).
+
+**Key Points:**
+
+* BNE refers to Subsystems that are specifically designated for procurement by the vendor.
+* These Subsystems are typically procured from a specific agency, which may be the Defence Department or another agency.
+* The vendor is required to procure these Subsystems from the designated agency, in accordance with the RFP or RFI.
+* The inclusion of BNE in a project is subject to the terms and conditions outlined in the RFP or RFI.
+
+**Sources:**
+
+* Document 1: DAP_2020_cleaned.txt, Page 528
+* Document 2: DAP_2020.pdf.pdf, Page 528
+* Document 3: DAP_2020_cleaned.txt, Page 361"
+ACR068,PBL,unambiguous,Defence Logistics,Performance-Based Logistics,Performance-Based Logistics | Performance Based Logistics,"Based on the provided Defence documents, the expanded defence acronym PBL can be defined as:","Based on the provided Defence documents, the expanded defence acronym PBL can be defined as:",False,False,False,False,False,False,incorrect,4.601,"DAP_2020_cleaned.txt (p.156, sim=0.5862) | DAP_2020.pdf.pdf (p.156, sim=0.5862) | DAP_2020_cleaned.txt (p.264, sim=0.5678)","Based on the provided Defence documents, the expanded defence acronym PBL can be defined as:
+
+P - Performance Metrics
+B - Based on approved criteria
+L - Logistics support and supply chain management
+
+This definition aligns with the context provided in the documents, which emphasizes the importance of performance metrics, logistics support, and supply chain management in ensuring fleet availability and operational performance."
+ACR069,LCSC,unambiguous,Defence Logistics,Life Cycle Support Contract,Life Cycle Support Contract,"Expanded Defence Acronym LCSC: Long-term through-life maintenance, spare replenishment, and obsolescence mitigation for complex weapon platforms","Expanded Defence Acronym LCSC: Long-term through-life maintenance, spare replenishment, and obsolescence mitigation for complex weapon platforms",False,False,False,True,False,False,incorrect,9.212,"DAP_2020_cleaned.txt (p.154, sim=0.6407) | DAP_2020.pdf.pdf (p.154, sim=0.6407) | DAP_2020.pdf.pdf (p.261, sim=0.6208)","**Expanded Defence Acronym LCSC: Long-term through-life maintenance, spare replenishment, and obsolescence mitigation for complex weapon platforms**
+
+Based on the provided context, the Defence Acronym LCSC can be expanded to include the following key components:
+
+1. **Long-term**: This refers to the duration of the life cycle support contract, typically ranging from 5 to 8 years, ensuring that the platform remains operational and supported throughout its service life.
+2. **Through-life maintenance**: This involves the ongoing maintenance and repair of the platform to ensure its continued operation and effectiveness, addressing any issues that may arise during its service life.
+3. **Maintenance**: This is a critical aspect of LCSC, ensuring that the platform is properly maintained to prevent failures and minimize downtime.
+4. **Spare replenishment**: This refers to the provision of spare parts, tools, and other essential resources to support the platform's continued operation, ensuring that it remains operational even in the event of component failures.
+5. **Obsolescence mitigation**: This involves strategies and measures to prevent or minimize the obsolescence of the platform, ensuring that it remains compatible with future upgrades and technological advancements.
+
+The Defence Acronym LCSC can be further expanded to include:
+
+6. **Complexity**: This refers to the complexity of the platform, which may require specialized maintenance and support to ensure its continued operation and effectiveness.
+7. **Weapon platforms**: This is a broad category of platforms, including aircraft, ships, and other complex systems, which require specialized maintenance and support to ensure their continued operation and effectiveness.
+
+By expanding the Defence Acronym LCSC, it becomes clear that the goal of LCSC is to provide a comprehensive and integrated approach to long-term maintenance, spare replenishment, and obsolescence mitigation for complex weapon platforms, ensuring their continued operation and effectiveness throughout their service life."
+ACR070,ESP,unambiguous,Defence Logistics,Engineering Support Package,Engineering Support Package,Expanded Defence Acronym ESP: Maintenance Philosophy,Expanded Defence Acronym ESP: Maintenance Philosophy,False,False,False,False,False,False,incorrect,11.936,"DAP_2020_cleaned.txt (p.98, sim=0.6488) | DAP_2020.pdf.pdf (p.98, sim=0.6488) | DAP_2020_cleaned.txt (p.256, sim=0.6456)","**Expanded Defence Acronym ESP: Maintenance Philosophy**
+
+Based on the provided context, the Defence Acronym ESP can be expanded to include the following key components:
+
+1. **E** - Essential: This refers to the fundamental requirements necessary for the equipment to function correctly and safely. In the context of Maintenance Philosophy, Essential Spares (ESPs) are those that are necessary for the equipment to perform its intended function.
+2. **P** - Performance: This aspect of Maintenance Philosophy focuses on the equipment's ability to meet its intended performance standards. In the context of ESP, Performance-Based Logistics (PBL) is a key component, as it ensures that the equipment is maintained and repaired in a way that maintains its performance and reliability.
+3. **H** - Health: This component of Maintenance Philosophy emphasizes the importance of maintaining the equipment's health and integrity. In the context of ESP, Health Spares (HS) are those that are necessary to maintain the equipment's health and prevent failures.
+4. **I** - Integrity: This aspect of Maintenance Philosophy focuses on the equipment's ability to maintain its integrity and prevent damage. In the context of ESP, Integrity Spares (IS) are those that are necessary to maintain the equipment's integrity and prevent damage.
+5. **S** - Safety: This component of Maintenance Philosophy emphasizes the importance of maintaining the equipment's safety and prevent accidents. In the context of ESP, Safety Spares (SS) are those that are necessary to maintain the equipment's safety and prevent accidents.
+6. **P** - Provisions: This refers to the necessary resources and support required to maintain the equipment. In the context of ESP, Provisions (P) are those that are necessary to maintain the equipment and support its operation.
+
+**Sources:**
+
+* DAP_2020_cleaned.txt, Page 98
+* DAP_2020.pdf.pdf, Page 98
+* DAP_2020_cleaned.txt, Page 256
+
+**Detailed Explanation:**
+
+The Defence Acronym ESP (Essential, Performance, Health, Integrity, Safety, and Provisions) is a key component of Maintenance Philosophy in the context of Defence equipment maintenance. It emphasizes the importance of maintaining the equipment's essential requirements, performance, health, integrity, safety, and provisions to ensure its reliability, safety, and effectiveness. The ESP is a comprehensive framework that guides the acquisition, supply, and maintenance of Defence equipment, ensuring that it is operated and maintained in a way that meets its intended performance standards and minimizes the risk of failures and accidents."
+ACR071,MRO,unambiguous,Defence Logistics,"Maintenance, Repair and Overhaul","Maintenance, Repair and Overhaul | Maintenance, Repair & Overhaul | Maintenance Repair & Overhaul",Expanded Defence Acronym MRO,Expanded Defence Acronym MRO,False,False,False,False,False,False,incorrect,7.751,"MoD_Annual_Report_2024_25.pdf (p.135, sim=0.6238) | MoD_Annual_Report_2024_25_cleaned.txt (p.135, sim=0.617) | MoD_Annual_Report_2024_25_cleaned.txt (p.163, sim=0.4876)","**Expanded Defence Acronym MRO**
+
+Based on the provided context, the expanded defence acronym MRO can be broken down as follows:
+
+M - Maritime
+R - Remotely Piloted Aerial System (RPAS)
+O - Operational
+
+The expanded defence acronym MRO can be further defined as:
+
+Maritime Remotely Piloted Aerial System Operations
+
+This expanded acronym highlights the key components of MRO, which include:
+
+1. Maritime: Refers to the naval and maritime aspects of MRO, emphasizing the importance of sea-based operations.
+2. Remotely Piloted Aerial System (RPAS): A critical component of MRO, representing the use of unmanned aerial vehicles (UAVs) for surveillance, reconnaissance, and maintenance.
+3. Operational: Emphasizes the operational aspects of MRO, including the deployment of assets, maintenance, and turnaround times.
+
+Establishing regional hubs for aerospace and naval MRO can indeed reduce foreign exchange outflow and improve fleet turnaround times. By consolidating MRO capabilities in regional hubs, countries can:
+
+* Reduce the need for frequent deployments and rotations of assets
+* Improve the efficiency of maintenance and turnaround times
+* Enhance the overall effectiveness of their naval and aerospace operations
+* Reduce the financial burden associated with maintaining and operating assets in distant locations
+
+Sources:
+
+* MoD_Annual_Report_2024_25.pdf (pages 135)
+* MoD_Annual_Report_2024_25_cleaned.txt (pages 135 and 163)"
+ACR072,LD,unambiguous,Defence Finance,Liquidated Damages,Liquidated Damages,Expanded Definition of LD,Expanded Definition of LD,False,False,False,False,False,False,incorrect,7.422,"DAP_2020_cleaned.txt (p.637, sim=0.5811) | DAP_2020.pdf.pdf (p.637, sim=0.5778) | DAP_2020.pdf.pdf (p.414, sim=0.5761)","**Expanded Definition of LD**
+
+Based on the provided context, the Defence Acronym LD can be expanded as follows:
+
+Liquided Damages (LD) refer to the contractual penalties levied by the buyer against the contractor when they fail to deliver stores within the stipulated delivery period. These penalties are calculated based on the Contract Price of the delayed stores and are subject to a maximum of 15% of the value of the delayed stores.
+
+**Key Points:**
+
+* LD is a contractual penalty levied by the buyer against the contractor when they fail to deliver stores within the stipulated delivery period.
+* The penalty is calculated based on the Contract Price of the delayed stores and is subject to a maximum of 15% of the value of the delayed stores.
+* LD is typically deducted from the final installment of payment due to the contractor.
+* The purpose of LD is to deter contractors from failing to deliver stores on time and to ensure that the buyer receives their contracted goods in a timely manner.
+
+**Sources:**
+
+* Document 1: DAP_2020_cleaned.txt, Page 637
+* Document 2: DAP_2020.pdf.pdf, Page 637
+* Document 3: DAP_2020.pdf.pdf, Page 414"
+ACR073,TDF,unambiguous,Defence Research and Development,Technology Development Fund,Technology Development Fund,"Based on the provided context, the Defence Acronym TDF can be expanded as follows:","Based on the provided context, the Defence Acronym TDF can be expanded as follows:",False,False,False,True,False,False,incorrect,5.036,"DAP_2020.pdf.pdf (p.359, sim=0.5815) | DAP_2020_cleaned.txt (p.359, sim=0.578) | MoD_Annual_Report_2024_25.pdf (p.52, sim=0.5757)","Based on the provided context, the Defence Acronym TDF can be expanded as follows:
+
+T - Technology Development Fund (TDF)
+D - DrDO (Defence Research and Development Organisation)
+F - Funded by the government of India (through MoD)
+ 
+
+Therefore, the expanded Defence Acronym TDF can be written as:
+
+Technology Development Fund (TDF)"
+ACR074,iDEX,unambiguous,Defence Innovation,Innovations for Defence Excellence,Innovations for Defence Excellence | Innovation in Defence Excellence | Innovation for Defence Excellence,Expanded Definition of iDEX,Expanded Definition of iDEX,False,False,False,True,False,False,incorrect,11.758,"DAP_2020.pdf.pdf (p.358, sim=0.6899) | DAP_2020_cleaned.txt (p.358, sim=0.6883) | MoD_Annual_Report_2024_25_cleaned.txt (p.199, sim=0.6815)","**Expanded Definition of iDEX**
+
+The Defence Innovation Excellence (iDEX) initiative is a multi-pronged approach aimed at fostering defence startups, MSMEs, and individual innovators through streamlined grants and procurement compression. Launched in 2018 by the Ministry of Defence (MoD), iDEX is a strategic initiative to encourage and nurture innovations in the Indian Defence sector.
+
+**Key Components of iDEX**
+
+iDEX involves several key components, including:
+
+1. **Fostering innovation**: iDEX aims to encourage and nurture innovations in the Indian Defence sector, including defence startups, MSMEs, and individual innovators.
+2. **Streamlined grants and procurement**: iDEX provides streamlined grants and procurement processes to support defence startups and MSMEs, reducing the complexity and bureaucracy associated with traditional procurement processes.
+3. **Co-creation and co-innovation**: iDEX encourages co-creation and co-innovation between defence innovators and industry partners, including start-ups, MSMEs, and academia.
+4. **Partnerships and collaborations**: iDEX involves partnerships and collaborations between MoD, industry partners, and academia to leverage expertise and resources.
+
+**Programmes and Initiatives under iDEX**
+
+iDEX supports various programmes and initiatives, including:
+
+1. **Innovations for Defence Excellence (iDEX)**: This is the flagship programme of iDEX, aimed at fostering innovation in the Indian Defence sector.
+2. **Technology Development Fund (TDF)**: TDF is a programme established by MoD to promote self-reliance in Defence Technology and encourage participation of public and private industries, including MSMEs and start-ups.
+3. **Start-up support**: iDEX provides support to defence startups, including funding, mentorship, and training.
+
+**Benefits of iDEX**
+
+The iDEX initiative offers several benefits, including:
+
+1. **Encouraging innovation**: iDEX fosters innovation in the Indian Defence sector, leading to the development of cutting-edge defence technologies.
+2. **Reducing procurement complexity**: iDEX streamlines grants and procurement processes, reducing the complexity and bureaucracy associated with traditional procurement processes.
+3. **Promoting partnerships and collaborations**: iDEX encourages partnerships and collaborations between MoD, industry partners, and academia, leading to the development of new technologies and solutions.
+
+**Conclusion**
+
+The Defence Innovation Excellence (iDEX) initiative is a strategic programme aimed at fostering innovation in the Indian Defence sector. By providing streamlined grants and procurement processes, encouraging co-creation and co-innovation, and promoting partnerships and collaborations, iDEX aims to encourage the development of cutting-edge defence technologies and reduce the complexity and bureaucracy associated with traditional procurement processes."
+ACR075,DRDO,unambiguous,Defence Research and Development,Defence Research and Development Organisation,Defence Research and Development Organisation | Defence Research & Development Organisation | Defence Research and Development Organization,"Based on the provided context, the expanded defence acronym DRDO can be broken down as follows:","Based on the provided context, the expanded defence acronym DRDO can be broken down as follows:",False,False,False,False,False,False,incorrect,9.104,"MoD_Annual_Report_2024_25.pdf (p.227, sim=0.7806) | MoD_Annual_Report_2024_25_cleaned.txt (p.227, sim=0.7678) | MoD_Annual_Report_2024_25_cleaned.txt (p.7, sim=0.6855)","Based on the provided context, the expanded defence acronym DRDO can be broken down as follows:
+
+D - Department of Defence Production
+R - Research and Development
+D - Defence Science Organisation
+O - Organisations of Department of Military Affairs (DMA)
+
+The Defence Science Organisation (DSO) is a key component of DRDO, responsible for the development of indigenous technologies and systems. The DSO is headed by the Chief of Defence Staff as its Secretary, and it is involved in various activities such as system design, technology development, and testing.
+
+The Department of Military Affairs (DMA) is also a key component of DRDO, responsible for the promotion of jointness in procurement, training, and staffing for the services. The DMA is headed by the Chief of Defence Staff as its Secretary, and it is involved in various activities such as restructuring of military commands, use of indigenous equipment, and facilitation of procurement.
+
+The Department of Defence Research and Development (DDR&D) is also a key component of DRDO, responsible for the design and development of state-of-the-art sensors, weapon systems, platforms, and allied equipment in defence and security domains. DDR&D is headed by a Secretary, and it is responsible for leading the indigenous design and development of missiles, radars, and combat systems.
+
+The 36 laboratories across seven technical clusters are also a key component of DRDO, responsible for the development of indigenous technologies and systems. These laboratories are classified into System Design, Technology Development, Science & Technology, and Testing ranges.
+
+Therefore, the expanded defence acronym DRDO can be summarized as:
+
+Department of Defence Production
+Research and Development
+Defence Science Organisation
+Organisations of Department of Military Affairs
+Department of Military Affairs
+Department of Defence Research and Development
+36 laboratories across seven technical clusters"
+ACR076,DGQA,unambiguous,Defence Quality Assurance,Directorate General of Quality Assurance,Directorate General of Quality Assurance | Director General of Quality Assurance,Expanded Definition of DGQA,Expanded Definition of DGQA,False,False,False,True,False,False,incorrect,9.19,"MoD_Annual_Report_2024_25.pdf (p.122, sim=0.794) | MoD_Annual_Report_2024_25_cleaned.txt (p.122, sim=0.7623) | MoD_Annual_Report_2024_25.pdf (p.124, sim=0.7534)","**Expanded Definition of DGQA**
+
+Based on the provided context, the Defence Quality Assurance (DGQA) organization is responsible for ensuring the quality and technical inspection of various defence stores and equipment supplied to the Armed Forces, Ministry of Defence (MoD). The primary role of DGQA is to perform Government Quality Assurance (GQA) functions in respect of military aviation and allied stores.
+
+**Key Responsibilities:**
+
+1. **Quality Assurance**: DGQA is responsible for ensuring the quality of defence stores and equipment, including land, naval, and general stores, supplied to the Armed Forces.
+2. **Technical Inspection**: DGQA conducts technical inspections to verify the compliance of defence stores and equipment with specified standards and regulations.
+3. **Supply Chain Management**: DGQA monitors and regulates the supply chain of defence stores and equipment to ensure that they are procured from approved sources and meet the required quality standards.
+4. **Regulatory Compliance**: DGQA ensures that defence stores and equipment comply with relevant regulations and standards, including those related to safety, environmental, and security.
+
+**DGQA's Structure and Organization:**
+
+DGQA is an Inter-Service Organisation functioning under the Department of Defence Production in the Ministry of Defence. The organization is divided into several directorates, including Directorate General of Quality Assurance (DGQA) and Directorate General of Aeronautical Quality Assurance (DGAQA). DGQA is responsible for quality assurance and technical inspection of land, naval, and general stores supplied to the Armed Forces.
+
+**DGQA's Role in the MoD:**
+
+As the primary quality assurance and technical inspection body within the MoD, DGQA plays a critical role in ensuring the quality and safety of defence stores and equipment. The MoD relies on DGQA to provide technical consultancy to the User Services, Ministry of Defence, and other stakeholders involved in the procurement, production, and maintenance of defence equipment."
+ACR077,DGAQA,unambiguous,Defence Quality Assurance,Directorate General of Aeronautical Quality Assurance,Directorate General of Aeronautical Quality Assurance | Director General of Aeronautical Quality Assurance,"Based on the provided context, the expanded defence acronym DGAQA can be broken down as follows:","Based on the provided context, the expanded defence acronym DGAQA can be broken down as follows:",False,False,False,True,False,False,incorrect,5.51,"MoD_Annual_Report_2024_25_cleaned.txt (p.124, sim=0.7827) | MoD_Annual_Report_2024_25.pdf (p.124, sim=0.7791) | MoD_Annual_Report_2024_25.pdf (p.124, sim=0.7425)","Based on the provided context, the expanded defence acronym DGAQA can be broken down as follows:
+
+D - Directorate General of Aeronautical Quality Assurance (DGAQA)
+G - Government Quality Assurance (GQA)
+A - Aeronautical
+Q - Quality Assurance
+A - Assurance
+U - Under
+
+Therefore, the expanded defence acronym DGAQA can be represented as:
+
+ Directorate General of Aeronautical Quality Assurance Government Quality Assurance Aeronautical Quality Assurance Under
+
+This expanded acronym provides a clear and concise representation of the role and responsibilities of DGAQA within the Defence Department."
+ACR078,HAL,unambiguous,Defence Production,Hindustan Aeronautics Limited,Hindustan Aeronautics Limited,"Based on the provided context, the Defence Acronym HAL can be expanded to include the following key areas:","Based on the provided context, the Defence Acronym HAL can be expanded to include the following key areas:",False,False,False,False,False,False,incorrect,8.549,"MoD_Annual_Report_2024_25.pdf (p.113, sim=0.5866) | MoD_Annual_Report_2024_25_cleaned.txt (p.113, sim=0.542) | MoD_Annual_Report_2024_25_cleaned.txt (p.111, sim=0.5294)","Based on the provided context, the Defence Acronym HAL can be expanded to include the following key areas:
+
+1. **Fixed-wing trainers**: HAL's upgraded Hindustan Jet Trainer, HJT-36 `YASHAS`, was unveiled in February 2025, indicating its involvement in training fixed-wing aircraft.
+2. **Fighter aircraft assembly**: HAL has been involved in the assembly of fighter aircraft, as evident from the mention of the first AL-31FP Aero Engine of Su-30MKI under 240 engine contract, handed over to IAF in September 2024.
+3. **Advanced Light Helicopter manufacturing and MRO support**: HAL has been involved in the manufacturing and maintenance of advanced light helicopters, such as the PTAE-7 engines used in the TWIN engine configuration for CATS-W application, and has signed an Airframer Contract with SAFHAL Helicopter engines Pvt. Ltd. for the Design, Development, Manufacture, and Supply of engines for IMRH and DBMRH.
+
+Therefore, the expanded Defence Acronym HAL can be summarized as:
+
+HAL: Fixed-wing trainers, fighter aircraft assembly, Advanced Light Helicopter manufacturing and MRO support in India.
+
+Sources:
+
+* Document 1: MoD_Annual_Report_2024_25.pdf, Page 113
+* Document 2: MoD_Annual_Report_2024_25_cleaned.txt, Page 113
+* Document 3: MoD_Annual_Report_2024_25_cleaned.txt, Page 111"
+ACR079,BEL,unambiguous,Defence Production,Bharat Electronics Limited,Bharat Electronics Limited,Expanded Defence Acronym BEL,Expanded Defence Acronym BEL,False,False,False,True,False,False,incorrect,6.834,"MoD_Annual_Report_2024_25.pdf (p.114, sim=0.4664) | MoD_Annual_Report_2024_25_cleaned.txt (p.145, sim=0.4496) | MoD_Annual_Report_2024_25.pdf (p.145, sim=0.4424)","**Expanded Defence Acronym BEL**
+
+Based on the provided context, the expanded defence acronym BEL can be broken down into its constituent parts as follows:
+
+* **B** - Bharat Electronics Limited (BEL), a Navratna Public Sector Undertaking under the Ministry of Defence (MoD)
+* **E** - Electronics engineering, a crucial field in the defence industry
+* **L** - Limited, indicating that BEL is a private sector company
+
+Therefore, the expanded defence acronym BEL can be summarized as:
+
+Bharat Electronics Limited (BEL), a Navratna Public Sector Undertaking under the Ministry of Defence (MoD), a leading provider of electronics engineering solutions.
+
+**Sources:**
+
+* Document 1: MoD_Annual_Report_2024_25.pdf, Page 114
+* Document 2: MoD_Annual_Report_2024_25_cleaned.txt, Page 145
+* Document 3: MoD_Annual_Report_2024_25.pdf, Page 145"
+ACR080,ATAGS,unambiguous,Defence Research and Development,Advanced Towed Artillery Gun System,Advanced Towed Artillery Gun System,,,False,False,False,True,False,False,incorrect,7.257,"MoD_Annual_Report_2024_25.pdf (p.229, sim=0.5975) | MoD_Annual_Report_2024_25_cleaned.txt (p.229, sim=0.5735) | MoD_Annual_Report_2024_25.pdf (p.227, sim=0.4742)","**Important Points**
+
+1. ATAGS stands for Advanced Towed Artillery Gun System.
+2. It is designed to meet higher ranges using Extended Range Full Bore-Based Bleed (ERFB-BB) shell and lower ranges using Bi-Modular Charge System (BMCS) at Zone-7.
+3. It is integrated with Auto-frettaged Barrel, Double Baffle type Muzzle Brake, and Hydro-Pneumatic type recoil system.
+4. It is equipped with all electric drive for gun laying and Ammunition Handling System (AHS) to ensure operation in extreme and harsh climate conditions.
+5. It is equipped with integrated Fire Control System (FCS) consisting of INS-based Automatic Gun Alignment and Positioning System (AGAPS), Muzzle Velocity Radar (MVR), and Ballistics computer.
+6. The gun has successfully cleared various tests.
+
+**Sources**
+
+1. Document 2: MoD_Annual_Report_2024_25_cleaned.txt, Page 229
+2. Document 3: MoD_Annual_Report_2024_25.pdf, Page 227"
+ACR081,AIP,ambiguous,Naval Technology,Air Independent Propulsion,Air Independent Propulsion | Air-Independent Propulsion,Expanded Defence Acronym AIP:,Expanded Defence Acronym AIP:,False,False,False,True,False,False,incorrect,8.87,"MoD_Annual_Report_2024_25.pdf (p.250, sim=0.6261) | DAP_2020_cleaned.txt (p.526, sim=0.589) | MoD_Annual_Report_2024_25_cleaned.txt (p.250, sim=0.5816)","**Expanded Defence Acronym AIP:**
+
+AIP stands for Air Independent Propulsion, which refers to a type of propulsion system that generates power from fuel cells or other energy sources, allowing the submarine to operate underwater without surfacing to recharge or refuel.
+
+**Key Points:**
+
+1. **Extended Underwater Endurance**: AIP systems can significantly extend the underwater endurance of conventional diesel-electric submarines, enabling them to operate for longer periods without surfacing.
+2. **Fuel-Cell Modules**: AIP systems typically use fuel-cell modules as the primary power source, which convert chemical energy into electrical energy.
+3. **No Surfacing Required**: Unlike traditional diesel-electric submarines, AIP systems do not require the submarine to surface to recharge or refuel, making them ideal for extended underwater operations.
+4. **Naval Engineers Evaluation**: Naval engineers evaluated an indigenous AIP system, which suggests that the technology is being developed and tested by the military or defense organizations.
+5. **Therature Level Sonar (TTLS)**: The expansion of AIP to include technologies for Theatre Level Sonar (TTLS) is a significant development, as it enables the integration of AIP systems with other critical systems, such as sonar and communication systems.
+
+**Sources:**
+
+* Document 1: MoD_Annual_Report_2024_25.pdf, Page 250
+* Document 2: DAP_2020_cleaned.txt, Page 526
+* Document 3: MoD_Annual_Report_2024_25_cleaned.txt, Page 250"
+ACR082,AIP,ambiguous,Defence Production,Annual Indigenisation Plan,Annual Indigenisation Plan | Annual Indigenization Plan,"Based on the provided context, the expanded defence acronym AIP stands for:","Based on the provided context, the expanded defence acronym AIP stands for:",False,False,False,False,False,False,incorrect,6.339,"DAP_2020_cleaned.txt (p.10, sim=0.5989) | DAP_2020.pdf.pdf (p.10, sim=0.5989) | MoD_Annual_Report_2024_25.pdf (p.52, sim=0.5936)","Based on the provided context, the expanded defence acronym AIP stands for:
+
+A - Acquisition
+I - Industry
+P - Production
+
+Therefore, the expanded defence acronym AIP can be broken down as follows:
+
+* Acquisition: refers to the process of procuring goods or services for military purposes.
+* Industry: refers to the production of goods or services, which is a key aspect of AIP.
+* Production: refers to the manufacturing or production of goods or services, which is also a crucial component of AIP.
+
+In the context of the provided document, the AIP 2024-25 refers to the Defence Procurement Policy 2024-25, which aims to promote domestic manufacturing of imported spare parts across 109 Atmanirbharta engineering projects for in-service Army platforms."
+ACR083,AMC,ambiguous,Defence Procurement,Annual Maintenance Contract,Annual Maintenance Contract | Annual Maintenance Contracts,Expanded Defence Acronym: AMC,Expanded Defence Acronym: AMC,False,False,False,False,False,False,incorrect,6.089,"DAP_2020_cleaned.txt (p.151, sim=0.5955) | DAP_2020.pdf.pdf (p.151, sim=0.5955) | DAP_2020_cleaned.txt (p.467, sim=0.5533)","**Expanded Defence Acronym: AMC**
+
+Based on the provided context, the Defence Acronym AMC stands for:
+
+**A** - After Initial Warranty (the period of time after the initial warranty expires)
+
+**M** - Maintenance (the provision of necessary services and support to keep the acquired radar hardware serviceable)
+
+**C** - Comprehensive (referring to the five-year post-warranty period)
+
+The AMC is a critical component of the RFP's engineering support package, ensuring that the acquired radar hardware remains serviceable after the initial warranty period. This is achieved through a comprehensive maintenance contract that includes periodic maintenance, defect rectification, calibration, and certification, as well as the provision of requisite spare parts, tools, consumables, technical expertise, and manpower."
+ACR084,AMC,ambiguous,Armed Forces Medical Services,Army Medical Corps,Army Medical Corps,"The Armed Forces Medical Corps (AMC) is a branch of the Armed Forces Medical Services (AFMS) that provides medical care to Defence Personnel and their dependents. The AMC consists of the Medical Services of the Army, Navy, and Air Force, which are responsible for the overall functioning of these services under the Director General of Armed Forces Medical Services (DGAFMS). The AMC works alongside the Military Nursing Service (MNS) and Dental Corps (DC) to provide medical care to Defence Personnel and their dependents","The Armed Forces Medical Corps (AMC) is a branch of the Armed Forces Medical Services (AFMS) that provides medical care to Defence Personnel and their dependents. The AMC consists of the Medical Services of the Army, Navy, and Air Force, which are responsible for the overall functioning of these services under the Director General of Armed Forces Medical Services (DGAFMS). The AMC works alongside the Military Nursing Service (MNS) and Dental Corps (DC) to provide medical care to Defence Personnel and their dependents",False,False,False,False,False,False,incorrect,10.309,"MoD_Annual_Report_2024_25_cleaned.txt (p.45, sim=0.651) | MoD_Annual_Report_2024_25.pdf (p.45, sim=0.6403) | MoD_Annual_Report_2024_25_cleaned.txt (p.45, sim=0.5211)","**Important Points**
+
+The Armed Forces Medical Corps (AMC) is a branch of the Armed Forces Medical Services (AFMS) that provides medical care to Defence Personnel and their dependents. The AMC consists of the Medical Services of the Army, Navy, and Air Force, which are responsible for the overall functioning of these services under the Director General of Armed Forces Medical Services (DGAFMS).
+
+**Sources**
+
+Document 1: MoD_Annual_Report_2024_25_cleaned.txt, Page 45
+Document 2: MoD_Annual_Report_2024_25.pdf, Page 45
+Document 3: MoD_Annual_Report_2024_25_cleaned.txt, Page 45
+
+**Detailed Explanation**
+
+The Armed Forces Medical Corps (AMC) is a key component of the Armed Forces Medical Services (AFMS), which is responsible for providing medical care to Defence Personnel and their dependents. The AMC is a branch of the AFMS that works alongside the Military Nursing Service (MNS) and Dental Corps (DC) to provide medical care to Defence Personnel and their dependents.
+
+The AMC provides medical care to Defence Personnel and their dependents in various settings, including military hospitals and field ambulances. The AMC doctors work closely with the MNS and DC to provide comprehensive medical care to Defence Personnel and their dependents.
+
+The AMC is responsible for the overall functioning of the Medical Services of the Army, Navy, and Air Force, which are responsible for the overall functioning of the AFMS. The DGAFMS is directly responsible to the Ministry of Defence for overall medical policy matters related to the Armed Forces.
+
+**Direct Answer**
+
+The Armed Forces Medical Corps (AMC) is a branch of the Armed Forces Medical Services (AFMS) that provides medical care to Defence Personnel and their dependents. The AMC consists of the Medical Services of the Army, Navy, and Air Force, which are responsible for the overall functioning of these services under the Director General of Armed Forces Medical Services (DGAFMS). The AMC works alongside the Military Nursing Service (MNS) and Dental Corps (DC) to provide medical care to Defence Personnel and their dependents."
+ACR085,CSR,ambiguous,Defence Production,Corporate Social Responsibility,Corporate Social Responsibility,Expanded Defence Acronym CSR: Demonstrating Commitment to Surrounding Local Communities,Expanded Defence Acronym CSR: Demonstrating Commitment to Surrounding Local Communities,False,False,False,True,False,False,incorrect,7.244,"MoD_Annual_Report_2024_25.pdf (p.119, sim=0.5294) | MoD_Annual_Report_2024_25.pdf (p.77, sim=0.5037) | MoD_Annual_Report_2024_25_cleaned.txt (p.119, sim=0.5032)","**Expanded Defence Acronym CSR: Demonstrating Commitment to Surrounding Local Communities**
+
+Based on the provided context, CSR stands for Corporate Social Responsibility. In the context of Armoured Vehicles Nigam Limited (AVNL), CSR refers to the company's commitment to surrounding local communities, particularly in the context of its funding of public education, skilling, and rural healthcare drives.
+
+**Key Points:**
+
+1. CSR is a concept that involves the company's responsibility towards the surrounding local communities.
+2. AVNL has adopted a corporate social responsibility philosophy, which is reflected in its CSR activities.
+3. The company has funded public education, skilling, and rural healthcare drives, demonstrating its commitment to the local community.
+4. These initiatives are part of the company's CSR budget, highlighting its proactive approach to social responsibility.
+
+**Sources:**
+
+* Document 1: MoD_Annual_Report_2024_25.pdf, Page 119
+* Document 2: MoD_Annual_Report_2024_25.pdf, Page 77
+* Document 3: MoD_Annual_Report_2024_25_cleaned.txt, Page 119"
+ACR086,CSR,ambiguous,Defence Research and Development,Coastal Surveillance Radar,Coastal Surveillance Radar,"Based on the provided context, the defence acronym CSR can be expanded as follows:","Based on the provided context, the defence acronym CSR can be expanded as follows:",False,False,False,True,False,False,incorrect,5.112,"MoD_Annual_Report_2024_25.pdf (p.239, sim=0.7684) | MoD_Annual_Report_2024_25_cleaned.txt (p.239, sim=0.7045) | MoD_Annual_Report_2024_25.pdf (p.239, sim=0.6698)","Based on the provided context, the defence acronym CSR can be expanded as follows:
+
+Coastal Surveillance Radar (CSR) is a key component of the Integrated Coastal Surveillance System (ICSS), which comprises of a chain of ground-based microwave radar, electro-optical sensors, electronic support measures (ESM), and optical sensors. The dual-band CSR detects small surface vessels approaching India's shoreline, providing 24x7 surveillance.
+
+This expansion is supported by the context provided in the three documents, which mention the dual-band nature of CSR, its integration with electro-optical sensors, and its role in the ICSS."
+ACR087,DAD,ambiguous,Defence Finance,Defence Accounts Department,Defence Accounts Department,Expanded Defence Acronym DAD,Expanded Defence Acronym DAD,False,False,False,False,False,False,incorrect,5.051,"MoD_Annual_Report_2024_25.pdf (p.86, sim=0.5479) | MoD_Annual_Report_2024_25.pdf (p.85, sim=0.5448) | MoD_Annual_Report_2024_25.pdf (p.85, sim=0.5424)","**Expanded Defence Acronym DAD**
+
+Based on the provided context, the Defence Acronym DAD can be expanded as follows:
+
+D - Department of Defence (MoD)
+A - Administration (CGDA)
+D - Defence Financial Management (Finance Division)
+
+This expanded acronym provides a clear understanding of the roles and responsibilities of each department within the Defence Department, including the Administration (CGDA), Defence Financial Management (Finance Division), and Defence (MoD)."
+ACR088,DAD,ambiguous,Indian Air Force Administration,Directorate of Aerospace Design,Directorate of Aerospace Design,"Based on the provided context, the Defence Acronym DAD can be expanded to represent the following:","Based on the provided context, the Defence Acronym DAD can be expanded to represent the following:",False,False,False,False,False,False,incorrect,7.445,"MoD_Annual_Report_2024_25.pdf (p.199, sim=0.5899) | MoD_Annual_Report_2024_25_cleaned.txt (p.199, sim=0.5495) | MoD_Annual_Report_2024_25.pdf (p.227, sim=0.5004)","1. Based on the provided context, the Defence Acronym DAD can be expanded to represent the following:
+
+D - Domestic
+A - Aviation
+D - Development
+
+Therefore, the expanded Defence Acronym DAD can be represented as: Domestic Aviation Development.
+
+2. This expanded Defence Acronym DAD is based on the context provided, which highlights the involvement of domestic aviation startups and DRDO aeronautical clusters in the development of indigenous airframe upgrades for the Indian Air Force.
+
+3. The expanded Defence Acronym DAD is a clear and concise representation of the Defence Acronym, providing a comprehensive understanding of its components and their roles in the Indian Air Force's defence strategy.
+
+4. Sources:
+- Document 1: MoD_Annual_Report_2024_25.pdf, Page: 199
+- Document 2: MoD_Annual_Report_2024_25_cleaned.txt, Page: 199
+- Document 3: MoD_Annual_Report_2024_25.pdf, Page: 227"
+ACR089,DPR,ambiguous,Defence Procurement,Detailed Project Report,Detailed Project Report,"Based on the provided Defence Acquisition Procedure (DAP) documents, I will expand the Defence Procurement Regulation (DPR) acronym as follows:","Based on the provided Defence Acquisition Procedure (DAP) documents, I will expand the Defence Procurement Regulation (DPR) acronym as follows:",False,False,False,False,False,False,incorrect,9.139,"DAP_2020_cleaned.txt (p.10, sim=0.5687) | DAP_2020.pdf.pdf (p.10, sim=0.5687) | DAP_2020_cleaned.txt (p.217, sim=0.5675)","Based on the provided Defence Acquisition Procedure (DAP) documents, I will expand the Defence Procurement Regulation (DPR) acronym as follows:
+
+DPR stands for:
+
+1. **D**elegation of Powers: This refers to the provision of authority to specific authorities or departments to implement the acquisition process, ensuring timely availability of equipment and efficient implementation of the acquisition process.
+2. **P**rovisioning: This involves providing flexibility in the procedure to accommodate the needs of the Armed Forces, ensuring that the acquisition process is adaptable to changing requirements.
+3. **R**eliance: This refers to the 'Self Reliance' of the country in the defence sector, aiming to enhance the country's ability to acquire and maintain defence capabilities independently.
+4. **P**roject: This refers to the Defence Acquisition Procedure, which outlines the guidelines and procedures for acquiring defence equipment and infrastructure.
+5. **D**elegated Authority: This involves delegating powers to specific authorities or departments to implement the acquisition process, ensuring that the process is efficient and effective.
+
+When submitting an offset discharge proposal or complex shipbuilding infrastructure scheme, the vendor must attach a comprehensive DPR containing the following information:
+
+* Cost breakups and milestones
+* Details of the offset project
+* Letter of acceptance from the agency or IOP confirming the offset project
+* List of Tier-1 sub-contractors and their percentage of discharge
+* Proposals for Technology Acquisition under Appendix E to Chapter II
+* Details of banked offset credits accumulated under certain DPPs
+
+The comprehensive DPR should provide a clear and detailed overview of the offset project, including the cost, milestones, and progress. It should also demonstrate the vendor's understanding of the DPR and its requirements."
+ACR090,DPR,ambiguous,Indian Ministry of Defence,Directorate of Public Relations,Directorate of Public Relations,Expanded Defence Acronym DPR,Expanded Defence Acronym DPR,False,False,False,False,False,False,incorrect,7.895,"MoD_Annual_Report_2024_25.pdf (p.70, sim=0.6998) | MoD_Annual_Report_2024_25_cleaned.txt (p.70, sim=0.6632) | MoD_Annual_Report_2024_25.pdf (p.6, sim=0.5491)","**Expanded Defence Acronym DPR**
+
+Based on the provided context, the Defence Public Relations (DPR) acronym can be expanded to include the following key aspects:
+
+1. **DPR as the Authorised Media and Official Communication Channel**: DPR serves as the primary means of communication between the Ministry of Defence (MoD) and the public, facilitating press releases, public outreach campaigns, and media interaction.
+2. **Ministry of Defence (MoD)**: DPR is an integral part of the MoD, responsible for disseminating information to the public about key policy decisions, achievements, and events related to national security.
+3. **Authorised**: DPR is the authorised channel of communication, meaning it is the only official means by which the MoD can communicate with the public.
+4. **Media and Official Communication**: DPR is responsible for promoting the understanding of the MoD's policies and decisions, as well as issues of national security, through various media channels.
+5. **Public Outreach Campaigns**: DPR plays a crucial role in public outreach campaigns, helping to promote the MoD's message and engage the public with its initiatives and activities.
+
+In summary, the Defence Public Relations (DPR) acronym can be expanded to reflect its role as the authorised media and official communication channel of the Ministry of Defence, serving to promote national security and public understanding through various media channels."
+ACR091,ESM,ambiguous,Electronic Warfare,Electronic Support Measures,Electronic Support Measures | Electronic Support Measure,Expanded Defence Acronym ESM,Expanded Defence Acronym ESM,False,False,False,False,False,False,incorrect,6.317,"MoD_Annual_Report_2024_25_cleaned.txt (p.239, sim=0.5425) | MoD_Annual_Report_2024_25.pdf (p.239, sim=0.5338) | MoD_Annual_Report_2024_25_cleaned.txt (p.239, sim=0.4966)","**Expanded Defence Acronym ESM**
+
+Based on the provided context, the expanded defence acronym ESM can be broken down as follows:
+
+E - Electronic
+S - Surveillance
+M - Military
+
+This expanded acronym ESM represents the concept of using electronic surveillance systems to detect and track hostile radar emissions, which can be used to identify and neutralize potential threats.
+
+**Sources:**
+
+1. Document 1: MoD_Annual_Report_2024_25_cleaned.txt, Page 239
+2. Document 2: MoD_Annual_Report_2024_25.pdf, Page 239
+3. Document 3: MoD_Annual_Report_2024_25_cleaned.txt, Page 239"
+ACR092,ESM,ambiguous,Armed Forces Welfare,Ex-Servicemen,Ex-Servicemen | Ex Servicemen,"Based on the provided context, the Defence acronym ESM can be expanded as follows:","Based on the provided context, the Defence acronym ESM can be expanded as follows:",False,False,False,True,False,False,incorrect,6.57,"MoD_Annual_Report_2024_25.pdf (p.265, sim=0.5477) | MoD_Annual_Report_2024_25.pdf (p.266, sim=0.5253) | MoD_Annual_Report_2024_25_cleaned.txt (p.265, sim=0.5147)","Based on the provided context, the Defence acronym ESM can be expanded as follows:
+
+ESM stands for:
+
+1. Employment Scheme for Ex-Servicemen (ESM)
+2. Ex-Servicemen Welfare (ESW)
+3. Ex-Servicemen Rehabilitation (ESR)
+4. Ex-Servicemen Medical Care (ESMC)
+
+These four components are mentioned in the context as being administered through Rajya and Zila Sainik Boards, welfare grants, vocational re-skilling, and medical coverage.
+
+Sources:
+
+- Document 1: MoD_Annual_Report_2024_25.pdf, Page: 265
+- Document 2: MoD_Annual_Report_2024_25.pdf, Page: 266
+- Document 3: MoD_Annual_Report_2024_25_cleaned.txt, Page: 265"
+ACR093,FET,ambiguous,Defence Acquisition Procedure,Field Evaluation Trials,Field Evaluation Trials | Field Evaluation Trial,Expanded Defence Acronym FET,Expanded Defence Acronym FET,False,False,False,False,False,False,incorrect,5.634,"DAP_2020.pdf.pdf (p.535, sim=0.5618) | DAP_2020_cleaned.txt (p.535, sim=0.5491) | DAP_2020_cleaned.txt (p.103, sim=0.5428)","**Expanded Defence Acronym FET**
+
+Based on the provided context, the Defence Acronym FET can be expanded as follows:
+
+F - Functional Testing
+E - Environmental Testing
+T - Testing
+
+This expanded acronym provides a clear understanding of the defence process, which involves:
+
+1. Functional Testing: This is the initial stage where the system's performance is evaluated to ensure it meets the required specifications.
+2. Environmental Testing: This stage involves testing the system in various environmental conditions, such as desert and high-altitude environments, to ensure its performance remains effective.
+3. Testing: This is the final stage where the system is thoroughly evaluated to ensure it meets the required standards.
+
+The Defence Acronym FET is essential for the defence process, as it ensures that competing systems are thoroughly evaluated and tested before being deployed."
+ACR094,FET,ambiguous,Armed Forces Peacekeeping,Female Engagement Teams,Female Engagement Teams | Female Engagement Team,"The FET acronym in the context of the United Nations peacekeeping missions, specifically UNMISS and MONUSCO, refers to Female Engagement Teams (FET). These teams are women-led and deployed with Indian Army contingents to engage local women and communities","The FET acronym in the context of the United Nations peacekeeping missions, specifically UNMISS and MONUSCO, refers to Female Engagement Teams (FET). These teams are women-led and deployed with Indian Army contingents to engage local women and communities",False,False,False,True,False,False,incorrect,22.894,"MoD_Annual_Report_2024_25.pdf (p.272, sim=0.6387) | MoD_Annual_Report_2024_25_cleaned.txt (p.272, sim=0.628) | MoD_Annual_Report_2024_25.pdf (p.271, sim=0.6087)","1. The FET acronym in the context of the United Nations peacekeeping missions, specifically UNMISS and MONUSCO, refers to Female Engagement Teams (FET). These teams are women-led and deployed with Indian Army contingents to engage local women and communities.
+
+2. The Female Engagement Teams (FET) are a key component of the United Nations peacekeeping efforts, particularly in the context of UNMISS and MONUSCO. The FETs are women-led and play a crucial role in building trust and rapport with local women and communities, thereby facilitating effective peacebuilding and conflict resolution.
+
+3. The deployment of FETs with Indian Army contingents in UNMISS and MONUSCO is a significant aspect of the United Nations' peacekeeping efforts. The FETs are trained to engage with local women and communities, promote women's participation in peace processes, and support the development of local capacities.
+
+4. The Indian Army's initiatives to empower and support women in the Defence sector, including the provision of equal opportunities and challenging appointments, are also relevant to the context of FETs. These initiatives aim to promote gender equality and increase the representation of women in the Defence sector.
+
+5. The key initiatives and accomplishments aimed at empowering and supporting women in the Defence sector, including the establishment of the Military Gender Advocate of the Year Award, are also relevant to the context of FETs. These initiatives recognize and reward women who have made significant contributions to peacebuilding and conflict resolution efforts.
+
+6. The deployment of FETs with Indian Army contingents in UNMISS and MONUSCO, as well as the Indian Army's initiatives to empower and support women in the Defence sector, demonstrate a commitment to promoting gender equality and increasing the representation of women in the Defence sector.
+
+7. The FETs are a critical component of the United Nations' peacekeeping efforts, particularly in the context of UNMISS and MONUSCO. The FETs play a vital role in building trust and rapport with local women and communities, facilitating effective peacebuilding and conflict resolution.
+
+8. The Indian Army's initiatives to empower and support women in the Defence sector, including the provision of equal opportunities and challenging appointments, are also relevant to the context of FETs. These initiatives aim to promote gender equality and increase the representation of women in the Defence sector.
+
+9. The key initiatives and accomplishments aimed at empowering and supporting women in the Defence sector, including the establishment of the Military Gender Advocate of the Year Award, are also relevant to the context of FETs. These initiatives recognize and reward women who have made significant contributions to peacebuilding and conflict resolution efforts.
+
+10. The deployment of FETs with Indian Army contingents in UNMISS and MONUSCO, as well as the Indian Army's initiatives to empower and support women in the Defence sector, demonstrate a commitment to promoting gender equality and increasing the representation of women in the Defence sector.
+
+11. The FETs are a critical component of the United Nations' peacekeeping efforts, particularly in the context of UNMISS and MONUSCO. The FETs play a vital role in building trust and rapport with local women and communities, facilitating effective peacebuilding and conflict resolution.
+
+12. The Indian Army's initiatives to empower and support women in the Defence sector, including the provision of equal opportunities and challenging appointments, are also relevant to the context of FETs. These initiatives aim to promote gender equality and increase the representation of women in the Defence sector.
+
+13. The key initiatives and accomplishments aimed at empowering and supporting women in the Defence sector, including the establishment of the Military Gender Advocate of the Year Award, are also relevant to the context of FETs. These initiatives recognize and reward women who have made significant contributions to peacebuilding and conflict resolution efforts.
+
+14. The deployment of FETs with Indian Army contingents in UNMISS and MONUSCO, as well as the Indian Army's initiatives to empower and support women in the Defence sector, demonstrate a commitment to promoting gender equality and increasing the representation of women in the Defence sector.
+
+15. The FETs are a critical component of the United Nations' peacekeeping efforts, particularly in the context of UNMISS and MONUSCO. The FETs play a vital role in building trust and rapport with local women and communities, facilitating effective peacebuilding and conflict resolution.
+
+16. The Indian Army's initiatives to empower and support women in the Defence sector, including the provision of equal opportunities and challenging appointments, are also relevant to the context of FETs. These initiatives aim to promote gender equality and increase the representation of women in the Defence sector.
+
+17. The key initiatives and accomplishments aimed at empowering and supporting women in the Defence sector, including the establishment of the Military Gender Advocate of the Year Award, are also relevant to the context of FETs. These initiatives recognize and reward women who have made significant contributions to peacebuilding and conflict resolution efforts.
+
+18. The deployment of FETs with Indian Army contingents in UNMISS and MONUSCO, as well as the Indian Army's initiatives to empower and support women in the Defence sector, demonstrate a commitment to promoting gender equality and increasing the representation of women in the Defence sector.
+
+19. The FETs are a critical component of the United Nations' peacekeeping efforts, particularly in the context of UNMISS and MONUSCO. The FETs play a vital role in building trust and rapport with local women and communities, facilitating effective peacebuilding and conflict resolution.
+
+20. The Indian Army's initiatives to empower and support women in the Defence sector, including the provision of equal opportunities and challenging appointments, are also relevant to the context of FETs. These initiatives aim to promote gender equality and increase the representation of women in the Defence sector."
+ACR095,GCS,ambiguous,Defence Quality Assurance,Green Channel Scheme,Green Channel Scheme,Expanded Defence Acronym GCS,Expanded Defence Acronym GCS,False,False,False,False,False,False,incorrect,6.374,"MoD_Annual_Report_2024_25.pdf (p.122, sim=0.5613) | MoD_Annual_Report_2024_25_cleaned.txt (p.122, sim=0.5406) | MoD_Annual_Report_2024_25.pdf (p.124, sim=0.5357)","**Expanded Defence Acronym GCS**
+
+Based on the provided context, the expanded defence acronym GCS can be broken down as follows:
+
+G - Government
+C - Certification
+S - Self-certification
+
+This expanded acronym highlights the key aspects of the GCS policy, which focuses on:
+
+1. Government involvement: The GCS policy is a government initiative aimed at accelerating deliveries from proven domestic defence suppliers.
+2. Certification: The policy involves self-certification, where accredited firms qualify for the GCS status.
+3. Self-certification: The process of self-certification involves firms demonstrating their ability to meet specific quality standards and requirements.
+
+In the context of the provided documents, the GCS policy is mentioned as a means to accelerate deliveries from domestic defence suppliers, which is a key aspect of the Ministry of Defence's (MoD) quality assurance reforms. The policy aims to provide a streamlined process for accredited firms to qualify for the GCS status, thereby facilitating the delivery of defence products and services."
+ACR096,GCS,ambiguous,Defence Research and Development,Ground Control Station,Ground Control Station,"The Defence Acronym GCS stands for Ground Control System. Based on the provided context, it appears that the GCS is a system used for controlling and monitoring the unmanned aerial vehicle (UAV) during its maiden flight test. The GCS is responsible for validating airframe telemetry, engine ground runs, and data links from the mobile GCS, which is likely a ground control station or a ground station used for controlling and monitoring the UAV","Ground Control System. Based on the provided context, it appears that the GCS is a system used for controlling and monitoring the unmanned aerial vehicle (UAV) during its maiden flight test. The GCS is responsible for validating airframe telemetry, engine ground runs, and data links from the mobile GCS, which is likely a ground control station or a ground station used for controlling and monitoring the UAV",False,False,False,True,False,False,incorrect,11.145,"MoD_Annual_Report_2024_25.pdf (p.235, sim=0.5183) | MoD_Annual_Report_2024_25_cleaned.txt (p.235, sim=0.5177) | MoD_Annual_Report_2024_25_cleaned.txt (p.7, sim=0.5156)","**1. Direct Answer**
+
+The Defence Acronym GCS stands for Ground Control System. Based on the provided context, it appears that the GCS is a system used for controlling and monitoring the unmanned aerial vehicle (UAV) during its maiden flight test. The GCS is responsible for validating airframe telemetry, engine ground runs, and data links from the mobile GCS, which is likely a ground control station or a ground station used for controlling and monitoring the UAV.
+
+**2. Detailed Explanation**
+
+The GCS is a critical component of the unmanned aerial vehicle's (UAV) flight test process. It is responsible for collecting and transmitting data from the UAV, including telemetry data, engine performance data, and data links. The GCS is typically a ground-based system that is connected to the UAV via a data link, allowing for real-time monitoring and control of the vehicle's systems.
+
+In the context of the provided document, it appears that the GCS was validated before the maiden flight test of the UAV. The validation process involved testing the airframe telemetry, engine ground runs, and data links from the mobile GCS. This ensures that the GCS is functioning correctly and can provide accurate and reliable data to support the flight test.
+
+**3. Important Points**
+
+* The GCS is a critical component of the UAV's flight test process.
+* It is responsible for collecting and transmitting data from the UAV.
+* The GCS is typically a ground-based system connected to the UAV via a data link.
+* Validation of the GCS is performed before the maiden flight test of the UAV.
+* The GCS is used to support the flight test process and ensure the safe operation of the UAV.
+
+**4. Sources**
+
+* Document 1: MoD_Annual_Report_2024_25.pdf, Page 235
+* Document 2: MoD_Annual_Report_2024_25_cleaned.txt, Page 235
+* Document 3: MoD_Annual_Report_2024_25_cleaned.txt, Page 7"
+ACR097,LC,ambiguous,Defence Finance,Letter of Credit,Letter of Credit,"Based on the provided context, the Defence Acronym LC stands for:","Based on the provided context, the Defence Acronym LC stands for:",False,False,False,True,False,False,incorrect,9.294,"DAP_2020_cleaned.txt (p.438, sim=0.5242) | DAP_2020.pdf.pdf (p.438, sim=0.5242) | DAP_2020.pdf.pdf (p.280, sim=0.5202)","Based on the provided context, the Defence Acronym LC stands for:
+
+L - Letter of Credit
+C - Contract
+D - Documentary Credits
+U - Uniform Customs and Practices
+P - Payment
+R - Risk
+A - Assurance
+N - Negotiation
+
+The expanded Defence Acronym LC can be broken down as follows:
+
+1. L - Letter of Credit: A document issued by a bank to a buyer, stating that the goods are delivered and the payment is due upon presentation of specific documents.
+2. C - Contract: The agreement between the buyer and the supplier, outlining the terms and conditions of the sale.
+3. D - Documentary Credits: A type of payment instrument that allows the buyer to settle payment against shipping and inspection documents.
+4. U - Uniform Customs and Practices: A set of rules and guidelines that govern the use of Documentary Credits, as established by the International Chamber of Commerce.
+5. P - Payment: The process of settling payment to the supplier against the delivery of goods.
+6. R - Risk: The risk associated with the payment, which is borne by the supplier.
+7. A - Assurance: The assurance provided by the supplier to the buyer that the goods are delivered and the payment is due.
+8. N - Negotiation: The process of agreeing on the terms and conditions of the payment, which is subject to the approval of the buyer.
+
+In the context of international defence capital procurement contracts, the payment to foreign suppliers against shipping and inspection documents may be settled via an irrevocable Documentary Letter of Credit (LC). This means that the payment is made against the delivery of goods and the presentation of specific documents, and is not subject to any conditions or amendments."
+ACR098,LC,ambiguous,Indian Army Operations & Borders,Line of Control,Line of Control,"The Line of Control (LC) is the border region between India and Pakistan, particularly in the disputed territory of Jammu and Kashmir","The Line of Control (LC) is the border region between India and Pakistan, particularly in the disputed territory of Jammu and Kashmir",False,False,False,True,False,False,incorrect,8.517,"MoD_Annual_Report_2024_25.pdf (p.133, sim=0.5721) | MoD_Annual_Report_2024_25_cleaned.txt (p.133, sim=0.5594) | MoD_Annual_Report_2024_25.pdf (p.133, sim=0.4775)","Based on the provided context, the Line of Control (LC) refers to the border region between India and Pakistan, particularly in the disputed territory of Jammu and Kashmir.
+
+1. Direct Answer:
+The Line of Control (LC) is the border region between India and Pakistan, particularly in the disputed territory of Jammu and Kashmir.
+
+2. Detailed Explanation:
+The Line of Control (LC) is a demilitarized zone (DMZ) that separates the Indian-administered region of Jammu and Kashmir from the Pakistan-administered region of Azad Kashmir and Gilgit-Baltistan. The LC is a sensitive area, and its status is a point of contention between India and Pakistan.
+
+3. Important Points:
+- The LC is a demilitarized zone (DMZ) that separates the Indian-administered region of Jammu and Kashmir from the Pakistan-administered region of Azad Kashmir and Gilgit-Baltistan.
+- The LC is a sensitive area, and its status is a point of contention between India and Pakistan.
+- The LC is a border region that requires vigilance and surveillance to prevent cross-border infiltration attempts.
+
+4. Sources:
+Document 1: MoD_Annual_Report_2024_25.pdf, Page 133
+Document 2: MoD_Annual_Report_2024_25_cleaned.txt, Page 133
+Document 3: MoD_Annual_Report_2024_25.pdf, Page 133"
+ACR099,NDA,ambiguous,Defence Procurement,Non-Disclosure Agreement,Non-Disclosure Agreement | Non Disclosure Agreement,Expanded Defence Acronym NDA,Expanded Defence Acronym NDA,False,False,False,True,False,False,incorrect,10.027,"DAP_2020_cleaned.txt (p.16, sim=0.5181) | DAP_2020.pdf.pdf (p.16, sim=0.5181) | DAP_2020_cleaned.txt (p.16, sim=0.49)","**Expanded Defence Acronym NDA**
+
+NDA stands for Non-Disclosure Agreement, which is a legally binding contract between two parties, typically a government agency and a private company, where the disclosing party agrees to keep confidential sensitive information shared with them.
+
+In the context of the provided Defence documents, NDA refers to a specific type of agreement that is used to protect sensitive information shared between parties. The agreement typically includes provisions for the confidentiality of the information, the scope of the agreement, and the penalties for breaching the agreement.
+
+The key components of an NDA include:
+
+1. **Confidentiality**: The agreement ensures that the disclosing party keeps the information confidential and does not disclose it to any third party without the consent of the other party.
+2. **Scope of the agreement**: The agreement defines the scope of the information that is covered by the agreement, including the types of information that are confidential and the parties involved.
+3. **Term of the agreement**: The agreement specifies the duration of the agreement, which can range from a few months to several years.
+4. **Penalties for breach**: The agreement includes provisions for penalties for breaching the agreement, such as fines or other sanctions.
+
+In the context of the provided Defence documents, the NDA is used to protect sensitive information shared between the government agency and the private company, including:
+
+* Proprietary lease terms
+* Technical build drawings
+* Commercial pricing details
+
+The NDA is executed after the government agency has shared the information with the private company, and the company has agreed to keep the information confidential. The agreement is typically signed by both parties, and it is enforced through legal means if the other party breaches the agreement.
+
+**Sources:**
+
+* DAP_2020_cleaned.txt, Page 16
+* DAP_2020.pdf.pdf, Page 16
+* DAP_2020_cleaned.txt, Page 16"
+ACR100,NDA,ambiguous,Military Training,National Defence Academy,National Defence Academy,,,False,False,False,True,False,False,incorrect,7.481,"MoD_Annual_Report_2024_25_cleaned.txt (p.77, sim=0.6414) | MoD_Annual_Report_2024_25.pdf (p.77, sim=0.6362) | MoD_Annual_Report_2024_25.pdf (p.274, sim=0.6245)","**Important Points**
+
+1. The National Defence Academy (NDA) is a premier training institution of the Ministry of Defence.
+2. The NDA provides joint undergraduate military education and physical training for future Army, Navy, and Air Force officers.
+3. The academy also includes women cadets, with the first batch commencing training in June 2022.
+4. The NDA has increased the number of vacancies for women naval cadets from three to six.
+5. Women cadets are now eligible to join through the '10+2 B-Tech' entry scheme at the NDA.
+6. The first batch of women cadets commenced training at the NDA in January 2024.
+7. Women induction into the NDA has commenced from the June 2024 batch.
+
+**Sources**
+
+Document 1: MoD_Annual_Report_2024_25_cleaned.txt, Page 77
+Document 2: MoD_Annual_Report_2024_25.pdf, Page 77
+Document 3: MoD_Annual_Report_2024_25.pdf, Page 274"

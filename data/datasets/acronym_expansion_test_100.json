@@ -1,0 +1,1553 @@
+[
+  {
+    "id": "ACR001",
+    "acronym": "MoD",
+    "context": "Capital acquisition proposals across the Indian Armed Forces are vetted and approved at the apex policy level by the MoD.",
+    "expected_expansion": "Ministry of Defence",
+    "acceptable_answers": [
+      "Ministry of Defence"
+    ],
+    "category": "unambiguous",
+    "domain": "Indian Ministry of Defence",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 12 (Chapter I, Para 2)",
+    "notes": "Apex Central Government ministry responsible for national defence and armed forces administration."
+  },
+  {
+    "id": "ACR002",
+    "acronym": "DoD",
+    "context": "Administrative policy, parliament matters, and border roads coordination fall under the Secretary-headed DoD within South Block.",
+    "expected_expansion": "Department of Defence",
+    "acceptable_answers": [
+      "Department of Defence"
+    ],
+    "category": "unambiguous",
+    "domain": "Indian Ministry of Defence",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 6 (Organisational Setup)",
+    "notes": "Core department inside the Ministry of Defence handling defence policy and coordination."
+  },
+  {
+    "id": "ACR003",
+    "acronym": "DDP",
+    "context": "Monitoring DPSUs, industrial corridors, and domestic manufacturing indigenisation drives is the primary mandate of the DDP.",
+    "expected_expansion": "Department of Defence Production",
+    "acceptable_answers": [
+      "Department of Defence Production"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Production",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 109 (Department of Defence Production)",
+    "notes": "Ministry department overseeing indigenous defence production, DPSUs, and exports."
+  },
+  {
+    "id": "ACR004",
+    "acronym": "DMA",
+    "context": "Created to foster jointness in training, staffing, and postings among the three Services, the DMA is headed by the Chief of Defence Staff.",
+    "expected_expansion": "Department of Military Affairs",
+    "acceptable_answers": [
+      "Department of Military Affairs"
+    ],
+    "category": "unambiguous",
+    "domain": "Indian Ministry of Defence",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 7 (Department of Military Affairs)",
+    "notes": "Department responsible for armed forces integration and tri-service military affairs."
+  },
+  {
+    "id": "ACR005",
+    "acronym": "DESW",
+    "context": "Pension disbursement via SPARSH, healthcare through ECHS, and veteran resettlement schemes are administered by DESW.",
+    "expected_expansion": "Department of Ex-Servicemen Welfare",
+    "acceptable_answers": [
+      "Department of Ex-Servicemen Welfare",
+      "Department of Ex Servicemen Welfare"
+    ],
+    "category": "unambiguous",
+    "domain": "Armed Forces Welfare",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 8 (Organisational Chart)",
+    "notes": "Ministry department dedicated to veteran welfare, healthcare, and pensions."
+  },
+  {
+    "id": "ACR006",
+    "acronym": "DDR&D",
+    "context": "Chaired by the scientific adviser overseeing national defence laboratories and technology clusters, DDR&D directs strategic research.",
+    "expected_expansion": "Department of Defence Research and Development",
+    "acceptable_answers": [
+      "Department of Defence Research and Development",
+      "Department of Defence Research & Development"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Research and Development",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 7 (Department of Defence R&D)",
+    "notes": "Department directing indigenous defence science and laboratory networks."
+  },
+  {
+    "id": "ACR007",
+    "acronym": "SHQ",
+    "context": "Each military branch prepares qualitative requirements and initiates acquisition cases through its respective SHQ.",
+    "expected_expansion": "Service Headquarters",
+    "acceptable_answers": [
+      "Service Headquarters",
+      "Service Head Quarters"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 12 (Chapter I, Para 1)",
+    "notes": "Refers collectively to the headquarters of the Army, Navy, Air Force, or Coast Guard in acquisition workflow."
+  },
+  {
+    "id": "ACR008",
+    "acronym": "CDS",
+    "context": "Acting as Permanent Chairman of the Chiefs of Staff Committee, the CDS led high-level bilateral defence talks on tri-service integration.",
+    "expected_expansion": "Chief of Defence Staff",
+    "acceptable_answers": [
+      "Chief of Defence Staff"
+    ],
+    "category": "unambiguous",
+    "domain": "Armed Forces Administration",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 90-91 (International Defence Cooperation)",
+    "notes": "Senior-most uniformed military adviser and Secretary of the Department of Military Affairs."
+  },
+  {
+    "id": "ACR009",
+    "acronym": "COAS",
+    "context": "During an operational readiness review in Manipur, the COAS interacted with infantry formations and inspected border security arrangements.",
+    "expected_expansion": "Chief of the Army Staff",
+    "acceptable_answers": [
+      "Chief of the Army Staff",
+      "Chief of Army Staff"
+    ],
+    "category": "unambiguous",
+    "domain": "Indian Army Administration",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 134 (Indian Army Review)",
+    "notes": "Professional head of the Indian Army."
+  },
+  {
+    "id": "ACR010",
+    "acronym": "CNS",
+    "context": "To strengthen maritime cooperation in the Bay of Bengal, the CNS conducted an official naval visit to Bangladesh in June 2024.",
+    "expected_expansion": "Chief of the Naval Staff",
+    "acceptable_answers": [
+      "Chief of the Naval Staff",
+      "Chief of the Navy Staff",
+      "Chief of Navy Staff"
+    ],
+    "category": "unambiguous",
+    "domain": "Indian Navy Administration",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 92 & Page 94 (International Cooperation)",
+    "notes": "MoD 2024-25 uses both 'Chief of the Navy Staff' and 'Chief of the Naval Staff'."
+  },
+  {
+    "id": "ACR011",
+    "acronym": "CAS",
+    "context": "Heading an aviation delegation to Germany in May 2024, the CAS discussed multinational air exercises and aerospace sustenance.",
+    "expected_expansion": "Chief of Air Staff",
+    "acceptable_answers": [
+      "Chief of Air Staff",
+      "Chief of the Air Staff"
+    ],
+    "category": "unambiguous",
+    "domain": "Indian Air Force Administration",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 93 (Air Force Bilateral Visits)",
+    "notes": "Professional head of the Indian Air Force."
+  },
+  {
+    "id": "ACR012",
+    "acronym": "ICG",
+    "context": "Tasked with safeguarding India's maritime zones, marine pollution response, and coastal search missions, the ICG operates interceptor boats and OPVs.",
+    "expected_expansion": "Indian Coast Guard",
+    "acceptable_answers": [
+      "Indian Coast Guard"
+    ],
+    "category": "unambiguous",
+    "domain": "Indian Navy & Maritime Security",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 39 (Indian Coast Guard)",
+    "notes": "Armed force safeguarding India's maritime interests and Exclusive Economic Zone."
+  },
+  {
+    "id": "ACR013",
+    "acronym": "BRO",
+    "context": "Constructing high-altitude strategic highways, bridges, and border tunnels across rugged mountain terrain is carried out by the BRO.",
+    "expected_expansion": "Border Roads Organisation",
+    "acceptable_answers": [
+      "Border Roads Organisation",
+      "Border Roads Organization"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Infrastructure",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 31 (Border Roads Organisation)",
+    "notes": "Road construction executive force under MoD."
+  },
+  {
+    "id": "ACR014",
+    "acronym": "NCC",
+    "context": "Established by a 1948 Act of Parliament, the NCC organises annual training camps and youth exchange programmes for school and college cadets.",
+    "expected_expansion": "National Cadet Corps",
+    "acceptable_answers": [
+      "National Cadet Corps"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Youth & Training",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 21 (National Cadet Corps)",
+    "notes": "Tri-service uniformed youth training organisation."
+  },
+  {
+    "id": "ACR015",
+    "acronym": "CGDA",
+    "context": "Overseeing the Defence Accounts Department and modernising pension and pay disbursements through digital systems is the responsibility of the CGDA.",
+    "expected_expansion": "Controller General of Defence Accounts",
+    "acceptable_answers": [
+      "Controller General of Defence Accounts"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Finance",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 86 (Finance and Accounts)",
+    "notes": "Head of the Defence Accounts Department."
+  },
+  {
+    "id": "ACR016",
+    "acronym": "DSSC",
+    "context": "Mid-career officers from all three Services and friendly foreign nations attend joint command and staff training courses at DSSC Wellington.",
+    "expected_expansion": "Defence Services Staff College",
+    "acceptable_answers": [
+      "Defence Services Staff College"
+    ],
+    "category": "unambiguous",
+    "domain": "Military Training",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 83 (Inter-Service Training Institutions)",
+    "notes": "Premier tri-service command and staff college."
+  },
+  {
+    "id": "ACR017",
+    "acronym": "CDM",
+    "context": "Senior officers seeking higher defence management and resource-planning education attend specialised courses at CDM Secunderabad.",
+    "expected_expansion": "College of Defence Management",
+    "acceptable_answers": [
+      "College of Defence Management"
+    ],
+    "category": "unambiguous",
+    "domain": "Military Training",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 83 (Training Establishments)",
+    "notes": "Tri-service management training institution."
+  },
+  {
+    "id": "ACR018",
+    "acronym": "NDC",
+    "context": "Senior military commanders and civil servants study national security and grand strategy together during the annual course at the NDC.",
+    "expected_expansion": "National Defence College",
+    "acceptable_answers": [
+      "National Defence College"
+    ],
+    "category": "unambiguous",
+    "domain": "Military Training",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 77 (National Defence College)",
+    "notes": "Highest strategic studies institution under MoD."
+  },
+  {
+    "id": "ACR019",
+    "acronym": "AFT",
+    "context": "Set up to adjudicate disputes over service conditions, commissions, and court-martial appeals of Armed Forces personnel, the AFT operates regional benches.",
+    "expected_expansion": "Armed Forces Tribunal",
+    "acceptable_answers": [
+      "Armed Forces Tribunal"
+    ],
+    "category": "unambiguous",
+    "domain": "Armed Forces Administration",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 83 (Armed Forces Tribunal)",
+    "notes": "Statutory military tribunal established under the AFT Act 2007."
+  },
+  {
+    "id": "ACR020",
+    "acronym": "DGDE",
+    "context": "Management of defence land records, cantonment boards, and military estate administration falls under the jurisdiction of DGDE.",
+    "expected_expansion": "Directorate General Defence Estates",
+    "acceptable_answers": [
+      "Directorate General Defence Estates",
+      "Directorate General of Defence Estates"
+    ],
+    "category": "unambiguous",
+    "domain": "Indian Ministry of Defence",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 59 (Cantonment Boards & Estates)",
+    "notes": "Subordinate body managing cantonments and defence estates."
+  },
+  {
+    "id": "ACR021",
+    "acronym": "DAP",
+    "context": "Replacing the earlier DPP framework from October 2020, the DAP governs capital acquisition categories, trials, offsets, and Make procedures.",
+    "expected_expansion": "Defence Acquisition Procedure",
+    "acceptable_answers": [
+      "Defence Acquisition Procedure"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 12 (Chapter I, Para 3)",
+    "notes": "Core capital acquisition rulebook effective October 2020."
+  },
+  {
+    "id": "ACR022",
+    "acronym": "DAC",
+    "context": "Chaired by the Raksha Mantri, the DAC grants high-value AoN approvals and decides when foreign equipment imports qualify as an exception.",
+    "expected_expansion": "Defence Acquisition Council",
+    "acceptable_answers": [
+      "Defence Acquisition Council"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Press Information Bureau (PIB) - New Procurement Policy 2022 Press Release (PRID 1813159)",
+    "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1813159",
+    "source_page_or_section": "Page 1 (22 March 2022 Amendments)",
+    "notes": "Highest decision-making body in MoD for capital acquisition policies."
+  },
+  {
+    "id": "ACR023",
+    "acronym": "AoN",
+    "context": "Before an RFP can be issued for a major capital purchase, the requirement must receive formal AoN approval verifying cost and categorisation.",
+    "expected_expansion": "Acceptance of Necessity",
+    "acceptable_answers": [
+      "Acceptance of Necessity"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 15 (Chapter I, Para 15)",
+    "notes": "Key gate sanctioning operational need and acquisition category."
+  },
+  {
+    "id": "ACR024",
+    "acronym": "IDDM",
+    "context": "Occupying the highest priority tier in capital procurement, Buy Indian-IDDM mandates Indian ownership and at least 50 percent indigenous content.",
+    "expected_expansion": "Indigenously Designed, Developed and Manufactured",
+    "acceptable_answers": [
+      "Indigenously Designed, Developed and Manufactured",
+      "Indigenously Designed Developed and Manufactured",
+      "Indigenous Design, Development and Manufacture"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 13 (Chapter I, Para 8)",
+    "notes": "DAP p.13 prints 'Indigenously Designed Developed and Manufactured'; PIB PRID 1813159 prints 'Indigenous Design, Development and Manufacture'."
+  },
+  {
+    "id": "ACR025",
+    "acronym": "IC",
+    "context": "To meet domestic value-addition targets across Buy Indian and Make categories, vendors must submit an audited calculation of IC as a percentage of contract price.",
+    "expected_expansion": "Indigenous Content",
+    "acceptable_answers": [
+      "Indigenous Content"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 13 & Page 421 (Article 19)",
+    "notes": "Measures value of indigenous design, material, and manufacturing."
+  },
+  {
+    "id": "ACR026",
+    "acronym": "RFI",
+    "context": "Prior to drafting Service Qualitative Requirements, SHQs survey potential domestic and foreign suppliers by issuing a non-committal RFI.",
+    "expected_expansion": "Request For Information",
+    "acceptable_answers": [
+      "Request For Information",
+      "Request for Information"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 14 (Chapter I)",
+    "notes": "Pre-procurement market survey notice."
+  },
+  {
+    "id": "ACR027",
+    "acronym": "RFP",
+    "context": "Once AoN is accorded, the Acquisition Wing invites binding technical and commercial bids from shortlisted vendors through a formal RFP.",
+    "expected_expansion": "Request For Proposal",
+    "acceptable_answers": [
+      "Request For Proposal",
+      "Request for Proposal"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 14 & Page 33 (Chapter II)",
+    "notes": "Formal solicitation document for competitive bidding."
+  },
+  {
+    "id": "ACR028",
+    "acronym": "EoI",
+    "context": "For Make-I and Strategic Partnership programmes, preliminary vendor screening begins by inviting an EoI to assess technical and financial capability.",
+    "expected_expansion": "Expression of Interest",
+    "acceptable_answers": [
+      "Expression of Interest"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 346 & Page 368 (Chapter III)",
+    "notes": "Initial vendor shortlisting solicitation in Make/SP tracks."
+  },
+  {
+    "id": "ACR029",
+    "acronym": "TEC",
+    "context": "Technical bids received in response to an RFP are scrutinised for compliance against qualitative requirements by a duly constituted TEC.",
+    "expected_expansion": "Technical Evaluation Committee",
+    "acceptable_answers": [
+      "Technical Evaluation Committee"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 14 & Page 54 (Chapter II)",
+    "notes": "Committee evaluating technical offers prior to trials."
+  },
+  {
+    "id": "ACR030",
+    "acronym": "CNC",
+    "context": "After opening the commercial bids of trial-qualified vendors, the L1 bidder is identified and contract terms are finalised by the CNC.",
+    "expected_expansion": "Contract Negotiation Committee",
+    "acceptable_answers": [
+      "Contract Negotiation Committee",
+      "Contract Negotiations Committee"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 33 & Page 65 (Chapter II)",
+    "notes": "Committee determining L1 and conducting commercial negotiations."
+  },
+  {
+    "id": "ACR031",
+    "acronym": "TOEC",
+    "context": "Technical offset proposals accompanying foreign procurement bids are vetted alongside equipment offers by the TOEC.",
+    "expected_expansion": "Technical Offset Evaluation Committee",
+    "acceptable_answers": [
+      "Technical Offset Evaluation Committee"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 33 & Page 57 (Chapter II)",
+    "notes": "Committee examining technical offset discharge proposals."
+  },
+  {
+    "id": "ACR032",
+    "acronym": "CFA",
+    "context": "Before signing the final procurement contract negotiated by the CNC, financial sanction must be obtained from the designated CFA.",
+    "expected_expansion": "Competent Financial Authority",
+    "acceptable_answers": [
+      "Competent Financial Authority"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 33 & Page 351 (Chapter II)",
+    "notes": "Delegated authority empowered to approve expenditure."
+  },
+  {
+    "id": "ACR033",
+    "acronym": "SoC",
+    "context": "To seek categorisation and AoN approval, the initiating branch prepares a structured justification dossier known as an SoC.",
+    "expected_expansion": "Statement of Case",
+    "acceptable_answers": [
+      "Statement of Case"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 42 (Chapter II, Appendix B)",
+    "notes": "Standard justification dossier submitted for AoN consideration."
+  },
+  {
+    "id": "ACR034",
+    "acronym": "ICDP",
+    "context": "Long-term 10-year force modernisation across the Army, Navy, Air Force, and Coast Guard is charted through the rolling ICDP.",
+    "expected_expansion": "Integrated Capability Development Plan",
+    "acceptable_answers": [
+      "Integrated Capability Development Plan"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Policy and Planning",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 18 (Chapter I)",
+    "notes": "10-year integrated capability plan approved by DAC."
+  },
+  {
+    "id": "ACR035",
+    "acronym": "TPCR",
+    "context": "To alert domestic academia and defence startups about future system requirements over a 15-year horizon, MoD publishes the public TPCR.",
+    "expected_expansion": "Technology Perspective and Capability Roadmap",
+    "acceptable_answers": [
+      "Technology Perspective and Capability Roadmap"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Policy and Planning",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 18 (Chapter I)",
+    "notes": "Public roadmap guiding industry on future Armed Forces technologies."
+  },
+  {
+    "id": "ACR036",
+    "acronym": "DCAP",
+    "context": "Bridging the 10-year ICDP and yearly budgets, five-year procurement priorities are consolidated in the rolling DCAP.",
+    "expected_expansion": "Defence Capital Acquisition Plan",
+    "acceptable_answers": [
+      "Defence Capital Acquisition Plan"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Policy and Planning",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 18 (Chapter I)",
+    "notes": "Medium-term 5-year capital acquisition plan."
+  },
+  {
+    "id": "ACR037",
+    "acronym": "AAP",
+    "context": "Schemes cleared in the five-year capital plan that are slated for procurement processing during the current and next year are listed in the AAP.",
+    "expected_expansion": "Annual Acquisition Plan",
+    "acceptable_answers": [
+      "Annual Acquisition Plan"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 13 & Page 18 (Chapter I)",
+    "notes": "Two-year rolling slice of approved capital acquisition schemes."
+  },
+  {
+    "id": "ACR038",
+    "acronym": "OCPP",
+    "context": "Major refits, mid-life upgrades of ships, and infrastructure works outside regular capital equipment purchases are governed by OCPP.",
+    "expected_expansion": "Other Capital Procurement Procedure",
+    "acceptable_answers": [
+      "Other Capital Procurement Procedure"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 12 (Chapter I, Para 3)",
+    "notes": "Specialized capital procedure for refits and non-standard works."
+  },
+  {
+    "id": "ACR039",
+    "acronym": "SPM",
+    "context": "Designed to cultivate Tier-1 private-sector champions for fighter aircraft, helicopters, submarines, and armoured vehicles, DAP includes the SPM.",
+    "expected_expansion": "Strategic Partnership Model",
+    "acceptable_answers": [
+      "Strategic Partnership Model"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 12 & Page 504 (Chapter VII)",
+    "notes": "Framework engaging private Indian strategic partners with foreign OEMs."
+  },
+  {
+    "id": "ACR040",
+    "acronym": "FTP",
+    "context": "When urgent operational requirements leave insufficient time for normal acquisition timelines, Services invoke the expedited FTP.",
+    "expected_expansion": "Fast Track Procedure",
+    "acceptable_answers": [
+      "Fast Track Procedure"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 44 & Page 408 (Chapter V)",
+    "notes": "Time-compressed procurement channel for urgent operational needs."
+  },
+  {
+    "id": "ACR041",
+    "acronym": "IGA",
+    "context": "Direct defence acquisitions with a friendly foreign sovereign nation without competitive tendering may proceed under a bilateral IGA.",
+    "expected_expansion": "Inter-Government Agreement",
+    "acceptable_answers": [
+      "Inter-Government Agreement",
+      "Inter Government Agreement",
+      "Intergovernmental Agreement"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 15 & Page 412 (Chapter I & V)",
+    "notes": "Sovereign government-to-government defence purchase arrangement."
+  },
+  {
+    "id": "ACR042",
+    "acronym": "G2G",
+    "context": "High-value strategic platforms sourced directly from a partner nation's government rather than private tenders follow the G2G procurement route.",
+    "expected_expansion": "Government to Government",
+    "acceptable_answers": [
+      "Government to Government",
+      "Government-to-Government"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 15 (Chapter I, Para 16)",
+    "notes": "Direct sovereign acquisition route."
+  },
+  {
+    "id": "ACR043",
+    "acronym": "SQRs",
+    "context": "Essential performance, operational, and maintainability benchmarks for equipment needed by the Armed Forces are laid down in the SQRs.",
+    "expected_expansion": "Services Qualitative Requirements",
+    "acceptable_answers": [
+      "Services Qualitative Requirements",
+      "Service Qualitative Requirements",
+      "Staff Qualitative Requirements"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 33 & Page 520",
+    "notes": "DAP 2020 uses both 'Services Qualitative Requirements' and 'Staff Qualitative Requirements'."
+  },
+  {
+    "id": "ACR044",
+    "acronym": "PSQRs",
+    "context": "During initial Make-I and Design & Development feasibility studies, technical teams formulate provisional benchmarks known as PSQRs.",
+    "expected_expansion": "Preliminary Services Qualitative Requirements",
+    "acceptable_answers": [
+      "Preliminary Services Qualitative Requirements",
+      "Preliminary Service Qualitative Requirements",
+      "Preliminary Staff Qualitative Requirements"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 46 & Page 341 (Chapter III)",
+    "notes": "Provisional baseline specifications before prototype trials."
+  },
+  {
+    "id": "ACR045",
+    "acronym": "GSQR",
+    "context": "Technical specifications for next-generation Army artillery and ground combat systems are formally issued in a GSQR.",
+    "expected_expansion": "General Staff Qualitative Requirement",
+    "acceptable_answers": [
+      "General Staff Qualitative Requirement",
+      "General Staff Qualitative Requirements"
+    ],
+    "category": "unambiguous",
+    "domain": "Indian Army Administration",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 235 (DRDO Land Systems)",
+    "notes": "Army-specific technical requirement specification."
+  },
+  {
+    "id": "ACR046",
+    "acronym": "NSQR",
+    "context": "Underwater ordnance and naval sensor systems developed for surface ships and submarines are validated against an NSQR.",
+    "expected_expansion": "Naval Staff Qualitative Requirement",
+    "acceptable_answers": [
+      "Naval Staff Qualitative Requirement",
+      "Naval Staff Qualitative Requirements"
+    ],
+    "category": "unambiguous",
+    "domain": "Indian Navy Administration",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 238 & Page 251 (Naval R&D)",
+    "notes": "Indian Navy technical requirement specification."
+  },
+  {
+    "id": "ACR047",
+    "acronym": "JSQR",
+    "context": "Equipment common to the Army, Navy, and Air Force uses harmonised tri-service technical specifications drafted as a JSQR.",
+    "expected_expansion": "Joint Staff Qualitative Requirement",
+    "acceptable_answers": [
+      "Joint Staff Qualitative Requirement",
+      "Joint Staff Qualitative Requirements",
+      "Joint Service Quality Requirements"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 229 (DRDO) & DAP 2020 Page 523",
+    "notes": "Common technical specification across multiple Services."
+  },
+  {
+    "id": "ACR048",
+    "acronym": "CST",
+    "context": "Upon opening commercial quotes, the CNC ranks compliant bidders after credit adjustments for enhanced parameters using a tabular CST.",
+    "expected_expansion": "Comparative Statement of Tenders",
+    "acceptable_answers": [
+      "Comparative Statement of Tenders"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 49 & Page 539 (Chapter II)",
+    "notes": "Side-by-side price comparison sheet for determining L1 bidder."
+  },
+  {
+    "id": "ACR049",
+    "acronym": "QCBS",
+    "context": "When evaluating software or IT consultancy contracts based on both technical merit and commercial bid scores, DAP permits the QCBS method.",
+    "expected_expansion": "Quality and Cost Based Selection",
+    "acceptable_answers": [
+      "Quality and Cost Based Selection",
+      "Quality and Cost-Based Selection"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 559 & Page 576 (Chapter VIII)",
+    "notes": "Weighted technical-plus-financial evaluation method for ICT/consultancy acquisitions."
+  },
+  {
+    "id": "ACR050",
+    "acronym": "GFR",
+    "context": "Public procurement accounting rules, financial propriety norms, and capital expenditure procedures in MoD follow the Central Government's GFR.",
+    "expected_expansion": "General Financial Rules",
+    "acceptable_answers": [
+      "General Financial Rules"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Finance",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 48 & Page 618",
+    "notes": "Government of India financial and public procurement rules."
+  },
+  {
+    "id": "ACR051",
+    "acronym": "IPBG",
+    "context": "To reduce financial compliance costs for domestic industry under the March 2022 procurement reforms, the DAC dispensed with submitting an IPBG.",
+    "expected_expansion": "Integrity Pact Bank Guarantee",
+    "acceptable_answers": [
+      "Integrity Pact Bank Guarantee"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Press Information Bureau (PIB) - New Procurement Policy 2022 Press Release (PRID 1813159)",
+    "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1813159",
+    "source_page_or_section": "Page 1 (22 March 2022 Amendments)",
+    "notes": "Security guarantee previously mandated alongside Pre-Contract Integrity Pact."
+  },
+  {
+    "id": "ACR052",
+    "acronym": "PWBG",
+    "context": "Replacing separate performance and warranty securities after contract signature, vendors furnish a consolidated PWBG valid through warranty.",
+    "expected_expansion": "Performance cum Warranty Bank Guarantee",
+    "acceptable_answers": [
+      "Performance cum Warranty Bank Guarantee",
+      "Performance-cum-Warranty Bank Guarantee"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 27 & PIB PRID 1813159 Page 1",
+    "notes": "Consolidated post-contract performance and warranty financial security."
+  },
+  {
+    "id": "ACR053",
+    "acronym": "APBG",
+    "context": "Before releasing a 15 percent stage-payment advance on contract signing, the buyer requires the vendor to submit an equivalent APBG.",
+    "expected_expansion": "Advance Payment Bank Guarantee",
+    "acceptable_answers": [
+      "Advance Payment Bank Guarantee"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Finance",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 272 & Page 276 (Schedule I)",
+    "notes": "Bank security backing milestone advance disbursements."
+  },
+  {
+    "id": "ACR054",
+    "acronym": "PBG",
+    "context": "For multi-year maintenance and support packages extending beyond the standard warranty period, contractors provide an additional PBG.",
+    "expected_expansion": "Performance Bank Guarantee",
+    "acceptable_answers": [
+      "Performance Bank Guarantee"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 272-273 (Schedule I)",
+    "notes": "Financial guarantee ensuring post-delivery contractual performance."
+  },
+  {
+    "id": "ACR055",
+    "acronym": "PCIP",
+    "context": "To uphold ethical bidding and prevent corrupt inducements in major procurement contracts, all shortlisted bidders execute a binding PCIP.",
+    "expected_expansion": "Pre-Contract Integrity Pact",
+    "acceptable_answers": [
+      "Pre-Contract Integrity Pact",
+      "Pre Contract Integrity Pact"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 71 & Page 171 (Chapter II)",
+    "notes": "Integrity covenant monitored by Independent External Monitors."
+  },
+  {
+    "id": "ACR056",
+    "acronym": "ATP",
+    "context": "Quality Assurance instructions attached to an RFP specify technical parameters and checks to be executed under the agreed ATP.",
+    "expected_expansion": "Acceptance Test Procedure",
+    "acceptable_answers": [
+      "Acceptance Test Procedure"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Quality Assurance",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 50 & Page 68 (Chapter II)",
+    "notes": "Technical verification test schedule for delivered equipment."
+  },
+  {
+    "id": "ACR057",
+    "acronym": "JRI",
+    "context": "Once consigned stores arrive at the buyer's depot, physical quantity and condition verification takes place during a JRI.",
+    "expected_expansion": "Joint Receipt Inspection",
+    "acceptable_answers": [
+      "Joint Receipt Inspection"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Quality Assurance",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 50 & Page 448 (Chapter II & VI)",
+    "notes": "Post-delivery inspection attended by buyer and seller representatives."
+  },
+  {
+    "id": "ACR058",
+    "acronym": "CRV",
+    "context": "Balance delivery payment upon arrival at the consignee unit is triggered by issuance of a JRI certificate and formal CRV.",
+    "expected_expansion": "Certified Receipt Voucher",
+    "acceptable_answers": [
+      "Certified Receipt Voucher"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Finance",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 275 & Page 434",
+    "notes": "Official accounting voucher confirming receipt of stores."
+  },
+  {
+    "id": "ACR059",
+    "acronym": "PDI",
+    "context": "Prior to shipment from the manufacturer's plant, buyer quality representatives conduct specified functional checks during a PDI.",
+    "expected_expansion": "Pre-Dispatch Inspection",
+    "acceptable_answers": [
+      "Pre-Dispatch Inspection",
+      "Pre Dispatch Inspection",
+      "Pre-Despatch Inspection",
+      "Pre Despatch Inspection"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Quality Assurance",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 50 & Page 442 (Chapter VI)",
+    "notes": "DAP uses both 'Pre Dispatch Inspection' and 'Pre-Despatch Inspection'."
+  },
+  {
+    "id": "ACR060",
+    "acronym": "MET",
+    "context": "Alongside user field trials, technical agencies evaluate ease of repair, sparing, and modular accessibility through formal MET.",
+    "expected_expansion": "Maintainability Evaluation Trials",
+    "acceptable_answers": [
+      "Maintainability Evaluation Trials",
+      "Maintainability Evaluation Trial"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Quality Assurance",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 58 & Page 202",
+    "notes": "Trials assessing equipment maintainability and serviceability."
+  },
+  {
+    "id": "ACR061",
+    "acronym": "MRLS",
+    "context": "To sustain equipment for an initial operational period after induction, bidders submit a priced technical spares catalogue called the MRLS.",
+    "expected_expansion": "Manufacturer's Recommended List of Spares",
+    "acceptable_answers": [
+      "Manufacturer's Recommended List of Spares",
+      "Manufacturers Recommended List of Spares"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Logistics",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 148 (Chapter II, Appendix E)",
+    "notes": "Itemised spares schedule provided with technical proposals."
+  },
+  {
+    "id": "ACR062",
+    "acronym": "OEM",
+    "context": "Under Buy and Make categories, an Indian Prime Production Agency partners with a foreign OEM for licensed assembly and phased indigenisation.",
+    "expected_expansion": "Original Equipment Manufacturer",
+    "acceptable_answers": [
+      "Original Equipment Manufacturer"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 14 & Page 506",
+    "notes": "Primary designer/manufacturer of a defence system."
+  },
+  {
+    "id": "ACR063",
+    "acronym": "IOP",
+    "context": "To discharge offset obligations in Buy Global acquisitions, foreign suppliers collaborate with eligible domestic enterprises known as an IOP.",
+    "expected_expansion": "Indian Offset Partner",
+    "acceptable_answers": [
+      "Indian Offset Partner"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 123 & Page 125 (Chapter II)",
+    "notes": "Domestic industrial partner receiving offset business."
+  },
+  {
+    "id": "ACR064",
+    "acronym": "DOMW",
+    "context": "Administration, compliance monitoring, and quarterly credit auditing of defence offset contracts are handled by MoD's DOMW.",
+    "expected_expansion": "Defence Offset Management Wing",
+    "acceptable_answers": [
+      "Defence Offset Management Wing",
+      "Defence Offsets Management Wing"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 54 & Page 124 (Chapter II)",
+    "notes": "Nodal wing under DDP administering defence offsets."
+  },
+  {
+    "id": "ACR065",
+    "acronym": "ToT",
+    "context": "To achieve autonomous domestic overhaul and manufacturing of critical subsystems, contracts mandate structured ToT from the foreign collaborator.",
+    "expected_expansion": "Transfer of Technology",
+    "acceptable_answers": [
+      "Transfer of Technology"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Production",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 14 & Page 35",
+    "notes": "Transfer of manufacturing know-how, drawings, and technical documentation."
+  },
+  {
+    "id": "ACR066",
+    "acronym": "BFE",
+    "context": "Items such as indigenous radios or cryptographic modules supplied directly by the buyer for integration by a shipyard are classified as BFE.",
+    "expected_expansion": "Buyer Furnished Equipment",
+    "acceptable_answers": [
+      "Buyer Furnished Equipment"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 65 & Page 630",
+    "notes": "Equipment supplied by MoD/SHQ directly to the prime contractor."
+  },
+  {
+    "id": "ACR067",
+    "acronym": "BNE",
+    "context": "Subsystems that the vendor is required to procure from a specific agency designated in the RFP are termed BNE.",
+    "expected_expansion": "Buyer Nominated Equipment",
+    "acceptable_answers": [
+      "Buyer Nominated Equipment"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 67 & Page 528",
+    "notes": "Subsystems sourced from buyer-specified vendors."
+  },
+  {
+    "id": "ACR068",
+    "acronym": "PBL",
+    "context": "Rather than merely paying per spare part, contracts guaranteeing fleet availability and turn-around targets employ PBL.",
+    "expected_expansion": "Performance-Based Logistics",
+    "acceptable_answers": [
+      "Performance-Based Logistics",
+      "Performance Based Logistics"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Logistics",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 53 & Page 531",
+    "notes": "Outcome-oriented sustainment contract tying payments to readiness metrics."
+  },
+  {
+    "id": "ACR069",
+    "acronym": "LCSC",
+    "context": "Long-term through-life maintenance, spare replenishment, and obsolescence mitigation for complex weapon platforms can be secured via an LCSC.",
+    "expected_expansion": "Life Cycle Support Contract",
+    "acceptable_answers": [
+      "Life Cycle Support Contract"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Logistics",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 53 & Page 154",
+    "notes": "Post-warranty multi-year platform sustainment agreement."
+  },
+  {
+    "id": "ACR070",
+    "acronym": "ESP",
+    "context": "Maintenance philosophy annexes in an RFP define tools, spares, and overhaul provisions within the comprehensive ESP.",
+    "expected_expansion": "Engineering Support Package",
+    "acceptable_answers": [
+      "Engineering Support Package"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Logistics",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 35 & Page 145",
+    "notes": "Structured sustenance requirements bundled with capital procurement."
+  },
+  {
+    "id": "ACR071",
+    "acronym": "MRO",
+    "context": "Establishing regional hubs for aerospace and naval MRO reduces foreign exchange outflow and improves fleet turnaround times.",
+    "expected_expansion": "Maintenance, Repair and Overhaul",
+    "acceptable_answers": [
+      "Maintenance, Repair and Overhaul",
+      "Maintenance, Repair & Overhaul",
+      "Maintenance Repair & Overhaul"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Logistics",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 35 & Page 139",
+    "notes": "Lifecycle servicing, overhaul, and depot-level repair."
+  },
+  {
+    "id": "ACR072",
+    "acronym": "LD",
+    "context": "When a contractor fails to deliver stores within the stipulated delivery period, the buyer deducts contractual penalties known as LD.",
+    "expected_expansion": "Liquidated Damages",
+    "acceptable_answers": [
+      "Liquidated Damages"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Finance",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 283 & Page 639",
+    "notes": "Pre-agreed delay penalty clause in procurement contracts."
+  },
+  {
+    "id": "ACR073",
+    "acronym": "TDF",
+    "context": "Executed through DRDO to fund indigenous technology prototyping by MSMEs and academia up to specified ceilings, MoD operates the TDF scheme.",
+    "expected_expansion": "Technology Development Fund",
+    "acceptable_answers": [
+      "Technology Development Fund"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Research and Development",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 15 & Page 358",
+    "notes": "DRDO-administered funding scheme for MSME/startup R&D."
+  },
+  {
+    "id": "ACR074",
+    "acronym": "iDEX",
+    "context": "Aimed at fostering defence startups, MSMEs, and individual innovators through streamlined grants and procurement compression, MoD launched iDEX in 2018.",
+    "expected_expansion": "Innovations for Defence Excellence",
+    "acceptable_answers": [
+      "Innovations for Defence Excellence",
+      "Innovation in Defence Excellence",
+      "Innovation for Defence Excellence"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Innovation",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 111 & DAP 2020 Page 358",
+    "notes": "Both 'Innovations for Defence Excellence' and 'Innovation in Defence Excellence' appear in MoD/DAP texts."
+  },
+  {
+    "id": "ACR075",
+    "acronym": "DRDO",
+    "context": "Operating 36 laboratories across seven technical clusters, DRDO leads indigenous design and development of missiles, radars, and combat systems.",
+    "expected_expansion": "Defence Research and Development Organisation",
+    "acceptable_answers": [
+      "Defence Research and Development Organisation",
+      "Defence Research & Development Organisation",
+      "Defence Research and Development Organization"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Research and Development",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 12 & MoD Annual Report 2024-25 Page 8, 199",
+    "notes": "Premier R&D agency under the Ministry of Defence."
+  },
+  {
+    "id": "ACR076",
+    "acronym": "DGQA",
+    "context": "Responsible for quality assurance and technical inspection of land, naval, and general stores supplied to the Armed Forces, MoD relies on DGQA.",
+    "expected_expansion": "Directorate General of Quality Assurance",
+    "acceptable_answers": [
+      "Directorate General of Quality Assurance",
+      "Director General of Quality Assurance"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Quality Assurance",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 6 & Page 124 (Organisational Setup)",
+    "notes": "MoD 2024-25 uses 'Directorate General of Quality Assurance'; DAP uses 'Director General of Quality Assurance'."
+  },
+  {
+    "id": "ACR077",
+    "acronym": "DGAQA",
+    "context": "Inspecting and certifying military aircraft, airborne avionics, and aero-armament production quality under DDP is the role of DGAQA.",
+    "expected_expansion": "Directorate General of Aeronautical Quality Assurance",
+    "acceptable_answers": [
+      "Directorate General of Aeronautical Quality Assurance",
+      "Director General of Aeronautical Quality Assurance"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Quality Assurance",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 6 & Page 124 (DDP)",
+    "notes": "Aeronautical quality assurance organisation under DDP."
+  },
+  {
+    "id": "ACR078",
+    "acronym": "HAL",
+    "context": "Fixed-wing trainers, fighter aircraft assembly, and Advanced Light Helicopter manufacturing and MRO support in India are led by PSU giant HAL.",
+    "expected_expansion": "Hindustan Aeronautics Limited",
+    "acceptable_answers": [
+      "Hindustan Aeronautics Limited"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Production",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 6 & Page 135 (DPSUs)",
+    "notes": "Navratna aerospace DPSU under Department of Defence Production."
+  },
+  {
+    "id": "ACR079",
+    "acronym": "BEL",
+    "context": "Production of indigenous defence radars, naval combat suites, electronic warfare systems, and tactical communications equipment is anchored by BEL.",
+    "expected_expansion": "Bharat Electronics Limited",
+    "acceptable_answers": [
+      "Bharat Electronics Limited"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Production",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 6 & Page 114 (DPSUs)",
+    "notes": "Navratna defence electronics DPSU under DDP."
+  },
+  {
+    "id": "ACR080",
+    "acronym": "ATAGS",
+    "context": "Designed to strengthen Army artillery firepower with a 155mm/52-caliber barrel and long-range accuracy, DRDO developed the indigenous ATAGS.",
+    "expected_expansion": "Advanced Towed Artillery Gun System",
+    "acceptable_answers": [
+      "Advanced Towed Artillery Gun System"
+    ],
+    "category": "unambiguous",
+    "domain": "Defence Research and Development",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 229 (DRDO Land Systems)",
+    "notes": "Indigenous 155mm/52 caliber towed artillery gun."
+  },
+  {
+    "id": "ACR081",
+    "acronym": "AIP",
+    "context": "To significantly extend the underwater endurance of conventional diesel-electric submarines using fuel-cell modules without surfacing to snorkel, naval engineers evaluated an indigenous AIP system.",
+    "expected_expansion": "Air Independent Propulsion",
+    "acceptable_answers": [
+      "Air Independent Propulsion",
+      "Air-Independent Propulsion"
+    ],
+    "category": "ambiguous",
+    "domain": "Naval Technology",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 142 (Key Technologies)",
+    "notes": "Ambiguous in MoD corpus: AIP refers to submarine propulsion here (unlike Annual Indigenisation Plan in MoD Annual Report p.137). Clues: underwater endurance, submarines, fuel-cell, snorkel."
+  },
+  {
+    "id": "ACR082",
+    "acronym": "AIP",
+    "context": "To track domestic manufacturing of imported spare parts across 109 Atmanirbharta engineering projects for in-service Army platforms, DDP promulgated its AIP 2024-25.",
+    "expected_expansion": "Annual Indigenisation Plan",
+    "acceptable_answers": [
+      "Annual Indigenisation Plan",
+      "Annual Indigenization Plan"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Production",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 137 (Indigenisation Initiatives)",
+    "notes": "Ambiguous in MoD corpus: AIP means Annual Indigenisation Plan here (unlike submarine Air Independent Propulsion in DAP p.142). Clues: domestic manufacturing, spares, Atmanirbharta, DDP."
+  },
+  {
+    "id": "ACR083",
+    "acronym": "AMC",
+    "context": "To keep acquired radar hardware serviceable after the initial warranty expires, the RFP's engineering support package includes a five-year post-warranty AMC.",
+    "expected_expansion": "Annual Maintenance Contract",
+    "acceptable_answers": [
+      "Annual Maintenance Contract",
+      "Annual Maintenance Contracts"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 35 & Page 519",
+    "notes": "Ambiguous in MoD corpus: AMC denotes a maintenance service contract here (vs Army Medical Corps in MoD p.45). Clues: warranty expires, RFP, engineering support package, serviceable."
+  },
+  {
+    "id": "ACR084",
+    "acronym": "AMC",
+    "context": "Working alongside the Military Nursing Service and Dental Corps under Armed Forces Medical Services, doctors in the AMC deploy to military hospitals and field ambulances.",
+    "expected_expansion": "Army Medical Corps",
+    "acceptable_answers": [
+      "Army Medical Corps"
+    ],
+    "category": "ambiguous",
+    "domain": "Armed Forces Medical Services",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 45 (Armed Forces Medical Services)",
+    "notes": "Ambiguous in MoD corpus: AMC denotes Army Medical Corps here (vs Annual Maintenance Contract in DAP p.35). Clues: Military Nursing Service, Dental Corps, doctors, military hospitals."
+  },
+  {
+    "id": "ACR085",
+    "acronym": "CSR",
+    "context": "Demonstrating commitment to surrounding local communities, Armoured Vehicles Nigam Limited funded public education, skilling, and rural healthcare drives under its CSR budget.",
+    "expected_expansion": "Corporate Social Responsibility",
+    "acceptable_answers": [
+      "Corporate Social Responsibility"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Production",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 119 (DPSU Community Initiatives)",
+    "notes": "Ambiguous in MoD corpus: CSR denotes Corporate Social Responsibility here (vs Coastal Surveillance Radar in MoD p.239). Clues: local communities, AVNL, education, skilling, budget."
+  },
+  {
+    "id": "ACR086",
+    "acronym": "CSR",
+    "context": "Integrated with electro-optical sensors as part of the Integrated Coastal Surveillance System, the dual-band CSR detects small surface vessels approaching India's shoreline.",
+    "expected_expansion": "Coastal Surveillance Radar",
+    "acceptable_answers": [
+      "Coastal Surveillance Radar"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Research and Development",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 239 (DRDO Electronics & Radar)",
+    "notes": "Ambiguous in MoD corpus: CSR denotes Coastal Surveillance Radar here (vs Corporate Social Responsibility in MoD p.119). Clues: dual-band, sensors, detects small vessels, shoreline."
+  },
+  {
+    "id": "ACR087",
+    "acronym": "DAD",
+    "context": "Tasked with internal audit, payment of defence bills, and financial accounting under the CGDA, the DAD rolled out e-HRMS 2.0 and Defence Travel System portals.",
+    "expected_expansion": "Defence Accounts Department",
+    "acceptable_answers": [
+      "Defence Accounts Department"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Finance",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 85 (Finance & Accounts)",
+    "notes": "Ambiguous in MoD corpus: DAD denotes Defence Accounts Department here (vs Directorate of Aerospace Design in MoD p.199). Clues: internal audit, defence bills, financial accounting, CGDA."
+  },
+  {
+    "id": "ACR088",
+    "acronym": "DAD",
+    "context": "Collaborating closely with domestic aviation startups and DRDO aeronautical clusters on indigenous airframe upgrades, the Indian Air Force established a dedicated DAD.",
+    "expected_expansion": "Directorate of Aerospace Design",
+    "acceptable_answers": [
+      "Directorate of Aerospace Design"
+    ],
+    "category": "ambiguous",
+    "domain": "Indian Air Force Administration",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 199 (Indian Air Force Self-Reliance)",
+    "notes": "Ambiguous in MoD corpus: DAD denotes Directorate of Aerospace Design here (vs Defence Accounts Department in MoD p.85). Clues: airframe upgrades, aviation startups, Indian Air Force."
+  },
+  {
+    "id": "ACR089",
+    "acronym": "DPR",
+    "context": "When submitting an offset discharge proposal or complex shipbuilding infrastructure scheme, the vendor must attach a comprehensive DPR containing cost breakups and milestones.",
+    "expected_expansion": "Detailed Project Report",
+    "acceptable_answers": [
+      "Detailed Project Report"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 124 & Page 135 (Offsets)",
+    "notes": "Ambiguous in MoD corpus: DPR denotes Detailed Project Report here (vs Directorate of Public Relations in MoD p.70). Clues: vendor, offset discharge, cost breakups, milestones."
+  },
+  {
+    "id": "ACR090",
+    "acronym": "DPR",
+    "context": "Serving as the authorised media and official communication channel of the Ministry of Defence for press releases and public outreach campaigns is the DPR.",
+    "expected_expansion": "Directorate of Public Relations",
+    "acceptable_answers": [
+      "Directorate of Public Relations"
+    ],
+    "category": "ambiguous",
+    "domain": "Indian Ministry of Defence",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 70 (Public Communication)",
+    "notes": "Ambiguous in MoD corpus: DPR denotes Directorate of Public Relations here (vs Detailed Project Report in DAP p.124). Clues: media, press releases, communication channel, public outreach."
+  },
+  {
+    "id": "ACR091",
+    "acronym": "ESM",
+    "context": "Paired with surveillance radars aboard naval and aerial platforms, passive ESM receivers intercept and geolocate hostile radar emissions without transmitting signals.",
+    "expected_expansion": "Electronic Support Measures",
+    "acceptable_answers": [
+      "Electronic Support Measures",
+      "Electronic Support Measure"
+    ],
+    "category": "ambiguous",
+    "domain": "Electronic Warfare",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 239 & Page 245 (DRDO EW Systems)",
+    "notes": "Ambiguous in MoD corpus: ESM denotes Electronic Support Measures here (vs Ex-Servicemen in MoD p.264). Clues: passive receivers, intercept hostile radar emissions, platforms."
+  },
+  {
+    "id": "ACR092",
+    "acronym": "ESM",
+    "context": "Administered through Rajya and Zila Sainik Boards, welfare grants, vocational re-skilling, and medical coverage are extended to Veer Naris, widows, and retired ESM.",
+    "expected_expansion": "Ex-Servicemen",
+    "acceptable_answers": [
+      "Ex-Servicemen",
+      "Ex Servicemen"
+    ],
+    "category": "ambiguous",
+    "domain": "Armed Forces Welfare",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 264 (Department of Ex-Servicemen Welfare)",
+    "notes": "Ambiguous in MoD corpus: ESM denotes Ex-Servicemen here (vs Electronic Support Measures in MoD p.239). Clues: Sainik Boards, Veer Naris, widows, retired personnel, welfare."
+  },
+  {
+    "id": "ACR093",
+    "acronym": "FET",
+    "context": "Once competing systems pass Technical Evaluation Committee paper scrutiny, physical performance is tested across desert and high-altitude environments during user FET.",
+    "expected_expansion": "Field Evaluation Trials",
+    "acceptable_answers": [
+      "Field Evaluation Trials",
+      "Field Evaluation Trial"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Acquisition Procedure",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 33 & Page 507",
+    "notes": "Ambiguous in MoD corpus: FET denotes Field Evaluation Trials here (vs Female Engagement Teams in MoD p.272). Clues: Technical Evaluation Committee, desert, high-altitude, tested."
+  },
+  {
+    "id": "ACR094",
+    "acronym": "FET",
+    "context": "Deployed with Indian Army contingents in United Nations peacekeeping missions such as UNMISS and MONUSCO to engage local women and communities, the UN relies on women-led FET.",
+    "expected_expansion": "Female Engagement Teams",
+    "acceptable_answers": [
+      "Female Engagement Teams",
+      "Female Engagement Team"
+    ],
+    "category": "ambiguous",
+    "domain": "Armed Forces Peacekeeping",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 272 (Women in Armed Forces / UN Peacekeeping)",
+    "notes": "Ambiguous in MoD corpus: FET denotes Female Engagement Teams here (vs Field Evaluation Trials in DAP p.33). Clues: UN peacekeeping, UNMISS, MONUSCO, engage local women."
+  },
+  {
+    "id": "ACR095",
+    "acronym": "GCS",
+    "context": "Under DDP's quality assurance reforms to accelerate deliveries from proven domestic defence suppliers via self-certification status, accredited firms qualify under the GCS policy.",
+    "expected_expansion": "Green Channel Scheme",
+    "acceptable_answers": [
+      "Green Channel Scheme"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Quality Assurance",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 122 (Quality Assurance Reforms)",
+    "notes": "Ambiguous in MoD corpus: GCS denotes Green Channel Scheme here (vs Ground Control Station in MoD p.242). Clues: DDP, quality assurance reforms, self-certification, accredited suppliers."
+  },
+  {
+    "id": "ACR096",
+    "acronym": "GCS",
+    "context": "Before the unmanned aerial vehicle's maiden flight test, DRDO engineers validated airframe telemetry, engine ground runs, and data links from the mobile GCS.",
+    "expected_expansion": "Ground Control Station",
+    "acceptable_answers": [
+      "Ground Control Station"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Research and Development",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 242 (DRDO Unmanned Systems)",
+    "notes": "Ambiguous in MoD corpus: GCS denotes Ground Control Station here (vs Green Channel Scheme in MoD p.122). Clues: unmanned aerial vehicle, telemetry, engine ground runs, data links."
+  },
+  {
+    "id": "ACR097",
+    "acronym": "LC",
+    "context": "In international defence capital procurement contracts, payment to foreign suppliers against shipping and inspection documents may be settled via an irrevocable documentary LC.",
+    "expected_expansion": "Letter of Credit",
+    "acceptable_answers": [
+      "Letter of Credit"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Finance",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 274 & Page 278 (Schedule I)",
+    "notes": "Ambiguous in MoD corpus: LC denotes Letter of Credit here (vs Line of Control in MoD p.133). Clues: procurement contracts, payment, shipping documents, irrevocable documentary."
+  },
+  {
+    "id": "ACR098",
+    "acronym": "LC",
+    "context": "To thwart cross-border infiltration attempts and maintain forward counter-terrorism posture in Jammu and Kashmir, troops maintain vigilant surveillance along the LC.",
+    "expected_expansion": "Line of Control",
+    "acceptable_answers": [
+      "Line of Control"
+    ],
+    "category": "ambiguous",
+    "domain": "Indian Army Operations & Borders",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 133 (Indian Army Border Security)",
+    "notes": "Ambiguous in MoD corpus: LC denotes Line of Control here (vs Letter of Credit in DAP p.278). Clues: cross-border infiltration, Jammu and Kashmir, troops, surveillance."
+  },
+  {
+    "id": "ACR099",
+    "acronym": "NDA",
+    "context": "Proprietary lease terms, technical build drawings, and commercial pricing details are shared with shortlisted bidders only after executing a legally binding NDA.",
+    "expected_expansion": "Non-Disclosure Agreement",
+    "acceptable_answers": [
+      "Non-Disclosure Agreement",
+      "Non Disclosure Agreement"
+    ],
+    "category": "ambiguous",
+    "domain": "Defence Procurement",
+    "source_title": "Ministry of Defence - Defence Acquisition Procedure 2020 (Vol. I)",
+    "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP2020.pdf",
+    "source_page_or_section": "Page 590 (Chapter IX, Leasing)",
+    "notes": "Ambiguous in MoD corpus: NDA denotes Non-Disclosure Agreement here (vs National Defence Academy in MoD p.274). Clues: proprietary, technical drawings, commercial bidders, legally binding."
+  },
+  {
+    "id": "ACR100",
+    "acronym": "NDA",
+    "context": "Providing joint undergraduate military education and physical training for future Army, Navy, and Air Force officers, including newly inducted women cadets, takes place at the NDA.",
+    "expected_expansion": "National Defence Academy",
+    "acceptable_answers": [
+      "National Defence Academy"
+    ],
+    "category": "ambiguous",
+    "domain": "Military Training",
+    "source_title": "Ministry of Defence - Annual Report 2024-25",
+    "source_url": "https://mod.gov.in/annual-report",
+    "source_page_or_section": "Page 274 (Women Cadets in Armed Forces)",
+    "notes": "Ambiguous in MoD corpus: NDA denotes National Defence Academy here (vs Non-Disclosure Agreement in DAP p.590). Clues: undergraduate military education, cadets, Army/Navy/Air Force officers."
+  }
+]
