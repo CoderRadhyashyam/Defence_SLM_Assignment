@@ -1,0 +1,44 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Hugging Face / model weights (large binary files)
+models/
+*.safetensors
+*.bin
+*.pt
+*.gguf
+
+# Raw PDFs and large generated outputs (keep source metadata CSV/JSON tracked)
+data/raw/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases
+data/chroma_db/
+*.sqlite3
+*.db
+
+# Generated processing files
+data/chunks/
+data/processed/
+
+# Python cache and logs
+.pytest_cache/
+*.log
+# Original defence reference documents
+data/raw/

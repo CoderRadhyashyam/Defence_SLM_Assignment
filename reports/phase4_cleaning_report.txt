@@ -1,0 +1,23 @@
+=== Phase 4: Text Cleaning & Data Preparation Report ===
+Generated At    : 2026-11-30 01:52:23
+Files Processed : 2
+
+Input File             : data\processed\DAP_2020_extracted.txt
+Output File            : data\processed\DAP_2020_cleaned.txt
+Page Count             : 691
+Original Character Cnt : 1,384,346
+Cleaned Character Cnt  : 1,355,523
+Original Word Count    : 212,368
+Cleaned Word Count     : 212,308
+Encoding Replacements  : 1,251
+Repeated Headers Rem.  : 0
+
+Input File             : data\processed\MoD_Annual_Report_2024_25_extracted.txt
+Output File            : data\processed\MoD_Annual_Report_2024_25_cleaned.txt
+Page Count             : 282
+Original Character Cnt : 529,393
+Cleaned Character Cnt  : 510,717
+Original Word Count    : 78,656
+Cleaned Word Count     : 77,033
+Encoding Replacements  : 28
+Repeated Headers Rem.  : 541

@@ -1,0 +1,5 @@
+# Phase 3: PDF text extraction
+pymupdf==2.2
+
+# Phase 2 Upgrade: Optional offline OCR for scanned PDFs
+rapidocr-onnxruntime==1.2.3
